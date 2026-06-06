@@ -1,0 +1,1941 @@
+date,category,product,region,quantity,unit_price,discount_pct,revenue,month,month_num,day_of_week
+2023-10-15,Furniture,Chair,East,8.0,3058.18,0,24465.4,2023-10,10,Sunday
+2024-01-19,Groceries,Flour,East,8.0,58.0,0,464.04,2024-01,1,Friday
+2023-07-02,Groceries,Oil,North,8.0,191.97,0,1535.74,2023-07,7,Sunday
+2024-01-20,Furniture,Chair,North,10.0,3013.85,0,30138.49,2024-01,1,Saturday
+2023-12-17,Electronics,Headphones,East,12.0,1422.08,0,17064.98,2023-12,12,Sunday
+2023-09-02,Groceries,Sugar,East,9.0,45.46,0,409.18,2023-09,9,Saturday
+2023-07-18,Sports,Cricket Bat,East,4.0,869.66,0,3478.66,2023-07,7,Tuesday
+2023-08-22,Clothing,T-Shirt,South,2.0,517.39,0,1034.77,2023-08,8,Tuesday
+2023-12-22,Furniture,Chair,West,3.0,3244.51,0,9733.53,2023-12,12,Friday
+2023-11-11,Furniture,Table,South,6.0,5045.7,0,30274.21,2023-11,11,Saturday
+2023-12-09,Clothing,Jeans,West,10.0,1077.89,0,10778.87,2023-12,12,Saturday
+2023-08-09,Furniture,Chair,South,5.0,2932.23,0,14661.14,2023-08,8,Wednesday
+2024-01-04,Sports,Dumbbells,South,12.0,1145.28,0,13743.42,2024-01,1,Thursday
+2023-09-09,Sports,Cricket Bat,North,9.0,842.5,0,7582.54,2023-09,9,Saturday
+2023-11-13,Groceries,Flour,North,3.0,63.48,0,190.45,2023-11,11,Monday
+2023-08-10,Electronics,Jacket,South,12.0,1607.86,0,19294.3,2023-08,8,Thursday
+2023-11-28,Clothing,T-Shirt,West,14.0,481.55,5,6404.66,2023-11,11,Tuesday
+2023-10-09,Groceries,Flour,North,14.0,64.19,5,853.69,2023-10,10,Monday
+2023-07-15,Groceries,Rice,East,10.0,108.61,0,1086.1,2023-07,7,Saturday
+2023-10-04,Electronics,Tablet,North,4.0,5406.48,0,21625.94,2023-10,10,Wednesday
+2023-07-29,Sports,Yoga Mat,East,4.0,543.2,0,2172.79,2023-07,7,Saturday
+2023-09-04,Groceries,Oil,West,10.0,191.09,0,1910.92,2023-09,9,Monday
+2023-08-13,Furniture,Shelf,West,4.0,2155.95,0,8623.78,2023-08,8,Sunday
+2024-01-06,Clothing,Jacket,West,1.0,1430.69,0,1430.69,2024-01,1,Saturday
+2023-07-03,Electronics,Tablet,North,7.0,4663.72,0,32646.06,2023-07,7,Monday
+2023-12-19,Sports,Cricket Bat,East,8.0,869.78,0,6958.22,2023-12,12,Tuesday
+2023-08-31,Electronics,Tablet,North,1.0,4752.96,0,4752.96,2023-08,8,Thursday
+2023-10-09,Clothing,Jacket,North,1.0,1648.22,0,1648.22,2023-10,10,Monday
+2023-08-23,Clothing,Jeans,West,7.0,954.77,15,5680.9,2023-08,8,Wednesday
+2023-08-22,Groceries,Oil,South,12.0,178.12,0,2137.44,2023-08,8,Tuesday
+2023-12-31,Furniture,Sofa,East,11.0,14225.53,10,140832.76,2023-12,12,Sunday
+2024-01-14,Sports,Dumbbells,South,6.0,1207.58,0,7245.47,2024-01,1,Sunday
+2024-01-03,Electronics,Laptop,West,6.0,10390.59,10,56109.17,2024-01,1,Wednesday
+2023-11-24,Furniture,Sofa,West,10.0,15035.28,0,150352.77,2023-11,11,Friday
+2023-12-15,Furniture,Chair,North,7.0,3260.95,0,22826.65,2023-12,12,Friday
+2023-12-25,Furniture,Chair,North,7.0,3023.86,0,21167.02,2023-12,12,Monday
+2023-10-20,Electronics,Shelf,South,9.0,2005.65,0,18050.86,2023-10,10,Friday
+2023-11-17,Electronics,Tablet,South,5.0,5399.34,0,26996.69,2023-11,11,Friday
+2023-11-24,Electronics,Laptop,East,3.0,10711.58,0,32134.73,2023-11,11,Friday
+2023-09-13,Electronics,Tablet,West,1.0,4660.7,10,4194.63,2023-09,9,Wednesday
+2023-10-20,Furniture,Table,East,14.0,5439.05,20,60917.31,2023-10,10,Friday
+2023-09-20,Clothing,Shoes,South,2.0,1348.85,0,2697.71,2023-09,9,Wednesday
+2023-09-06,Electronics,Tablet,North,1.0,4992.89,0,4992.89,2023-09,9,Wednesday
+2023-08-02,Groceries,Rice,West,12.0,120.21,0,1442.54,2023-08,8,Wednesday
+2023-07-08,Sports,Yoga Mat,South,11.0,492.45,0,5416.98,2023-07,7,Saturday
+2024-01-08,Electronics,Tablet,East,1.0,4694.3,5,4459.59,2024-01,1,Monday
+2024-01-08,Groceries,Sugar,East,1.0,45.44,20,36.35,2024-01,1,Monday
+2023-07-06,Sports,Football,North,3.0,418.77,20,1005.04,2023-07,7,Thursday
+2023-12-28,Sports,Cricket Bat,South,3.0,875.76,0,2627.27,2023-12,12,Thursday
+2024-01-31,Sports,Cricket Bat,West,1.0,769.74,0,769.74,2024-01,1,Wednesday
+2023-08-23,Electronics,Smartphone,East,10.0,8143.94,0,81439.39,2023-08,8,Wednesday
+2023-09-24,Clothing,Shoes,East,7.0,1205.49,0,8438.46,2023-09,9,Sunday
+2023-10-12,Clothing,Jeans,North,1.0,926.4,5,880.08,2023-10,10,Thursday
+2023-07-26,Sports,Football,East,3.0,379.55,0,1138.64,2023-07,7,Wednesday
+2023-08-26,Furniture,Table,East,4.0,5297.24,0,21188.94,2023-08,8,Saturday
+2023-11-20,Furniture,Sofa,East,12.0,15235.58,0,182826.95,2023-11,11,Monday
+2023-09-01,Groceries,Rice,South,14.0,114.88,0,1608.28,2023-09,9,Friday
+2023-09-08,Electronics,Tablet,South,6.0,5036.08,0,30216.45,2023-09,9,Friday
+2023-10-16,Sports,Dumbbells,West,5.0,1188.75,10,5349.38,2023-10,10,Monday
+2023-10-07,Furniture,Table,East,7.0,4637.43,0,32461.98,2023-10,10,Saturday
+2023-12-05,Clothing,Shoes,South,3.0,1375.69,0,4127.07,2023-12,12,Tuesday
+2023-09-28,Furniture,Table,East,5.0,4683.4,0,23416.98,2023-09,9,Thursday
+2023-11-06,Electronics,Tablet,North,10.0,5414.13,0,54141.31,2023-11,11,Monday
+2023-10-25,Electronics,Tablet,North,1.0,5453.77,5,5181.09,2023-10,10,Wednesday
+2024-01-11,Sports,Football,North,12.0,404.27,0,4851.24,2024-01,1,Thursday
+2023-09-07,Electronics,Laptop,South,1.0,9621.86,20,7697.49,2023-09,9,Thursday
+2023-12-23,Sports,Dumbbells,West,5.0,1192.64,0,5963.19,2023-12,12,Saturday
+2023-07-10,Sports,Yoga Mat,South,6.0,512.48,0,3074.89,2023-07,7,Monday
+2024-01-02,Clothing,Jeans,East,1.0,1006.87,0,1006.87,2024-01,1,Tuesday
+2023-11-05,Clothing,T-Shirt,West,11.0,529.03,0,5819.38,2023-11,11,Sunday
+2023-12-08,Groceries,Sugar,North,13.0,50.46,15,557.54,2023-12,12,Friday
+2023-12-15,Groceries,Rice,North,10.0,112.96,0,1129.6,2023-12,12,Friday
+2023-11-07,Furniture,Sofa,South,13.0,13782.41,0,179171.33,2023-11,11,Tuesday
+2023-10-01,Electronics,Smartphone,West,10.0,7771.38,0,77713.84,2023-10,10,Sunday
+2024-01-12,Groceries,Rice,East,10.0,124.72,0,1247.22,2024-01,1,Friday
+2023-07-21,Sports,Dumbbells,West,13.0,1146.73,0,14907.51,2023-07,7,Friday
+2023-12-24,Electronics,Tablet,West,3.0,4911.64,0,14734.91,2023-12,12,Sunday
+2023-12-30,Sports,Dumbbells,North,13.0,1256.53,0,16334.89,2023-12,12,Saturday
+2023-09-22,Electronics,Laptop,South,9.0,9639.14,10,78077.0,2023-09,9,Friday
+2024-01-05,Electronics,Tablet,West,9.0,5346.07,0,48114.66,2024-01,1,Friday
+2023-11-05,Furniture,Table,East,4.0,5072.42,0,20289.69,2023-11,11,Sunday
+2023-11-17,Sports,Cricket Bat,East,9.0,807.58,0,7268.24,2023-11,11,Friday
+2023-08-26,Sports,Yoga Mat,West,7.0,458.2,0,3207.42,2023-08,8,Saturday
+2024-01-31,Clothing,T-Shirt,East,13.0,484.12,0,6293.58,2024-01,1,Wednesday
+2024-01-02,Furniture,Chair,South,12.0,3219.05,10,34765.72,2024-01,1,Tuesday
+2023-11-14,Sports,Dumbbells,South,2.0,1292.98,0,2585.95,2023-11,11,Tuesday
+2023-09-21,Sports,Cricket Bat,South,8.0,778.91,0,6231.27,2023-09,9,Thursday
+2023-09-09,Furniture,Chair,East,9.0,3054.11,0,27487.03,2023-09,9,Saturday
+2024-01-05,Furniture,Sofa,East,12.0,15174.2,0,182090.41,2024-01,1,Friday
+2023-11-03,Clothing,Jacket,East,3.0,1425.15,0,4275.46,2023-11,11,Friday
+2024-01-16,Clothing,Shoes,West,13.0,1382.86,5,17078.33,2024-01,1,Tuesday
+2024-01-06,Groceries,Rice,West,9.0,117.0,0,1052.97,2024-01,1,Saturday
+2023-11-11,Electronics,Smartphone,North,10.0,6767.33,20,54138.63,2023-11,11,Saturday
+2023-07-20,Furniture,Sofa,East,9.0,15068.29,0,135614.6,2023-07,7,Thursday
+2023-10-26,Electronics,Laptop,South,3.0,10801.24,0,32403.71,2023-10,10,Thursday
+2023-07-16,Furniture,Table,West,8.0,4893.54,0,39148.34,2023-07,7,Sunday
+2023-10-09,Clothing,Shoes,West,9.0,1236.63,0,11129.71,2023-10,10,Monday
+2024-01-28,Electronics,Laptop,North,13.0,10368.43,0,134789.53,2024-01,1,Sunday
+2023-09-20,Groceries,Rice,South,3.0,125.42,0,376.25,2023-09,9,Wednesday
+2023-07-30,Clothing,Jeans,West,2.0,1009.31,0,2018.61,2023-07,7,Sunday
+2023-07-27,Electronics,Smartphone,East,1.0,8006.43,0,8006.43,2023-07,7,Thursday
+2023-11-26,Groceries,Flour,North,7.0,64.38,10,405.57,2023-11,11,Sunday
+2023-12-28,Sports,Football,East,7.0,420.47,15,2501.77,2023-12,12,Thursday
+2023-09-23,Clothing,Jacket,North,14.0,1410.57,0,19748.02,2023-09,9,Saturday
+2024-01-06,Sports,Cricket Bat,West,1.0,826.44,0,826.44,2024-01,1,Saturday
+2023-08-08,Furniture,Sofa,West,10.0,14993.5,0,149934.96,2023-08,8,Tuesday
+2023-07-12,Groceries,Flour,South,1.0,60.62,0,60.62,2023-07,7,Wednesday
+2023-10-20,Groceries,Rice,North,7.0,126.12,0,882.86,2023-10,10,Friday
+2023-10-11,Clothing,Jacket,East,6.0,1534.16,20,7363.95,2023-10,10,Wednesday
+2023-07-30,Clothing,Jeans,South,11.0,917.28,5,9585.6,2023-07,7,Sunday
+2023-09-17,Electronics,Smartphone,North,12.0,7195.98,0,86351.76,2023-09,9,Sunday
+2023-11-09,Electronics,Laptop,North,10.0,10852.09,0,108520.9,2023-11,11,Thursday
+2023-09-07,Furniture,Shelf,West,2.0,2047.3,0,4094.6,2023-09,9,Thursday
+2024-01-19,Groceries,Flour,West,3.0,60.45,0,181.34,2024-01,1,Friday
+2023-07-08,Groceries,Oil,West,4.0,168.55,0,674.19,2023-07,7,Saturday
+2023-12-02,Groceries,Sugar,East,13.0,54.73,0,711.5,2023-12,12,Saturday
+2023-07-05,Groceries,Flour,North,2.0,57.34,0,114.69,2023-07,7,Wednesday
+2023-11-10,Sports,Football,North,9.0,387.51,10,3138.82,2023-11,11,Friday
+2023-08-14,Electronics,Smartphone,South,11.0,6808.06,5,71144.23,2023-08,8,Monday
+2023-08-25,Electronics,Smartphone,East,14.0,6984.54,0,97783.49,2023-08,8,Friday
+2023-07-01,Electronics,Smartphone,West,8.0,7871.34,0,62970.72,2023-07,7,Saturday
+2023-09-16,Clothing,Shoes,East,8.0,1356.29,0,10850.32,2023-09,9,Saturday
+2023-07-07,Groceries,Sugar,East,3.0,53.95,0,161.86,2023-07,7,Friday
+2023-08-07,Furniture,Chair,South,3.0,2937.32,0,8811.96,2023-08,8,Monday
+2023-08-08,Sports,Dumbbells,South,9.0,1280.7,0,11526.32,2023-08,8,Tuesday
+2023-07-13,Furniture,Chair,North,4.0,2983.39,0,11933.55,2023-07,7,Thursday
+2023-10-19,Electronics,Laptop,South,4.0,10073.21,0,40292.82,2023-10,10,Thursday
+2023-08-28,Clothing,Jacket,West,13.0,1448.14,15,16001.93,2023-08,8,Monday
+2024-01-14,Sports,Football,North,6.0,378.73,0,2272.36,2024-01,1,Sunday
+2023-08-05,Groceries,Flour,West,8.0,55.34,0,442.76,2023-08,8,Saturday
+2023-09-17,Furniture,Sofa,West,6.0,16424.11,0,98544.64,2023-09,9,Sunday
+2024-01-10,Groceries,Oil,North,11.0,182.58,0,2008.36,2024-01,1,Wednesday
+2023-12-01,Furniture,Chair,South,6.0,3125.53,0,18753.18,2023-12,12,Friday
+2023-08-16,Furniture,Chair,West,1.0,3065.35,0,3065.35,2023-08,8,Wednesday
+2023-10-08,Sports,Football,East,13.0,401.6,0,5220.81,2023-10,10,Sunday
+2023-07-05,Clothing,Shoes,South,7.0,1311.71,0,9181.97,2023-07,7,Wednesday
+2023-09-01,Clothing,Shoes,North,5.0,1169.8,0,5849.02,2023-09,9,Friday
+2023-08-18,Groceries,Oil,East,5.0,191.9,20,767.61,2023-08,8,Friday
+2023-11-14,Sports,Dumbbells,East,2.0,1122.56,0,2245.12,2023-11,11,Tuesday
+2023-09-10,Furniture,Shelf,North,11.0,2117.05,0,23287.53,2023-09,9,Sunday
+2023-07-05,Groceries,Rice,North,3.0,123.96,0,371.89,2023-07,7,Wednesday
+2023-08-11,Furniture,Chair,North,9.0,3108.75,0,27978.77,2023-08,8,Friday
+2023-10-05,Groceries,Rice,South,7.0,118.53,0,829.71,2023-10,10,Thursday
+2024-01-10,Electronics,Laptop,East,14.0,9132.32,0,127852.55,2024-01,1,Wednesday
+2023-12-04,Furniture,Sofa,East,1.0,15099.38,10,13589.44,2023-12,12,Monday
+2024-01-01,Electronics,Chair,South,1.0,3123.15,5,2966.99,2024-01,1,Monday
+2023-09-24,Electronics,Smartphone,West,2.0,7892.64,10,14206.74,2023-09,9,Sunday
+2023-11-18,Electronics,Smartphone,South,4.0,7434.51,0,29738.04,2023-11,11,Saturday
+2023-12-04,Sports,Dumbbells,North,4.0,1252.3,5,4758.73,2023-12,12,Monday
+2023-08-05,Groceries,Flour,West,10.0,57.02,0,570.22,2023-08,8,Saturday
+2023-10-12,Groceries,Oil,South,6.0,170.18,0,1021.11,2023-10,10,Thursday
+2023-11-17,Clothing,Jeans,East,10.0,1016.23,0,10162.29,2023-11,11,Friday
+2023-10-12,Electronics,Laptop,East,12.0,10184.91,0,122218.89,2023-10,10,Thursday
+2023-08-06,Furniture,Chair,West,8.0,3089.79,5,23482.4,2023-08,8,Sunday
+2023-08-20,Clothing,T-Shirt,South,13.0,459.5,10,5376.2,2023-08,8,Sunday
+2023-08-15,Groceries,Flour,North,5.0,65.82,10,296.18,2023-08,8,Tuesday
+2023-12-29,Electronics,Laptop,East,7.0,9453.85,0,66176.92,2023-12,12,Friday
+2024-01-18,Electronics,Laptop,North,4.0,10574.52,0,42298.09,2024-01,1,Thursday
+2023-07-25,Groceries,Flour,West,10.0,65.04,0,650.38,2023-07,7,Tuesday
+2023-09-29,Clothing,Jacket,South,1.0,1525.1,0,1525.1,2023-09,9,Friday
+2023-11-29,Groceries,Flour,South,9.0,59.98,0,539.82,2023-11,11,Wednesday
+2023-09-01,Electronics,Laptop,North,11.0,10263.5,0,112898.52,2023-09,9,Friday
+2023-09-19,Sports,Cricket Bat,East,4.0,792.45,0,3169.79,2023-09,9,Tuesday
+2023-10-12,Furniture,Sofa,North,1.0,14397.83,0,14397.83,2023-10,10,Thursday
+2023-11-21,Sports,Cricket Bat,South,8.0,812.98,0,6503.8,2023-11,11,Tuesday
+2024-01-10,Groceries,Flour,South,6.0,59.29,0,355.73,2024-01,1,Wednesday
+2023-11-06,Groceries,Flour,West,8.0,64.34,15,437.52,2023-11,11,Monday
+2023-10-18,Clothing,Jeans,East,2.0,980.77,0,1961.53,2023-10,10,Wednesday
+2024-01-03,Groceries,Sugar,East,13.0,50.95,0,662.36,2024-01,1,Wednesday
+2023-10-05,Sports,Yoga Mat,East,12.0,472.87,0,5674.45,2023-10,10,Thursday
+2023-12-12,Groceries,Sugar,West,6.0,47.05,0,282.3,2023-12,12,Tuesday
+2023-07-07,Clothing,Jacket,South,1.0,1411.42,0,1411.42,2023-07,7,Friday
+2023-07-29,Sports,Yoga Mat,West,12.0,519.35,15,5297.41,2023-07,7,Saturday
+2023-11-07,Sports,Dumbbells,East,3.0,1220.65,0,3661.96,2023-11,11,Tuesday
+2023-11-14,Sports,Cricket Bat,South,2.0,856.7,0,1713.4,2023-11,11,Tuesday
+2023-07-24,Clothing,Jeans,West,1.0,1072.62,0,1072.62,2023-07,7,Monday
+2024-01-25,Electronics,Smartphone,East,14.0,7861.48,0,110060.75,2024-01,1,Thursday
+2023-07-22,Electronics,Headphones,North,11.0,1278.66,0,14065.25,2023-07,7,Saturday
+2024-01-31,Sports,Cricket Bat,South,5.0,722.04,15,3068.67,2024-01,1,Wednesday
+2023-08-10,Sports,Football,West,6.0,364.46,0,2186.76,2023-08,8,Thursday
+2023-10-25,Electronics,Shoes,East,10.0,1205.48,0,12054.77,2023-10,10,Wednesday
+2023-07-12,Groceries,Sugar,South,13.0,51.65,0,671.45,2023-07,7,Wednesday
+2024-01-29,Sports,Cricket Bat,South,12.0,842.29,0,10107.5,2024-01,1,Monday
+2023-10-15,Clothing,Shoes,South,1.0,1190.61,0,1190.61,2023-10,10,Sunday
+2023-07-11,Clothing,T-Shirt,North,8.0,492.73,15,3350.58,2023-07,7,Tuesday
+2023-08-23,Groceries,Flour,West,2.0,58.76,20,94.02,2023-08,8,Wednesday
+2023-08-05,Sports,Dumbbells,North,4.0,1117.95,10,4024.62,2023-08,8,Saturday
+2023-10-17,Electronics,Smartphone,East,11.0,7250.4,5,75766.67,2023-10,10,Tuesday
+2023-08-09,Sports,Cricket Bat,North,1.0,785.06,5,745.81,2023-08,8,Wednesday
+2023-08-04,Clothing,T-Shirt,East,3.0,456.86,0,1370.58,2023-08,8,Friday
+2023-10-06,Groceries,Oil,South,12.0,175.0,0,2099.94,2023-10,10,Friday
+2023-07-17,Groceries,Rice,North,10.0,124.57,0,1245.73,2023-07,7,Monday
+2023-09-21,Furniture,Table,West,8.0,5137.92,5,39048.2,2023-09,9,Thursday
+2024-01-14,Sports,Football,West,8.0,379.02,0,3032.19,2024-01,1,Sunday
+2023-10-17,Groceries,Oil,North,10.0,163.42,5,1552.48,2023-10,10,Tuesday
+2024-01-29,Electronics,Headphones,South,6.0,1406.94,0,8441.66,2024-01,1,Monday
+2023-10-23,Sports,Yoga Mat,North,8.0,546.01,15,3712.88,2023-10,10,Monday
+2023-10-24,Clothing,Jacket,South,7.0,1485.55,0,10398.86,2023-10,10,Tuesday
+2023-11-29,Electronics,Smartphone,East,3.0,7590.0,0,22770.01,2023-11,11,Wednesday
+2023-12-15,Groceries,Rice,East,10.0,125.39,0,1253.94,2023-12,12,Friday
+2023-11-03,Sports,Football,West,2.0,361.05,10,649.88,2023-11,11,Friday
+2023-11-18,Groceries,Flour,North,2.0,65.27,5,124.01,2023-11,11,Saturday
+2023-08-31,Furniture,Chair,South,5.0,2986.87,0,14934.36,2023-08,8,Thursday
+2023-07-10,Furniture,Sofa,North,14.0,14752.32,0,206532.44,2023-07,7,Monday
+2023-12-24,Sports,Cricket Bat,South,3.0,793.78,0,2381.33,2023-12,12,Sunday
+2024-01-06,Clothing,Shoes,South,5.0,1180.04,0,5900.18,2024-01,1,Saturday
+2023-10-29,Electronics,Headphones,North,8.0,1201.43,20,7689.14,2023-10,10,Sunday
+2023-12-18,Sports,Cricket Bat,North,12.0,785.83,10,8486.96,2023-12,12,Monday
+2023-11-30,Groceries,Oil,North,7.0,197.68,0,1383.77,2023-11,11,Thursday
+2023-08-23,Furniture,Chair,East,5.0,3197.32,0,15986.6,2023-08,8,Wednesday
+2023-12-16,Groceries,Oil,North,1.0,196.46,10,176.82,2023-12,12,Saturday
+2023-08-16,Sports,Cricket Bat,South,7.0,860.33,15,5118.96,2023-08,8,Wednesday
+2023-10-31,Clothing,T-Shirt,North,10.0,500.52,0,5005.22,2023-10,10,Tuesday
+2023-12-07,Electronics,Tablet,East,3.0,4723.5,0,14170.49,2023-12,12,Thursday
+2023-11-19,Electronics,Laptop,West,5.0,9182.06,10,41319.25,2023-11,11,Sunday
+2023-07-29,Groceries,Flour,West,9.0,54.53,10,441.71,2023-07,7,Saturday
+2023-08-09,Clothing,T-Shirt,East,9.0,504.08,0,4536.68,2023-08,8,Wednesday
+2023-09-10,Furniture,Sofa,South,11.0,15669.22,0,172361.37,2023-09,9,Sunday
+2024-01-21,Sports,Dumbbells,West,12.0,1097.36,10,11851.45,2024-01,1,Sunday
+2023-10-01,Sports,Dumbbells,South,3.0,1276.86,0,3830.58,2023-10,10,Sunday
+2024-01-21,Clothing,Shoes,East,13.0,1359.77,0,17677.01,2024-01,1,Sunday
+2023-08-28,Furniture,Chair,East,9.0,2899.44,0,26094.95,2023-08,8,Monday
+2023-07-31,Groceries,Rice,South,7.0,108.12,10,681.18,2023-07,7,Monday
+2023-12-06,Sports,Football,East,2.0,424.37,10,763.87,2023-12,12,Wednesday
+2024-01-10,Sports,Dumbbells,East,13.0,1227.04,20,12761.21,2024-01,1,Wednesday
+2023-10-06,Electronics,Tablet,East,12.0,4508.17,10,48688.24,2023-10,10,Friday
+2023-08-06,Furniture,Sofa,South,13.0,15865.36,0,206249.72,2023-08,8,Sunday
+2024-01-08,Furniture,Table,West,1.0,5269.93,5,5006.43,2024-01,1,Monday
+2023-10-28,Electronics,Smartphone,South,11.0,8027.55,20,70642.45,2023-10,10,Saturday
+2023-12-27,Sports,Dumbbells,West,13.0,1171.09,0,15224.17,2023-12,12,Wednesday
+2023-09-17,Electronics,Smartphone,East,3.0,7127.81,0,21383.44,2023-09,9,Sunday
+2023-07-29,Clothing,Jeans,South,4.0,984.25,0,3937.0,2023-07,7,Saturday
+2023-10-24,Sports,Cricket Bat,East,2.0,842.6,0,1685.19,2023-10,10,Tuesday
+2023-09-19,Groceries,Flour,East,14.0,55.81,0,781.38,2023-09,9,Tuesday
+2023-10-09,Sports,Yoga Mat,West,11.0,545.36,5,5699.0,2023-10,10,Monday
+2023-07-01,Sports,Yoga Mat,East,10.0,538.33,0,5383.31,2023-07,7,Saturday
+2023-07-25,Sports,Yoga Mat,West,8.0,485.88,10,3498.33,2023-07,7,Tuesday
+2023-12-21,Groceries,Sugar,West,9.0,53.69,5,459.02,2023-12,12,Thursday
+2024-01-15,Groceries,Oil,South,3.0,190.68,0,572.05,2024-01,1,Monday
+2023-11-25,Furniture,Table,East,14.0,4961.1,0,69455.47,2023-11,11,Saturday
+2023-09-22,Electronics,Smartphone,West,4.0,7586.61,0,30346.43,2023-09,9,Friday
+2023-10-25,Furniture,Sofa,South,2.0,15891.62,0,31783.24,2023-10,10,Wednesday
+2023-07-21,Sports,Cricket Bat,West,2.0,827.84,0,1655.67,2023-07,7,Friday
+2023-08-02,Groceries,Rice,North,12.0,126.72,0,1520.6,2023-08,8,Wednesday
+2023-11-22,Groceries,Sugar,North,12.0,54.87,0,658.4,2023-11,11,Wednesday
+2024-01-18,Furniture,Shelf,North,8.0,1803.01,0,14424.05,2024-01,1,Thursday
+2024-01-21,Clothing,T-Shirt,North,14.0,452.41,0,6333.79,2024-01,1,Sunday
+2023-09-28,Clothing,Jeans,East,14.0,1037.6,10,13073.76,2023-09,9,Thursday
+2023-08-18,Clothing,Jacket,West,8.0,1539.9,5,11703.25,2023-08,8,Friday
+2023-10-11,Electronics,Smartphone,North,9.0,7812.55,10,63281.65,2023-10,10,Wednesday
+2023-09-22,Clothing,Shoes,South,14.0,1328.16,0,18594.3,2023-09,9,Friday
+2023-11-09,Groceries,Sugar,West,6.0,53.17,0,319.04,2023-11,11,Thursday
+2024-01-04,Groceries,Flour,North,10.0,59.26,5,563.0,2024-01,1,Thursday
+2023-11-18,Furniture,Sofa,West,9.0,16114.28,0,145028.49,2023-11,11,Saturday
+2023-10-27,Furniture,Chair,West,5.0,3094.19,0,15470.96,2023-10,10,Friday
+2024-01-27,Clothing,Jeans,South,6.0,965.5,0,5792.98,2024-01,1,Saturday
+2023-08-18,Electronics,Headphones,West,14.0,1418.71,0,19861.95,2023-08,8,Friday
+2023-10-16,Furniture,Chair,West,14.0,3291.49,0,46080.89,2023-10,10,Monday
+2023-10-13,Electronics,Headphones,West,4.0,1176.74,0,4706.95,2023-10,10,Friday
+2023-12-09,Furniture,Table,East,4.0,4920.74,0,19682.95,2023-12,12,Saturday
+2023-11-02,Groceries,Oil,South,12.0,175.82,0,2109.82,2023-11,11,Thursday
+2023-10-07,Sports,Yoga Mat,North,10.0,520.54,15,4424.58,2023-10,10,Saturday
+2023-09-16,Clothing,Shoes,South,2.0,1216.12,10,2189.01,2023-09,9,Saturday
+2023-08-29,Sports,Cricket Bat,South,13.0,790.26,0,10273.38,2023-08,8,Tuesday
+2023-09-08,Electronics,Tablet,South,1.0,4890.1,20,3912.08,2023-09,9,Friday
+2023-07-05,Clothing,Jacket,North,1.0,1580.99,0,1580.99,2023-07,7,Wednesday
+2023-07-31,Sports,Yoga Mat,East,11.0,537.29,0,5910.24,2023-07,7,Monday
+2023-09-14,Clothing,T-Shirt,South,14.0,463.65,0,6491.05,2023-09,9,Thursday
+2023-08-26,Groceries,Sugar,North,6.0,46.68,0,280.06,2023-08,8,Saturday
+2024-01-20,Sports,Yoga Mat,North,5.0,527.12,5,2503.83,2024-01,1,Saturday
+2023-11-11,Furniture,Sofa,East,12.0,15118.71,0,181424.51,2023-11,11,Saturday
+2023-08-06,Clothing,T-Shirt,East,4.0,454.26,0,1817.04,2023-08,8,Sunday
+2023-12-28,Furniture,Table,West,2.0,5464.03,0,10928.05,2023-12,12,Thursday
+2023-07-29,Clothing,T-Shirt,South,9.0,507.0,0,4562.96,2023-07,7,Saturday
+2023-12-19,Groceries,Oil,East,6.0,167.03,0,1002.16,2023-12,12,Tuesday
+2023-12-25,Sports,Dumbbells,West,10.0,1254.85,0,12548.49,2023-12,12,Monday
+2023-07-08,Sports,Cricket Bat,East,13.0,790.01,10,9243.13,2023-07,7,Saturday
+2023-10-27,Clothing,T-Shirt,East,10.0,486.45,0,4864.55,2023-10,10,Friday
+2023-11-13,Clothing,T-Shirt,South,8.0,525.8,0,4206.39,2023-11,11,Monday
+2023-08-02,Electronics,Smartphone,West,1.0,7072.57,0,7072.57,2023-08,8,Wednesday
+2023-10-13,Sports,Dumbbells,North,10.0,1162.69,0,11626.88,2023-10,10,Friday
+2023-09-27,Electronics,Laptop,North,13.0,10563.71,0,137328.29,2023-09,9,Wednesday
+2023-10-06,Electronics,Headphones,West,13.0,1367.9,15,15115.26,2023-10,10,Friday
+2023-09-20,Groceries,Oil,South,13.0,190.72,0,2479.38,2023-09,9,Wednesday
+2023-08-23,Groceries,Rice,West,7.0,108.14,0,756.97,2023-08,8,Wednesday
+2023-11-20,Furniture,Table,East,5.0,4879.44,0,24397.22,2023-11,11,Monday
+2023-08-04,Electronics,Laptop,West,12.0,9028.43,0,108341.17,2023-08,8,Friday
+2023-07-09,Clothing,Jeans,South,3.0,1007.46,20,2417.91,2023-07,7,Sunday
+2023-10-25,Clothing,Jeans,West,13.0,967.28,0,12574.66,2023-10,10,Wednesday
+2024-01-23,Clothing,Shoes,North,12.0,1292.95,0,15515.35,2024-01,1,Tuesday
+2023-12-18,Clothing,Shoes,East,13.0,1382.76,0,17975.85,2023-12,12,Monday
+2023-07-25,Sports,Dumbbells,East,4.0,1301.4,0,5205.61,2023-07,7,Tuesday
+2023-07-19,Sports,Cricket Bat,South,2.0,745.68,0,1491.36,2023-07,7,Wednesday
+2023-07-27,Sports,Dumbbells,South,13.0,1271.67,0,16531.65,2023-07,7,Thursday
+2023-11-23,Clothing,Shoes,South,2.0,1239.93,0,2479.86,2023-11,11,Thursday
+2023-07-07,Electronics,Smartphone,East,12.0,7021.22,0,84254.65,2023-07,7,Friday
+2023-08-11,Electronics,Smartphone,North,8.0,8193.3,0,65546.38,2023-08,8,Friday
+2023-12-20,Electronics,Tablet,West,10.0,4611.38,0,46113.82,2023-12,12,Wednesday
+2023-11-14,Sports,Football,West,10.0,376.02,0,3760.21,2023-11,11,Tuesday
+2023-12-17,Clothing,T-Shirt,North,8.0,525.94,0,4207.52,2023-12,12,Sunday
+2023-08-19,Groceries,Rice,West,8.0,127.74,0,1021.94,2023-08,8,Saturday
+2023-11-24,Clothing,T-Shirt,South,4.0,464.04,0,1856.16,2023-11,11,Friday
+2023-10-16,Sports,Yoga Mat,North,2.0,496.29,0,992.59,2023-10,10,Monday
+2024-01-15,Sports,Yoga Mat,East,11.0,472.25,0,5194.73,2024-01,1,Monday
+2023-11-30,Sports,Cricket Bat,South,2.0,762.97,0,1525.94,2023-11,11,Thursday
+2023-10-26,Clothing,Jacket,South,13.0,1564.24,0,20335.07,2023-10,10,Thursday
+2023-10-05,Sports,Football,West,4.0,374.41,0,1497.64,2023-10,10,Thursday
+2024-01-12,Groceries,Oil,North,13.0,180.69,0,2348.92,2024-01,1,Friday
+2023-12-07,Sports,Dumbbells,East,5.0,1144.12,0,5720.61,2023-12,12,Thursday
+2023-11-02,Groceries,Oil,West,10.0,173.99,0,1739.88,2023-11,11,Thursday
+2024-01-13,Furniture,Table,West,13.0,5133.93,5,63404.07,2024-01,1,Saturday
+2023-10-29,Clothing,Jeans,South,7.0,1050.18,0,7351.27,2023-10,10,Sunday
+2023-07-03,Furniture,Shelf,West,14.0,1892.91,0,26500.74,2023-07,7,Monday
+2023-10-16,Sports,Dumbbells,West,1.0,1281.02,0,1281.02,2023-10,10,Monday
+2023-08-01,Clothing,Shoes,East,1.0,1327.18,0,1327.18,2023-08,8,Tuesday
+2023-11-19,Furniture,Table,North,4.0,4802.17,0,19208.67,2023-11,11,Sunday
+2023-07-02,Clothing,T-Shirt,North,11.0,472.96,0,5202.53,2023-07,7,Sunday
+2023-11-28,Groceries,Sugar,South,10.0,51.01,0,510.06,2023-11,11,Tuesday
+2023-11-20,Groceries,Oil,East,6.0,182.4,0,1094.38,2023-11,11,Monday
+2023-08-11,Furniture,Sofa,North,6.0,15951.29,0,95707.71,2023-08,8,Friday
+2023-11-11,Clothing,Jeans,South,3.0,1056.95,0,3170.84,2023-11,11,Saturday
+2023-12-10,Electronics,Headphones,North,2.0,1209.05,0,2418.11,2023-12,12,Sunday
+2023-07-10,Furniture,Table,West,9.0,5074.15,0,45667.33,2023-07,7,Monday
+2023-07-14,Electronics,Tablet,East,1.0,5105.23,5,4849.97,2023-07,7,Friday
+2023-12-16,Sports,Dumbbells,East,6.0,1114.2,0,6685.2,2023-12,12,Saturday
+2023-07-25,Sports,Football,West,4.0,365.48,5,1388.83,2023-07,7,Tuesday
+2023-09-16,Furniture,Chair,East,4.0,2962.72,0,11850.88,2023-09,9,Saturday
+2023-11-07,Sports,Yoga Mat,South,12.0,485.51,0,5826.08,2023-11,11,Tuesday
+2023-07-10,Sports,Yoga Mat,South,9.0,454.9,20,3275.31,2023-07,7,Monday
+2024-01-23,Sports,Yoga Mat,West,9.0,492.05,0,4428.43,2024-01,1,Tuesday
+2024-01-06,Sports,Cricket Bat,West,14.0,735.25,0,10293.46,2024-01,1,Saturday
+2023-07-04,Furniture,Chair,West,7.0,2836.39,0,19854.74,2023-07,7,Tuesday
+2023-08-21,Furniture,Shelf,North,4.0,2009.81,0,8039.24,2023-08,8,Monday
+2023-08-31,Sports,Dumbbells,East,13.0,1164.05,0,15132.6,2023-08,8,Thursday
+2023-11-10,Sports,Cricket Bat,South,14.0,758.82,0,10623.52,2023-11,11,Friday
+2023-09-17,Sports,Football,South,5.0,419.77,0,2098.86,2023-09,9,Sunday
+2024-01-29,Sports,Cricket Bat,North,10.0,757.64,20,6061.15,2024-01,1,Monday
+2023-12-07,Clothing,T-Shirt,North,4.0,486.17,0,1944.67,2023-12,12,Thursday
+2023-08-21,Groceries,Flour,North,7.0,55.79,0,390.54,2023-08,8,Monday
+2023-09-20,Clothing,Shoes,West,8.0,1379.72,0,11037.73,2023-09,9,Wednesday
+2023-07-21,Sports,Football,South,10.0,430.29,20,3442.31,2023-07,7,Friday
+2023-12-16,Electronics,Tablet,North,1.0,5307.82,0,5307.82,2023-12,12,Saturday
+2023-08-27,Electronics,Smartphone,South,12.0,7920.7,10,85543.55,2023-08,8,Sunday
+2024-01-30,Clothing,Shoes,East,8.0,1228.07,10,8842.07,2024-01,1,Tuesday
+2023-12-07,Sports,Yoga Mat,North,12.0,500.22,0,6002.64,2023-12,12,Thursday
+2023-09-25,Sports,Dumbbells,North,11.0,1237.14,10,12247.65,2023-09,9,Monday
+2023-11-10,Groceries,Sugar,North,4.0,52.38,0,209.5,2023-11,11,Friday
+2023-11-20,Furniture,Sofa,West,3.0,15483.08,0,46449.24,2023-11,11,Monday
+2023-07-05,Groceries,Oil,North,14.0,191.9,0,2686.59,2023-07,7,Wednesday
+2023-10-20,Clothing,Jeans,East,12.0,1078.7,5,12297.18,2023-10,10,Friday
+2024-01-23,Electronics,Laptop,South,2.0,9019.95,0,18039.91,2024-01,1,Tuesday
+2023-12-16,Furniture,Table,North,9.0,5029.3,0,45263.66,2023-12,12,Saturday
+2023-12-11,Clothing,Jeans,North,12.0,993.87,0,11926.47,2023-12,12,Monday
+2023-10-03,Sports,Cricket Bat,West,12.0,744.13,0,8929.57,2023-10,10,Tuesday
+2023-12-30,Electronics,Tablet,South,9.0,4871.19,0,43840.73,2023-12,12,Saturday
+2023-10-22,Furniture,Table,North,6.0,4772.84,15,24341.47,2023-10,10,Sunday
+2023-12-21,Furniture,Shelf,East,1.0,2057.3,0,2057.3,2023-12,12,Thursday
+2023-12-22,Electronics,Tablet,North,2.0,5135.04,0,10270.09,2023-12,12,Friday
+2023-09-24,Furniture,Shelf,East,6.0,2192.77,15,11183.13,2023-09,9,Sunday
+2023-07-02,Sports,Cricket Bat,South,13.0,828.61,0,10771.94,2023-07,7,Sunday
+2023-11-28,Clothing,Jacket,East,8.0,1451.75,0,11613.97,2023-11,11,Tuesday
+2023-12-31,Sports,Cricket Bat,North,3.0,766.65,0,2299.94,2023-12,12,Sunday
+2023-10-16,Sports,Football,East,9.0,419.84,0,3778.54,2023-10,10,Monday
+2023-09-10,Clothing,Jeans,West,1.0,1047.29,10,942.56,2023-09,9,Sunday
+2023-09-02,Furniture,Shelf,East,10.0,2061.99,0,20619.93,2023-09,9,Saturday
+2023-12-02,Sports,Dumbbells,South,2.0,1164.32,5,2212.21,2023-12,12,Saturday
+2023-09-28,Furniture,Shelf,South,10.0,1813.22,5,17225.57,2023-09,9,Thursday
+2023-10-29,Electronics,Smartphone,North,4.0,7239.43,0,28957.73,2023-10,10,Sunday
+2023-11-09,Groceries,Rice,South,13.0,123.44,5,1524.49,2023-11,11,Thursday
+2024-01-29,Groceries,Oil,North,6.0,187.04,0,1122.25,2024-01,1,Monday
+2023-12-20,Furniture,Shelf,North,4.0,1959.95,10,7055.82,2023-12,12,Wednesday
+2023-09-18,Sports,Football,East,10.0,403.91,0,4039.06,2023-09,9,Monday
+2023-11-24,Clothing,Jeans,South,12.0,1063.94,0,12767.34,2023-11,11,Friday
+2023-10-17,Groceries,Oil,West,12.0,190.26,5,2168.92,2023-10,10,Tuesday
+2023-12-23,Furniture,Shelf,East,13.0,1858.05,0,24154.67,2023-12,12,Saturday
+2023-10-24,Electronics,Smartphone,East,1.0,7646.32,5,7264.0,2023-10,10,Tuesday
+2023-11-20,Furniture,Shelf,East,6.0,2195.35,5,12513.51,2023-11,11,Monday
+2023-09-07,Electronics,Smartphone,West,9.0,7597.31,20,54700.65,2023-09,9,Thursday
+2023-10-21,Groceries,Rice,East,14.0,127.96,0,1791.45,2023-10,10,Saturday
+2023-08-20,Electronics,Headphones,North,5.0,1183.68,10,5326.58,2023-08,8,Sunday
+2023-10-01,Clothing,Jacket,North,5.0,1493.28,0,7466.38,2023-10,10,Sunday
+2023-09-28,Sports,Dumbbells,South,4.0,1091.05,15,3709.58,2023-09,9,Thursday
+2023-08-26,Groceries,Rice,West,4.0,126.37,0,505.49,2023-08,8,Saturday
+2023-08-26,Furniture,Shelf,West,4.0,2061.75,20,6597.6,2023-08,8,Saturday
+2023-09-24,Furniture,Table,South,12.0,4774.76,0,57297.18,2023-09,9,Sunday
+2023-12-29,Clothing,Shoes,West,10.0,1388.58,0,13885.76,2023-12,12,Friday
+2023-12-31,Electronics,Laptop,West,11.0,9124.39,15,85313.08,2023-12,12,Sunday
+2023-12-25,Electronics,Laptop,West,1.0,10542.66,0,10542.66,2023-12,12,Monday
+2024-01-19,Clothing,Shoes,West,4.0,1202.35,10,4328.46,2024-01,1,Friday
+2023-10-28,Sports,Football,South,14.0,417.42,20,4675.1,2023-10,10,Saturday
+2023-09-25,Clothing,T-Shirt,East,10.0,468.18,0,4681.81,2023-09,9,Monday
+2023-11-05,Groceries,Rice,North,12.0,116.39,0,1396.66,2023-11,11,Sunday
+2023-11-04,Clothing,T-Shirt,West,10.0,457.97,0,4579.66,2023-11,11,Saturday
+2023-08-30,Electronics,Laptop,West,13.0,10719.21,5,132382.21,2023-08,8,Wednesday
+2023-09-23,Clothing,T-Shirt,South,5.0,543.48,10,2445.66,2023-09,9,Saturday
+2023-11-21,Clothing,Jeans,South,3.0,1029.16,0,3087.49,2023-11,11,Tuesday
+2023-10-07,Furniture,Sofa,South,3.0,15857.78,0,47573.33,2023-10,10,Saturday
+2023-11-04,Sports,Dumbbells,South,4.0,1260.57,0,5042.28,2023-11,11,Saturday
+2023-10-24,Sports,Yoga Mat,South,12.0,474.6,15,4840.9,2023-10,10,Tuesday
+2023-10-21,Clothing,Shoes,South,2.0,1186.04,0,2372.08,2023-10,10,Saturday
+2023-07-06,Furniture,Chair,South,7.0,3093.04,10,19486.13,2023-07,7,Thursday
+2024-01-13,Clothing,Jacket,East,3.0,1407.74,0,4223.23,2024-01,1,Saturday
+2023-12-11,Furniture,Shelf,North,5.0,2052.81,5,9750.83,2023-12,12,Monday
+2024-01-28,Clothing,Jeans,West,6.0,1057.59,0,6345.56,2024-01,1,Sunday
+2023-07-27,Electronics,Rice,East,2.0,112.05,0,224.11,2023-07,7,Thursday
+2023-07-08,Furniture,Chair,East,5.0,3138.53,10,14123.41,2023-07,7,Saturday
+2024-01-14,Sports,Dumbbells,South,14.0,1099.11,10,13848.85,2024-01,1,Sunday
+2023-10-27,Furniture,Sofa,South,1.0,14752.3,20,11801.84,2023-10,10,Friday
+2023-12-09,Sports,Football,North,4.0,438.67,20,1403.73,2023-12,12,Saturday
+2023-07-27,Groceries,Flour,West,5.0,60.72,0,303.59,2023-07,7,Thursday
+2023-12-01,Electronics,Tablet,South,14.0,4878.05,20,54634.17,2023-12,12,Friday
+2023-10-24,Furniture,Chair,North,6.0,3023.47,5,17233.77,2023-10,10,Tuesday
+2024-01-10,Furniture,Chair,East,12.0,2974.57,0,35694.81,2024-01,1,Wednesday
+2023-09-14,Clothing,Jeans,East,12.0,1004.08,0,12048.98,2023-09,9,Thursday
+2024-01-06,Furniture,Shelf,South,1.0,1895.0,0,1895.0,2024-01,1,Saturday
+2023-09-20,Electronics,Headphones,East,10.0,1328.56,0,13285.59,2023-09,9,Wednesday
+2023-11-16,Electronics,Laptop,West,14.0,10957.11,0,153399.6,2023-11,11,Thursday
+2023-12-09,Furniture,Chair,West,2.0,2887.99,0,5775.98,2023-12,12,Saturday
+2023-07-01,Electronics,Tablet,West,8.0,4571.76,0,36574.05,2023-07,7,Saturday
+2023-11-30,Groceries,Sugar,South,6.0,48.6,0,291.62,2023-11,11,Thursday
+2023-08-15,Electronics,Laptop,North,4.0,10875.52,10,39151.88,2023-08,8,Tuesday
+2023-09-15,Electronics,Headphones,West,2.0,1338.17,10,2408.71,2023-09,9,Friday
+2023-09-29,Groceries,Flour,East,2.0,59.36,0,118.73,2023-09,9,Friday
+2024-01-06,Furniture,Chair,West,3.0,2946.67,10,7956.02,2024-01,1,Saturday
+2023-07-25,Groceries,Sugar,North,8.0,52.4,15,356.31,2023-07,7,Tuesday
+2023-12-26,Electronics,Headphones,South,3.0,1364.98,10,3685.44,2023-12,12,Tuesday
+2024-01-22,Furniture,Chair,East,9.0,2881.89,10,23343.31,2024-01,1,Monday
+2023-11-19,Furniture,Sofa,East,8.0,15610.02,0,124880.14,2023-11,11,Sunday
+2023-09-02,Electronics,Smartphone,North,1.0,7452.16,0,7452.16,2023-09,9,Saturday
+2024-01-03,Groceries,Rice,East,14.0,125.84,0,1761.71,2024-01,1,Wednesday
+2023-07-02,Furniture,Shelf,West,9.0,1931.2,0,17380.77,2023-07,7,Sunday
+2023-12-23,Sports,Football,North,14.0,393.35,0,5506.88,2023-12,12,Saturday
+2023-11-26,Clothing,T-Shirt,East,5.0,474.28,0,2371.4,2023-11,11,Sunday
+2024-01-17,Furniture,Chair,North,13.0,2718.68,10,31808.57,2024-01,1,Wednesday
+2023-09-03,Clothing,Shoes,West,8.0,1303.53,0,10428.26,2023-09,9,Sunday
+2023-12-21,Furniture,Table,West,9.0,4839.85,0,43558.63,2023-12,12,Thursday
+2023-07-20,Sports,Yoga Mat,South,9.0,519.22,0,4673.01,2023-07,7,Thursday
+2023-11-27,Furniture,Shelf,West,12.0,1994.07,0,23928.83,2023-11,11,Monday
+2023-09-29,Clothing,Shoes,South,7.0,1424.7,0,9972.91,2023-09,9,Friday
+2023-08-30,Electronics,Smartphone,North,12.0,7655.09,15,78081.88,2023-08,8,Wednesday
+2024-01-09,Groceries,Sugar,South,9.0,48.31,0,434.82,2024-01,1,Tuesday
+2023-09-22,Groceries,Sugar,North,8.0,50.91,0,407.27,2023-09,9,Friday
+2024-01-06,Electronics,Smartphone,North,8.0,6804.17,0,54433.4,2024-01,1,Saturday
+2023-12-24,Clothing,Jacket,North,14.0,1468.06,0,20552.84,2023-12,12,Sunday
+2023-08-06,Electronics,Laptop,West,1.0,10233.11,0,10233.11,2023-08,8,Sunday
+2023-12-30,Groceries,Flour,East,9.0,54.36,0,489.2,2023-12,12,Saturday
+2023-11-04,Groceries,Flour,North,14.0,55.98,0,783.75,2023-11,11,Saturday
+2024-01-16,Groceries,Sugar,West,13.0,52.14,0,677.82,2024-01,1,Tuesday
+2023-10-11,Electronics,Laptop,South,12.0,10641.33,0,127695.99,2023-10,10,Wednesday
+2023-12-05,Groceries,Oil,East,13.0,191.87,0,2494.25,2023-12,12,Tuesday
+2024-01-10,Furniture,Table,South,4.0,4882.86,0,19531.45,2024-01,1,Wednesday
+2023-12-03,Clothing,T-Shirt,East,8.0,524.07,0,4192.54,2023-12,12,Sunday
+2023-08-10,Electronics,Jacket,East,7.0,1472.82,0,10309.74,2023-08,8,Thursday
+2023-09-13,Clothing,Jeans,East,13.0,901.12,0,11714.61,2023-09,9,Wednesday
+2023-07-28,Electronics,Laptop,East,3.0,10446.9,0,31340.7,2023-07,7,Friday
+2023-11-08,Clothing,T-Shirt,South,14.0,463.29,0,6485.99,2023-11,11,Wednesday
+2023-09-03,Furniture,Sofa,East,7.0,15230.58,0,106614.09,2023-09,9,Sunday
+2023-11-04,Sports,Football,North,9.0,417.29,0,3755.59,2023-11,11,Saturday
+2023-10-15,Furniture,Chair,South,2.0,2941.36,0,5882.72,2023-10,10,Sunday
+2023-10-30,Electronics,Laptop,South,14.0,9891.85,5,131561.6,2023-10,10,Monday
+2023-12-19,Groceries,Flour,West,9.0,59.17,0,532.55,2023-12,12,Tuesday
+2023-10-26,Clothing,Jacket,North,4.0,1466.91,0,5867.65,2023-10,10,Thursday
+2023-12-12,Clothing,Shoes,West,7.0,1206.15,10,7598.72,2023-12,12,Tuesday
+2023-07-19,Electronics,Headphones,West,13.0,1303.48,0,16945.22,2023-07,7,Wednesday
+2023-11-03,Groceries,Flour,East,11.0,57.73,0,635.08,2023-11,11,Friday
+2023-12-23,Sports,Dumbbells,South,4.0,1218.24,0,4872.95,2023-12,12,Saturday
+2023-12-25,Furniture,Chair,North,5.0,2836.15,20,11344.59,2023-12,12,Monday
+2023-07-04,Groceries,Flour,North,10.0,54.47,0,544.68,2023-07,7,Tuesday
+2023-08-19,Groceries,Oil,East,6.0,189.22,0,1135.34,2023-08,8,Saturday
+2023-11-02,Clothing,T-Shirt,South,5.0,544.5,0,2722.5,2023-11,11,Thursday
+2024-01-17,Furniture,Table,West,1.0,4587.28,0,4587.28,2024-01,1,Wednesday
+2023-07-22,Furniture,Chair,North,4.0,3286.97,0,13147.88,2023-07,7,Saturday
+2023-09-24,Sports,Football,North,5.0,425.63,0,2128.13,2023-09,9,Sunday
+2023-10-17,Clothing,Jeans,West,3.0,934.5,0,2803.5,2023-10,10,Tuesday
+2023-11-16,Furniture,Chair,West,7.0,3025.89,0,21181.21,2023-11,11,Thursday
+2023-10-19,Sports,Yoga Mat,North,2.0,497.89,0,995.78,2023-10,10,Thursday
+2023-09-20,Electronics,Headphones,West,8.0,1253.75,5,9528.49,2023-09,9,Wednesday
+2023-09-23,Groceries,Rice,East,8.0,108.95,0,871.58,2023-09,9,Saturday
+2023-09-02,Furniture,Table,East,11.0,5408.37,5,56517.49,2023-09,9,Saturday
+2023-11-26,Sports,Yoga Mat,West,6.0,527.99,0,3167.96,2023-11,11,Sunday
+2023-12-16,Electronics,Tablet,West,14.0,4533.55,20,50775.81,2023-12,12,Saturday
+2023-08-17,Groceries,Flour,South,12.0,59.8,10,645.85,2023-08,8,Thursday
+2023-09-13,Clothing,Shoes,South,1.0,1315.29,0,1315.29,2023-09,9,Wednesday
+2024-01-25,Groceries,Flour,West,3.0,64.73,0,194.2,2024-01,1,Thursday
+2023-07-04,Furniture,Sofa,East,7.0,16367.05,0,114569.35,2023-07,7,Tuesday
+2023-12-20,Electronics,Tablet,West,1.0,5139.17,0,5139.17,2023-12,12,Wednesday
+2023-09-05,Groceries,Flour,South,11.0,54.37,20,478.45,2023-09,9,Tuesday
+2024-01-24,Sports,Yoga Mat,East,2.0,496.69,0,993.38,2024-01,1,Wednesday
+2023-11-15,Groceries,Flour,South,10.0,61.59,0,615.91,2023-11,11,Wednesday
+2023-11-29,Furniture,Table,North,3.0,4709.76,20,11303.43,2023-11,11,Wednesday
+2023-07-08,Groceries,Flour,South,10.0,63.94,0,639.42,2023-07,7,Saturday
+2023-07-25,Groceries,Rice,West,5.0,125.77,0,628.86,2023-07,7,Tuesday
+2024-01-17,Sports,Dumbbells,West,1.0,1281.95,0,1281.95,2024-01,1,Wednesday
+2024-01-22,Electronics,Smartphone,South,4.0,7359.68,0,29438.71,2024-01,1,Monday
+2023-11-19,Groceries,Sugar,East,12.0,50.77,0,609.24,2023-11,11,Sunday
+2023-10-31,Sports,Cricket Bat,East,6.0,766.97,0,4601.82,2023-10,10,Tuesday
+2023-11-21,Clothing,Jeans,West,6.0,909.14,0,5454.81,2023-11,11,Tuesday
+2023-12-06,Sports,Dumbbells,East,12.0,1286.14,0,15433.72,2023-12,12,Wednesday
+2023-08-22,Groceries,Oil,North,7.0,170.14,0,1190.96,2023-08,8,Tuesday
+2023-11-24,Sports,Cricket Bat,North,5.0,785.6,5,3731.58,2023-11,11,Friday
+2023-08-01,Electronics,Headphones,East,14.0,1287.04,10,16216.65,2023-08,8,Tuesday
+2023-10-22,Furniture,Shelf,West,14.0,1984.28,0,27779.87,2023-10,10,Sunday
+2023-07-22,Sports,Dumbbells,East,14.0,1203.84,0,16853.71,2023-07,7,Saturday
+2023-12-06,Clothing,Shoes,East,14.0,1398.24,10,17617.84,2023-12,12,Wednesday
+2023-08-18,Groceries,Rice,West,9.0,108.0,0,972.03,2023-08,8,Friday
+2024-01-30,Clothing,Jeans,West,6.0,1078.07,0,6468.4,2024-01,1,Tuesday
+2023-12-19,Electronics,Smartphone,North,9.0,6873.16,15,52579.65,2023-12,12,Tuesday
+2023-11-24,Electronics,Laptop,East,9.0,10684.36,0,96159.2,2023-11,11,Friday
+2023-08-20,Furniture,Table,East,13.0,4921.4,0,63978.2,2023-08,8,Sunday
+2023-11-22,Furniture,Sofa,North,10.0,13625.97,0,136259.67,2023-11,11,Wednesday
+2023-10-28,Furniture,Sofa,North,7.0,13512.19,0,94585.32,2023-10,10,Saturday
+2023-10-09,Sports,Yoga Mat,North,1.0,476.89,0,476.89,2023-10,10,Monday
+2023-10-02,Furniture,Sofa,North,9.0,13815.17,5,118119.74,2023-10,10,Monday
+2023-11-22,Furniture,Chair,South,5.0,2998.14,0,14990.71,2023-11,11,Wednesday
+2023-11-23,Electronics,Headphones,East,14.0,1369.35,0,19170.88,2023-11,11,Thursday
+2023-11-18,Electronics,Laptop,South,4.0,10699.63,0,42798.5,2023-11,11,Saturday
+2023-08-23,Electronics,Smartphone,East,8.0,7720.54,5,58676.11,2023-08,8,Wednesday
+2023-11-14,Sports,Cricket Bat,South,8.0,867.84,0,6942.74,2023-11,11,Tuesday
+2023-12-19,Groceries,Sugar,South,5.0,51.82,0,259.11,2023-12,12,Tuesday
+2023-07-13,Electronics,Tablet,North,9.0,5322.24,5,45505.19,2023-07,7,Thursday
+2023-08-22,Sports,Dumbbells,East,10.0,1082.62,0,10826.23,2023-08,8,Tuesday
+2023-10-08,Clothing,Jeans,North,14.0,981.75,0,13744.44,2023-10,10,Sunday
+2023-10-24,Electronics,Tablet,South,8.0,5223.81,10,37611.44,2023-10,10,Tuesday
+2023-09-03,Clothing,Shoes,South,4.0,1287.29,0,5149.15,2023-09,9,Sunday
+2024-01-02,Electronics,Tablet,West,12.0,4624.63,0,55495.5,2024-01,1,Tuesday
+2023-12-09,Groceries,Flour,South,5.0,57.19,0,285.93,2023-12,12,Saturday
+2023-08-24,Sports,Cricket Bat,North,10.0,754.78,0,7547.77,2023-08,8,Thursday
+2023-08-12,Furniture,Shelf,West,5.0,2057.55,20,8230.22,2023-08,8,Saturday
+2023-09-13,Groceries,Rice,West,8.0,126.8,5,963.66,2023-09,9,Wednesday
+2023-11-09,Sports,Football,East,8.0,364.34,0,2914.74,2023-11,11,Thursday
+2024-01-21,Clothing,Jeans,West,12.0,993.77,0,11925.21,2024-01,1,Sunday
+2023-10-27,Clothing,Shoes,North,5.0,1306.99,0,6534.93,2023-10,10,Friday
+2023-07-28,Groceries,Flour,West,6.0,58.39,0,350.33,2023-07,7,Friday
+2023-12-28,Groceries,Flour,North,8.0,61.63,0,493.05,2023-12,12,Thursday
+2023-09-03,Furniture,Sofa,East,1.0,16341.1,0,16341.1,2023-09,9,Sunday
+2023-12-06,Furniture,Chair,East,9.0,3112.96,0,28016.66,2023-12,12,Wednesday
+2023-08-21,Clothing,T-Shirt,West,9.0,493.78,0,4444.0,2023-08,8,Monday
+2023-07-15,Clothing,Jeans,East,13.0,1088.72,20,11322.73,2023-07,7,Saturday
+2023-08-15,Clothing,Jeans,South,13.0,990.73,0,12879.46,2023-08,8,Tuesday
+2023-10-16,Sports,Dumbbells,West,1.0,1111.95,20,889.56,2023-10,10,Monday
+2023-12-03,Clothing,Jacket,East,12.0,1637.1,0,19645.15,2023-12,12,Sunday
+2023-12-31,Groceries,Sugar,West,11.0,54.81,0,602.93,2023-12,12,Sunday
+2023-07-18,Groceries,Rice,North,3.0,112.23,0,336.68,2023-07,7,Tuesday
+2023-07-04,Clothing,Jeans,South,12.0,1057.46,15,10786.1,2023-07,7,Tuesday
+2023-08-12,Clothing,T-Shirt,East,5.0,544.2,20,2176.8,2023-08,8,Saturday
+2023-10-04,Sports,Football,West,4.0,378.84,0,1515.35,2023-10,10,Wednesday
+2023-09-26,Electronics,Headphones,West,2.0,1369.57,0,2739.14,2023-09,9,Tuesday
+2023-08-05,Electronics,Laptop,South,5.0,9753.0,0,48764.98,2023-08,8,Saturday
+2023-12-17,Groceries,Rice,West,12.0,112.27,0,1347.23,2023-12,12,Sunday
+2023-12-02,Groceries,Oil,North,9.0,176.5,10,1429.65,2023-12,12,Saturday
+2023-07-09,Sports,Football,West,6.0,390.85,15,1993.32,2023-07,7,Sunday
+2023-09-27,Groceries,Rice,West,13.0,119.56,0,1554.24,2023-09,9,Wednesday
+2023-12-10,Furniture,Chair,South,3.0,3269.47,0,9808.4,2023-12,12,Sunday
+2023-10-24,Electronics,Smartphone,North,13.0,7595.1,0,98736.28,2023-10,10,Tuesday
+2023-07-01,Furniture,Chair,South,10.0,3225.34,20,25802.7,2023-07,7,Saturday
+2023-08-10,Clothing,Jacket,East,9.0,1417.66,20,10207.17,2023-08,8,Thursday
+2023-12-16,Clothing,Shoes,North,13.0,1281.17,5,15822.48,2023-12,12,Saturday
+2023-09-14,Groceries,Rice,East,10.0,128.15,0,1281.52,2023-09,9,Thursday
+2023-11-26,Clothing,Shoes,North,14.0,1371.84,0,19205.75,2023-11,11,Sunday
+2023-11-13,Clothing,Shoes,North,9.0,1245.92,0,11213.29,2023-11,11,Monday
+2023-09-06,Furniture,Table,North,10.0,5439.7,0,54396.96,2023-09,9,Wednesday
+2023-07-27,Groceries,Flour,West,8.0,54.57,5,414.74,2023-07,7,Thursday
+2023-07-04,Sports,Dumbbells,West,3.0,1202.76,0,3608.27,2023-07,7,Tuesday
+2023-07-23,Sports,Dumbbells,West,13.0,1088.11,0,14145.42,2023-07,7,Sunday
+2024-01-04,Electronics,Laptop,North,6.0,9723.38,5,55423.27,2024-01,1,Thursday
+2023-07-03,Sports,Cricket Bat,West,3.0,727.39,0,2182.18,2023-07,7,Monday
+2023-12-11,Furniture,Table,East,9.0,5347.36,0,48126.2,2023-12,12,Monday
+2023-10-09,Clothing,Jeans,South,9.0,949.61,0,8546.51,2023-10,10,Monday
+2023-10-31,Electronics,Smartphone,West,6.0,7357.65,0,44145.87,2023-10,10,Tuesday
+2024-01-16,Sports,Football,North,1.0,389.48,0,389.48,2024-01,1,Tuesday
+2024-01-03,Clothing,Jeans,West,2.0,1055.07,0,2110.14,2024-01,1,Wednesday
+2023-10-09,Electronics,Headphones,North,6.0,1371.93,5,7820.02,2023-10,10,Monday
+2023-11-04,Groceries,Sugar,North,8.0,46.59,0,372.72,2023-11,11,Saturday
+2023-11-28,Groceries,Oil,North,10.0,188.24,10,1694.19,2023-11,11,Tuesday
+2023-12-16,Electronics,Smartphone,East,13.0,6962.33,0,90510.25,2023-12,12,Saturday
+2023-07-03,Furniture,Shelf,North,1.0,2079.43,5,1975.46,2023-07,7,Monday
+2023-09-03,Sports,Yoga Mat,West,1.0,487.08,0,487.08,2023-09,9,Sunday
+2023-09-21,Furniture,Table,North,11.0,5337.93,0,58717.22,2023-09,9,Thursday
+2023-12-09,Clothing,T-Shirt,South,13.0,458.83,0,5964.82,2023-12,12,Saturday
+2023-10-29,Sports,Yoga Mat,South,1.0,545.61,0,545.61,2023-10,10,Sunday
+2023-09-18,Electronics,Laptop,East,6.0,9236.06,20,44333.09,2023-09,9,Monday
+2023-07-02,Furniture,Shelf,East,8.0,2125.5,0,17004.01,2023-07,7,Sunday
+2023-09-21,Groceries,Oil,West,3.0,162.44,0,487.31,2023-09,9,Thursday
+2023-07-12,Furniture,Chair,North,14.0,2933.43,0,41068.04,2023-07,7,Wednesday
+2023-10-05,Furniture,Chair,South,5.0,3138.57,0,15692.86,2023-10,10,Thursday
+2023-08-19,Groceries,Rice,South,9.0,124.45,0,1120.06,2023-08,8,Saturday
+2023-12-14,Clothing,Jeans,East,4.0,1095.31,5,4162.19,2023-12,12,Thursday
+2023-11-25,Groceries,Sugar,South,13.0,48.25,15,533.19,2023-11,11,Saturday
+2023-08-31,Electronics,Laptop,West,13.0,10953.11,0,142390.47,2023-08,8,Thursday
+2023-08-31,Clothing,T-Shirt,West,9.0,522.74,5,4469.43,2023-08,8,Thursday
+2023-12-24,Electronics,Laptop,East,12.0,9147.17,0,109766.04,2023-12,12,Sunday
+2024-01-24,Clothing,T-Shirt,East,2.0,477.79,0,955.58,2024-01,1,Wednesday
+2023-11-25,Groceries,Rice,South,12.0,118.99,0,1427.91,2023-11,11,Saturday
+2023-08-03,Clothing,Jeans,North,6.0,1091.91,0,6551.46,2023-08,8,Thursday
+2023-10-04,Clothing,T-Shirt,North,6.0,480.33,0,2881.97,2023-10,10,Wednesday
+2024-01-12,Furniture,Table,North,1.0,4616.14,0,4616.14,2024-01,1,Friday
+2023-11-27,Sports,Yoga Mat,East,3.0,537.22,0,1611.67,2023-11,11,Monday
+2023-11-14,Furniture,Sofa,North,4.0,16317.87,0,65271.47,2023-11,11,Tuesday
+2023-10-14,Electronics,Laptop,South,6.0,10952.92,0,65717.51,2023-10,10,Saturday
+2023-12-25,Clothing,Jacket,South,3.0,1615.94,0,4847.82,2023-12,12,Monday
+2023-09-30,Clothing,Jacket,West,1.0,1513.05,0,1513.05,2023-09,9,Saturday
+2023-12-15,Clothing,Shoes,North,7.0,1220.87,10,7691.48,2023-12,12,Friday
+2023-09-01,Furniture,Sofa,West,1.0,14142.28,0,14142.28,2023-09,9,Friday
+2023-08-30,Clothing,Shoes,East,2.0,1359.46,0,2718.93,2023-08,8,Wednesday
+2023-10-02,Groceries,Sugar,South,7.0,53.38,10,336.32,2023-10,10,Monday
+2023-09-01,Groceries,Sugar,East,13.0,52.87,0,687.28,2023-09,9,Friday
+2023-09-29,Electronics,Headphones,West,14.0,1244.83,5,16556.25,2023-09,9,Friday
+2023-11-11,Electronics,Laptop,North,11.0,10075.66,0,110832.22,2023-11,11,Saturday
+2023-08-06,Furniture,Chair,South,9.0,2720.1,5,23256.84,2023-08,8,Sunday
+2023-10-15,Clothing,T-Shirt,South,11.0,519.5,0,5714.55,2023-10,10,Sunday
+2023-10-15,Furniture,Table,West,5.0,5282.93,0,26414.65,2023-10,10,Sunday
+2024-01-21,Groceries,Oil,North,4.0,183.25,0,732.99,2024-01,1,Sunday
+2023-09-06,Groceries,Oil,West,12.0,165.79,5,1890.05,2023-09,9,Wednesday
+2023-10-10,Clothing,T-Shirt,North,6.0,460.27,0,2761.59,2023-10,10,Tuesday
+2023-07-21,Electronics,Smartphone,West,2.0,8071.46,10,14528.63,2023-07,7,Friday
+2024-01-12,Furniture,Sofa,East,5.0,13522.99,15,57472.71,2024-01,1,Friday
+2023-07-23,Groceries,Sugar,South,9.0,48.57,0,437.12,2023-07,7,Sunday
+2023-08-24,Furniture,Shelf,North,14.0,2164.43,20,24241.65,2023-08,8,Thursday
+2023-12-24,Furniture,Table,South,10.0,4770.54,0,47705.44,2023-12,12,Sunday
+2023-11-14,Electronics,Laptop,North,6.0,10105.73,0,60634.39,2023-11,11,Tuesday
+2023-12-17,Electronics,Smartphone,North,7.0,8005.79,10,50436.51,2023-12,12,Sunday
+2023-11-04,Groceries,Oil,North,6.0,172.65,0,1035.92,2023-11,11,Saturday
+2023-10-24,Sports,Dumbbells,South,7.0,1182.12,5,7861.1,2023-10,10,Tuesday
+2023-11-11,Sports,Football,North,12.0,400.19,0,4802.3,2023-11,11,Saturday
+2023-11-03,Electronics,Smartphone,North,11.0,7847.57,10,77690.99,2023-11,11,Friday
+2023-10-23,Clothing,Jeans,East,4.0,922.76,0,3691.04,2023-10,10,Monday
+2023-08-16,Groceries,Oil,East,6.0,171.63,0,1029.8,2023-08,8,Wednesday
+2023-10-15,Furniture,Shelf,West,13.0,1964.91,5,24266.66,2023-10,10,Sunday
+2023-09-12,Electronics,Headphones,East,8.0,1351.52,0,10812.14,2023-09,9,Tuesday
+2023-11-18,Clothing,Jeans,East,6.0,1014.07,0,6084.4,2023-11,11,Saturday
+2023-09-02,Sports,Dumbbells,North,13.0,1159.96,0,15079.51,2023-09,9,Saturday
+2023-07-13,Clothing,T-Shirt,East,5.0,525.43,0,2627.14,2023-07,7,Thursday
+2023-08-22,Clothing,T-Shirt,East,1.0,450.91,5,428.36,2023-08,8,Tuesday
+2023-11-08,Electronics,Headphones,North,13.0,1332.37,0,17320.75,2023-11,11,Wednesday
+2023-08-23,Furniture,Shelf,North,12.0,2077.87,5,23687.73,2023-08,8,Wednesday
+2023-09-18,Sports,Cricket Bat,South,9.0,796.62,0,7169.56,2023-09,9,Monday
+2023-12-21,Groceries,Flour,North,14.0,61.77,0,864.83,2023-12,12,Thursday
+2023-07-22,Clothing,Shoes,West,6.0,1270.27,0,7621.6,2023-07,7,Saturday
+2023-10-24,Furniture,Sofa,West,9.0,16444.03,0,147996.23,2023-10,10,Tuesday
+2023-09-17,Sports,Cricket Bat,South,4.0,878.45,0,3513.8,2023-09,9,Sunday
+2023-07-03,Sports,Yoga Mat,East,6.0,521.88,0,3131.27,2023-07,7,Monday
+2023-10-24,Furniture,Sofa,West,11.0,15469.16,5,161652.69,2023-10,10,Tuesday
+2023-11-07,Groceries,Oil,East,14.0,192.32,0,2692.53,2023-11,11,Tuesday
+2024-01-23,Furniture,Table,North,9.0,5080.0,0,45719.99,2024-01,1,Tuesday
+2023-12-20,Clothing,T-Shirt,West,14.0,529.24,0,7409.35,2023-12,12,Wednesday
+2024-01-27,Electronics,Headphones,North,12.0,1361.94,0,16343.25,2024-01,1,Saturday
+2023-11-11,Electronics,Headphones,West,13.0,1210.32,0,15734.22,2023-11,11,Saturday
+2023-09-28,Groceries,Rice,West,4.0,128.46,0,513.85,2023-09,9,Thursday
+2024-01-05,Clothing,Shoes,South,13.0,1354.28,0,17605.64,2024-01,1,Friday
+2024-01-03,Groceries,Rice,West,2.0,118.2,15,200.93,2024-01,1,Wednesday
+2023-09-18,Furniture,Sofa,East,1.0,15252.99,0,15252.99,2023-09,9,Monday
+2023-11-23,Groceries,Oil,East,14.0,190.66,0,2669.31,2023-11,11,Thursday
+2023-12-13,Electronics,Headphones,East,3.0,1334.43,0,4003.29,2023-12,12,Wednesday
+2023-11-26,Sports,Dumbbells,West,10.0,1145.87,0,11458.74,2023-11,11,Sunday
+2024-01-23,Clothing,Jacket,North,4.0,1487.46,20,4759.89,2024-01,1,Tuesday
+2023-09-22,Furniture,Table,North,12.0,4649.68,0,55796.14,2023-09,9,Friday
+2023-09-08,Sports,Yoga Mat,South,13.0,536.84,0,6978.96,2023-09,9,Friday
+2023-08-15,Sports,Dumbbells,West,2.0,1267.05,0,2534.1,2023-08,8,Tuesday
+2023-12-04,Groceries,Sugar,West,7.0,54.96,10,346.26,2023-12,12,Monday
+2023-12-29,Clothing,Shoes,East,13.0,1186.57,0,15425.45,2023-12,12,Friday
+2024-01-05,Furniture,Shelf,East,11.0,2121.6,10,21003.89,2024-01,1,Friday
+2023-10-03,Sports,Yoga Mat,East,13.0,480.85,20,5000.81,2023-10,10,Tuesday
+2023-12-29,Groceries,Flour,North,11.0,54.16,0,595.81,2023-12,12,Friday
+2023-12-13,Sports,Yoga Mat,South,14.0,540.58,5,7189.67,2023-12,12,Wednesday
+2024-01-23,Furniture,Shelf,East,11.0,1801.24,15,16841.57,2024-01,1,Tuesday
+2023-11-15,Sports,Cricket Bat,North,3.0,811.94,20,1948.65,2023-11,11,Wednesday
+2023-09-12,Groceries,Flour,South,13.0,58.67,0,762.72,2023-09,9,Tuesday
+2023-11-16,Groceries,Flour,West,14.0,58.46,0,818.41,2023-11,11,Thursday
+2023-11-26,Groceries,Rice,East,12.0,119.86,10,1294.48,2023-11,11,Sunday
+2023-11-30,Clothing,Shoes,South,14.0,1182.96,0,16561.44,2023-11,11,Thursday
+2023-12-29,Clothing,Jacket,East,2.0,1382.1,15,2349.56,2023-12,12,Friday
+2023-12-16,Furniture,Chair,East,11.0,3117.24,0,34289.66,2023-12,12,Saturday
+2023-09-03,Clothing,Jeans,East,7.0,1018.84,0,7131.88,2023-09,9,Sunday
+2023-12-22,Furniture,Table,South,1.0,5336.3,0,5336.3,2023-12,12,Friday
+2023-12-08,Furniture,Table,West,7.0,4670.5,0,32693.5,2023-12,12,Friday
+2023-11-08,Furniture,Table,South,12.0,4987.5,0,59849.98,2023-11,11,Wednesday
+2023-12-24,Sports,Football,North,6.0,410.38,0,2462.27,2023-12,12,Sunday
+2023-12-15,Groceries,Sugar,West,11.0,45.52,0,500.72,2023-12,12,Friday
+2023-11-05,Clothing,Jeans,North,4.0,1075.12,10,3870.43,2023-11,11,Sunday
+2023-08-14,Groceries,Flour,West,11.0,64.63,0,710.96,2023-08,8,Monday
+2023-09-11,Sports,Yoga Mat,West,3.0,469.12,0,1407.35,2023-09,9,Monday
+2023-10-27,Electronics,Headphones,East,9.0,1289.91,10,10448.27,2023-10,10,Friday
+2023-11-24,Clothing,Jeans,North,14.0,976.14,0,13665.99,2023-11,11,Friday
+2023-07-20,Furniture,Table,South,2.0,4767.61,0,9535.22,2023-07,7,Thursday
+2023-09-22,Furniture,Sofa,North,3.0,16454.81,0,49364.44,2023-09,9,Friday
+2023-10-12,Furniture,Shelf,East,11.0,1929.54,0,21224.9,2023-10,10,Thursday
+2023-07-28,Furniture,Table,East,1.0,4852.73,0,4852.73,2023-07,7,Friday
+2023-09-24,Furniture,Chair,South,4.0,2787.22,0,11148.9,2023-09,9,Sunday
+2023-07-11,Clothing,Jacket,East,12.0,1534.14,0,18409.71,2023-07,7,Tuesday
+2023-11-29,Clothing,Shoes,West,3.0,1169.92,0,3509.75,2023-11,11,Wednesday
+2023-08-26,Electronics,Laptop,East,7.0,9113.05,0,63791.32,2023-08,8,Saturday
+2023-09-27,Electronics,Smartphone,North,2.0,7749.79,5,14724.59,2023-09,9,Wednesday
+2023-09-01,Clothing,Jacket,East,7.0,1600.96,20,8965.4,2023-09,9,Friday
+2024-01-29,Electronics,Tablet,West,2.0,4969.87,0,9939.75,2024-01,1,Monday
+2024-01-27,Furniture,Shelf,South,12.0,1943.59,10,20990.76,2024-01,1,Saturday
+2023-08-08,Clothing,Shoes,East,4.0,1277.21,0,5108.86,2023-08,8,Tuesday
+2023-11-11,Sports,Cricket Bat,North,3.0,836.75,0,2510.25,2023-11,11,Saturday
+2023-09-10,Furniture,Shelf,East,9.0,2095.59,0,18860.33,2023-09,9,Sunday
+2024-01-11,Furniture,Chair,South,12.0,2993.46,0,35921.53,2024-01,1,Thursday
+2023-09-10,Sports,Football,West,14.0,370.51,0,5187.16,2023-09,9,Sunday
+2024-01-03,Groceries,Oil,East,12.0,182.04,10,1966.08,2024-01,1,Wednesday
+2023-09-27,Sports,Football,West,9.0,379.26,0,3413.35,2023-09,9,Wednesday
+2023-11-27,Furniture,Sofa,East,4.0,13501.06,10,48603.82,2023-11,11,Monday
+2024-01-21,Clothing,T-Shirt,West,1.0,464.27,0,464.27,2024-01,1,Sunday
+2023-08-27,Sports,Cricket Bat,West,8.0,866.23,0,6929.87,2023-08,8,Sunday
+2024-01-03,Groceries,Oil,East,13.0,178.85,0,2325.06,2024-01,1,Wednesday
+2023-10-27,Electronics,Laptop,West,2.0,10519.8,0,21039.59,2023-10,10,Friday
+2023-10-02,Sports,Dumbbells,South,2.0,1120.04,0,2240.07,2023-10,10,Monday
+2023-08-22,Furniture,Table,West,7.0,5125.3,0,35877.08,2023-08,8,Tuesday
+2023-12-29,Electronics,Tablet,North,1.0,5294.95,5,5030.2,2023-12,12,Friday
+2023-11-17,Electronics,Tablet,East,1.0,5272.33,15,4481.48,2023-11,11,Friday
+2023-09-03,Groceries,Oil,West,11.0,190.85,0,2099.37,2023-09,9,Sunday
+2023-10-03,Groceries,Flour,East,1.0,56.53,0,56.53,2023-10,10,Tuesday
+2023-11-28,Sports,Cricket Bat,West,8.0,780.99,0,6247.95,2023-11,11,Tuesday
+2023-08-23,Sports,Cricket Bat,West,8.0,842.98,0,6743.87,2023-08,8,Wednesday
+2023-11-26,Groceries,Sugar,North,3.0,47.94,0,143.81,2023-11,11,Sunday
+2023-07-06,Furniture,Sofa,North,3.0,14075.99,0,42227.97,2023-07,7,Thursday
+2023-09-06,Sports,Yoga Mat,West,6.0,476.79,0,2860.75,2023-09,9,Wednesday
+2023-08-27,Electronics,T-Shirt,West,1.0,519.58,0,519.58,2023-08,8,Sunday
+2023-10-07,Groceries,Oil,West,14.0,164.84,0,2307.79,2023-10,10,Saturday
+2023-08-17,Electronics,Smartphone,South,8.0,7560.5,20,48387.18,2023-08,8,Thursday
+2023-12-02,Clothing,Shoes,South,9.0,1231.45,5,10528.89,2023-12,12,Saturday
+2023-08-03,Sports,Cricket Bat,East,3.0,758.52,0,2275.55,2023-08,8,Thursday
+2023-11-25,Clothing,T-Shirt,South,8.0,506.77,15,3446.06,2023-11,11,Saturday
+2023-07-27,Sports,Yoga Mat,South,1.0,449.79,0,449.79,2023-07,7,Thursday
+2023-12-22,Sports,Dumbbells,South,2.0,1284.4,0,2568.8,2023-12,12,Friday
+2023-09-25,Furniture,Sofa,West,7.0,13820.25,0,96741.75,2023-09,9,Monday
+2023-10-30,Clothing,Jeans,East,5.0,985.01,10,4432.52,2023-10,10,Monday
+2023-10-24,Sports,Football,North,6.0,413.54,15,2109.03,2023-10,10,Tuesday
+2023-07-25,Furniture,Sofa,South,5.0,15249.8,0,76248.99,2023-07,7,Tuesday
+2023-10-16,Electronics,Headphones,West,7.0,1340.22,15,7974.31,2023-10,10,Monday
+2023-10-12,Furniture,Sofa,South,7.0,15598.03,0,109186.21,2023-10,10,Thursday
+2024-01-16,Clothing,T-Shirt,West,7.0,474.44,5,3155.05,2024-01,1,Tuesday
+2023-08-24,Clothing,T-Shirt,North,5.0,460.95,20,1843.79,2023-08,8,Thursday
+2023-08-28,Sports,Cricket Bat,North,2.0,837.17,0,1674.34,2023-08,8,Monday
+2023-09-14,Groceries,Sugar,West,7.0,46.73,0,327.08,2023-09,9,Thursday
+2023-12-09,Sports,Dumbbells,East,7.0,1106.85,0,7747.92,2023-12,12,Saturday
+2023-08-09,Electronics,Headphones,South,5.0,1328.61,0,6643.05,2023-08,8,Wednesday
+2023-11-26,Clothing,Jeans,South,1.0,914.37,10,822.94,2023-11,11,Sunday
+2023-09-28,Electronics,Laptop,South,13.0,9168.46,0,119189.98,2023-09,9,Thursday
+2023-10-18,Sports,Football,East,14.0,389.5,10,4907.74,2023-10,10,Wednesday
+2023-12-06,Sports,Yoga Mat,North,5.0,469.48,0,2347.42,2023-12,12,Wednesday
+2023-08-18,Electronics,Football,South,7.0,401.52,0,2810.64,2023-08,8,Friday
+2023-11-11,Sports,Football,West,6.0,411.3,0,2467.81,2023-11,11,Saturday
+2023-07-14,Furniture,Chair,North,14.0,2740.16,0,38362.19,2023-07,7,Friday
+2023-12-10,Groceries,Flour,East,1.0,61.78,0,61.78,2023-12,12,Sunday
+2023-12-23,Groceries,Sugar,South,12.0,53.15,0,637.76,2023-12,12,Saturday
+2023-08-19,Electronics,Headphones,East,1.0,1284.48,5,1220.26,2023-08,8,Saturday
+2023-12-12,Clothing,Shoes,South,14.0,1216.33,0,17028.57,2023-12,12,Tuesday
+2023-11-09,Furniture,Shelf,South,13.0,1887.09,0,24532.19,2023-11,11,Thursday
+2023-09-09,Sports,Football,West,8.0,396.18,0,3169.41,2023-09,9,Saturday
+2023-07-30,Sports,Cricket Bat,West,10.0,769.41,0,7694.09,2023-07,7,Sunday
+2023-08-29,Sports,Cricket Bat,East,2.0,850.85,0,1701.7,2023-08,8,Tuesday
+2023-12-31,Sports,Football,South,10.0,378.02,0,3780.24,2023-12,12,Sunday
+2023-08-01,Sports,Yoga Mat,South,10.0,533.35,0,5333.52,2023-08,8,Tuesday
+2024-01-28,Electronics,Laptop,South,6.0,9649.46,0,57896.74,2024-01,1,Sunday
+2023-08-12,Groceries,Oil,East,1.0,187.08,0,187.08,2023-08,8,Saturday
+2023-11-10,Electronics,Laptop,East,6.0,10639.79,0,63838.74,2023-11,11,Friday
+2023-10-20,Electronics,Tablet,South,7.0,4764.98,20,26683.86,2023-10,10,Friday
+2023-09-14,Electronics,Rice,West,7.0,119.03,0,833.22,2023-09,9,Thursday
+2023-07-23,Groceries,Rice,North,10.0,122.95,0,1229.46,2023-07,7,Sunday
+2023-07-30,Furniture,Shelf,East,9.0,1863.16,0,16768.42,2023-07,7,Sunday
+2023-08-27,Electronics,Smartphone,South,14.0,6899.45,0,96592.28,2023-08,8,Sunday
+2023-07-10,Groceries,Sugar,West,3.0,47.35,10,127.84,2023-07,7,Monday
+2024-01-25,Sports,Yoga Mat,East,14.0,535.77,15,6375.63,2024-01,1,Thursday
+2023-09-13,Clothing,Jeans,South,1.0,901.04,10,810.93,2023-09,9,Wednesday
+2023-07-06,Groceries,Oil,West,9.0,190.35,0,1713.11,2023-07,7,Thursday
+2023-09-15,Clothing,Shoes,West,4.0,1422.09,0,5688.37,2023-09,9,Friday
+2023-09-17,Groceries,Flour,East,8.0,64.85,0,518.81,2023-09,9,Sunday
+2023-08-12,Furniture,Shelf,North,1.0,1887.77,0,1887.77,2023-08,8,Saturday
+2023-09-07,Furniture,Chair,West,10.0,2756.3,0,27562.97,2023-09,9,Thursday
+2023-10-09,Sports,Yoga Mat,West,14.0,477.02,0,6678.26,2023-10,10,Monday
+2023-11-02,Sports,Dumbbells,West,5.0,1253.56,0,6267.81,2023-11,11,Thursday
+2023-10-14,Furniture,Sofa,North,5.0,15915.24,5,75597.37,2023-10,10,Saturday
+2023-07-25,Furniture,Chair,West,6.0,2906.97,0,17441.8,2023-07,7,Tuesday
+2023-10-08,Clothing,T-Shirt,South,14.0,488.21,0,6834.98,2023-10,10,Sunday
+2023-10-26,Sports,Yoga Mat,South,13.0,483.51,0,6285.67,2023-10,10,Thursday
+2023-11-24,Furniture,Chair,East,6.0,2843.37,0,17060.23,2023-11,11,Friday
+2023-08-01,Electronics,Tablet,North,4.0,4604.67,0,18418.68,2023-08,8,Tuesday
+2024-01-02,Groceries,Rice,South,4.0,114.5,0,457.98,2024-01,1,Tuesday
+2023-10-03,Clothing,T-Shirt,South,7.0,460.8,0,3225.63,2023-10,10,Tuesday
+2024-01-05,Groceries,Rice,North,3.0,131.64,5,375.19,2024-01,1,Friday
+2023-11-07,Groceries,Sugar,South,2.0,48.3,0,96.61,2023-11,11,Tuesday
+2023-09-26,Electronics,Yoga Mat,East,1.0,461.99,0,461.99,2023-09,9,Tuesday
+2023-11-17,Clothing,Jacket,South,1.0,1615.9,20,1292.72,2023-11,11,Friday
+2023-12-28,Electronics,Headphones,West,10.0,1374.72,0,13747.22,2023-12,12,Thursday
+2023-12-01,Furniture,Shelf,East,11.0,2190.56,0,24096.21,2023-12,12,Friday
+2024-01-11,Sports,Yoga Mat,West,10.0,537.88,15,4571.98,2024-01,1,Thursday
+2023-07-10,Electronics,Tablet,North,12.0,5441.97,0,65303.68,2023-07,7,Monday
+2023-08-16,Electronics,Smartphone,South,5.0,7724.61,0,38623.04,2023-08,8,Wednesday
+2023-10-15,Electronics,Tablet,South,11.0,5233.1,0,57564.15,2023-10,10,Sunday
+2023-07-12,Clothing,T-Shirt,South,8.0,461.71,0,3693.71,2023-07,7,Wednesday
+2023-12-23,Clothing,Shoes,North,4.0,1294.51,5,4919.13,2023-12,12,Saturday
+2023-11-29,Groceries,Sugar,West,6.0,47.96,0,287.76,2023-11,11,Wednesday
+2023-07-12,Clothing,T-Shirt,East,5.0,506.67,0,2533.36,2023-07,7,Wednesday
+2023-09-16,Sports,Football,South,5.0,407.05,0,2035.26,2023-09,9,Saturday
+2024-01-14,Clothing,Shoes,South,4.0,1426.68,5,5421.38,2024-01,1,Sunday
+2023-10-04,Sports,Dumbbells,West,1.0,1279.94,0,1279.94,2023-10,10,Wednesday
+2023-10-17,Groceries,Flour,West,11.0,54.98,15,514.06,2023-10,10,Tuesday
+2024-01-22,Sports,Dumbbells,East,7.0,1083.0,5,7201.92,2024-01,1,Monday
+2023-11-19,Electronics,Laptop,East,13.0,9684.49,0,125898.41,2023-11,11,Sunday
+2023-08-23,Furniture,Chair,North,12.0,3088.84,0,37066.11,2023-08,8,Wednesday
+2023-10-31,Furniture,Sofa,West,14.0,13853.73,0,193952.25,2023-10,10,Tuesday
+2023-09-21,Groceries,Rice,West,14.0,108.31,0,1516.33,2023-09,9,Thursday
+2023-08-04,Sports,Yoga Mat,West,5.0,500.44,0,2502.22,2023-08,8,Friday
+2024-01-10,Electronics,Headphones,South,13.0,1426.0,0,18537.99,2024-01,1,Wednesday
+2023-09-25,Electronics,Tablet,West,11.0,5328.66,20,46892.18,2023-09,9,Monday
+2023-07-16,Groceries,Rice,South,3.0,129.39,0,388.17,2023-07,7,Sunday
+2023-11-06,Clothing,T-Shirt,East,1.0,497.91,10,448.12,2023-11,11,Monday
+2023-12-08,Sports,Dumbbells,East,3.0,1256.19,0,3768.58,2023-12,12,Friday
+2023-10-17,Furniture,Shelf,West,4.0,2100.34,10,7561.22,2023-10,10,Tuesday
+2023-12-20,Groceries,Oil,East,11.0,168.72,0,1855.91,2023-12,12,Wednesday
+2023-12-28,Furniture,Shelf,East,13.0,2138.91,0,27805.88,2023-12,12,Thursday
+2023-09-28,Furniture,Shelf,South,3.0,1990.4,0,5971.2,2023-09,9,Thursday
+2023-12-31,Furniture,Chair,West,3.0,3198.38,20,7676.12,2023-12,12,Sunday
+2023-12-02,Groceries,Oil,South,11.0,163.5,0,1798.47,2023-12,12,Saturday
+2023-12-17,Furniture,Table,North,12.0,5396.86,10,58286.04,2023-12,12,Sunday
+2023-12-22,Groceries,Sugar,South,8.0,45.75,15,311.08,2023-12,12,Friday
+2023-12-01,Furniture,Chair,West,6.0,3032.87,0,18197.2,2023-12,12,Friday
+2023-08-22,Sports,Cricket Bat,South,8.0,866.77,20,5547.34,2023-08,8,Tuesday
+2024-01-01,Sports,Football,South,4.0,413.02,0,1652.07,2024-01,1,Monday
+2023-10-30,Electronics,Headphones,South,11.0,1265.23,0,13917.56,2023-10,10,Monday
+2023-07-28,Sports,Yoga Mat,South,11.0,545.84,0,6004.22,2023-07,7,Friday
+2023-12-11,Electronics,Yoga Mat,North,14.0,465.26,0,6513.64,2023-12,12,Monday
+2023-12-05,Electronics,Headphones,West,4.0,1273.2,0,5092.81,2023-12,12,Tuesday
+2023-10-14,Electronics,Headphones,South,11.0,1340.49,0,14745.36,2023-10,10,Saturday
+2023-09-02,Furniture,Table,South,7.0,4913.98,5,32677.95,2023-09,9,Saturday
+2023-12-16,Electronics,Smartphone,North,10.0,7465.13,0,74651.29,2023-12,12,Saturday
+2023-08-21,Sports,Football,South,1.0,369.22,0,369.22,2023-08,8,Monday
+2023-11-09,Clothing,Shoes,North,11.0,1350.49,0,14855.41,2023-11,11,Thursday
+2023-08-04,Clothing,T-Shirt,North,8.0,483.58,10,3481.77,2023-08,8,Friday
+2023-08-12,Clothing,Shoes,East,11.0,1323.1,0,14554.12,2023-08,8,Saturday
+2023-07-16,Furniture,Shelf,North,3.0,1859.65,0,5578.94,2023-07,7,Sunday
+2023-08-08,Furniture,Chair,North,14.0,3152.03,0,44128.41,2023-08,8,Tuesday
+2023-07-22,Furniture,Table,South,11.0,5290.35,15,49464.79,2023-07,7,Saturday
+2023-12-28,Furniture,Table,South,7.0,5177.46,0,36242.19,2023-12,12,Thursday
+2023-11-11,Clothing,Jacket,South,6.0,1529.98,10,8261.89,2023-11,11,Saturday
+2023-10-03,Groceries,Rice,South,14.0,130.46,0,1826.47,2023-10,10,Tuesday
+2023-07-12,Electronics,Smartphone,North,6.0,7675.87,0,46055.24,2023-07,7,Wednesday
+2023-07-29,Sports,Dumbbells,East,1.0,1215.04,0,1215.04,2023-07,7,Saturday
+2023-10-25,Clothing,Shoes,East,12.0,1183.28,0,14199.31,2023-10,10,Wednesday
+2023-12-13,Groceries,Oil,West,5.0,194.6,10,875.7,2023-12,12,Wednesday
+2023-10-31,Clothing,Jacket,West,2.0,1428.39,0,2856.78,2023-10,10,Tuesday
+2023-11-11,Clothing,Shoes,East,10.0,1372.89,0,13728.89,2023-11,11,Saturday
+2023-11-19,Groceries,Sugar,East,7.0,51.05,0,357.36,2023-11,11,Sunday
+2023-12-20,Electronics,Laptop,South,6.0,9118.26,0,54709.57,2023-12,12,Wednesday
+2024-01-03,Clothing,T-Shirt,West,10.0,503.29,0,5032.91,2024-01,1,Wednesday
+2023-11-08,Sports,Yoga Mat,East,3.0,523.18,0,1569.54,2023-11,11,Wednesday
+2023-10-19,Groceries,Oil,West,6.0,180.42,0,1082.53,2023-10,10,Thursday
+2023-11-09,Clothing,Shoes,East,3.0,1185.22,0,3555.66,2023-11,11,Thursday
+2023-07-09,Sports,Yoga Mat,West,12.0,474.86,0,5698.31,2023-07,7,Sunday
+2023-11-29,Clothing,T-Shirt,South,1.0,513.53,0,513.53,2023-11,11,Wednesday
+2024-01-16,Groceries,Sugar,South,8.0,49.52,15,336.71,2024-01,1,Tuesday
+2023-12-01,Electronics,Laptop,West,14.0,10036.12,0,140505.68,2023-12,12,Friday
+2023-11-11,Electronics,Headphones,East,5.0,1415.65,0,7078.23,2023-11,11,Saturday
+2023-07-28,Sports,Yoga Mat,South,2.0,516.2,0,1032.41,2023-07,7,Friday
+2023-12-02,Furniture,Sofa,West,9.0,14745.35,0,132708.11,2023-12,12,Saturday
+2023-09-05,Electronics,Tablet,South,10.0,5098.34,5,48434.23,2023-09,9,Tuesday
+2023-07-25,Sports,Cricket Bat,North,4.0,747.71,5,2841.3,2023-07,7,Tuesday
+2023-08-14,Clothing,Jeans,East,2.0,965.43,5,1834.32,2023-08,8,Monday
+2023-12-30,Sports,Football,East,11.0,426.43,0,4690.75,2023-12,12,Saturday
+2023-10-26,Clothing,Jeans,South,13.0,943.99,0,12271.83,2023-10,10,Thursday
+2024-01-30,Groceries,Flour,East,7.0,54.2,0,379.4,2024-01,1,Tuesday
+2023-09-30,Furniture,Sofa,West,12.0,15234.06,10,164527.89,2023-09,9,Saturday
+2023-11-03,Groceries,Sugar,North,1.0,54.57,10,49.11,2023-11,11,Friday
+2023-08-07,Groceries,Sugar,West,13.0,51.19,0,665.42,2023-08,8,Monday
+2024-01-04,Furniture,Shelf,East,13.0,1852.28,0,24079.61,2024-01,1,Thursday
+2023-09-23,Sports,Football,West,9.0,391.74,0,3525.7,2023-09,9,Saturday
+2023-12-18,Groceries,Sugar,East,11.0,49.18,0,541.02,2023-12,12,Monday
+2024-01-23,Groceries,Oil,East,1.0,185.61,0,185.61,2024-01,1,Tuesday
+2024-01-26,Groceries,Rice,West,8.0,125.81,0,1006.52,2024-01,1,Friday
+2023-12-23,Clothing,Jacket,South,4.0,1558.76,0,6235.05,2023-12,12,Saturday
+2023-07-31,Sports,Cricket Bat,North,5.0,836.56,0,4182.79,2023-07,7,Monday
+2023-11-25,Sports,Cricket Bat,East,5.0,864.83,0,4324.16,2023-11,11,Saturday
+2023-07-25,Furniture,Chair,South,10.0,2702.98,0,27029.77,2023-07,7,Tuesday
+2023-11-11,Electronics,Laptop,South,13.0,9636.42,0,125273.4,2023-11,11,Saturday
+2023-10-07,Groceries,Flour,North,1.0,55.1,0,55.1,2023-10,10,Saturday
+2023-09-26,Electronics,Tablet,North,13.0,4752.66,0,61784.61,2023-09,9,Tuesday
+2023-11-03,Electronics,Laptop,North,11.0,10175.17,0,111926.87,2023-11,11,Friday
+2024-01-27,Sports,Yoga Mat,East,9.0,523.94,15,4008.11,2024-01,1,Saturday
+2023-12-09,Electronics,Smartphone,East,12.0,7934.98,0,95219.74,2023-12,12,Saturday
+2023-11-11,Electronics,Laptop,North,5.0,9852.01,0,49260.07,2023-11,11,Saturday
+2023-07-10,Groceries,Flour,East,14.0,62.58,0,876.1,2023-07,7,Monday
+2023-07-15,Furniture,Chair,North,4.0,3088.6,0,12354.39,2023-07,7,Saturday
+2024-01-25,Electronics,Smartphone,West,3.0,7585.1,5,21617.52,2024-01,1,Thursday
+2023-11-23,Sports,Dumbbells,East,2.0,1274.8,0,2549.59,2023-11,11,Thursday
+2023-10-03,Sports,Football,North,9.0,429.3,0,3863.74,2023-10,10,Tuesday
+2023-07-11,Electronics,Smartphone,North,3.0,8103.75,0,24311.26,2023-07,7,Tuesday
+2023-07-12,Furniture,Shelf,North,5.0,1894.68,5,8999.72,2023-07,7,Wednesday
+2023-08-25,Furniture,Sofa,South,12.0,14128.13,20,135630.04,2023-08,8,Friday
+2024-01-22,Sports,Yoga Mat,North,10.0,527.13,5,5007.76,2024-01,1,Monday
+2023-10-11,Electronics,Laptop,South,12.0,9412.69,0,112952.33,2023-10,10,Wednesday
+2023-09-13,Clothing,Jacket,South,6.0,1443.02,0,8658.1,2023-09,9,Wednesday
+2023-11-03,Groceries,Sugar,East,14.0,52.83,15,628.72,2023-11,11,Friday
+2023-12-30,Furniture,Sofa,North,3.0,16037.3,0,48111.91,2023-12,12,Saturday
+2024-01-27,Furniture,Sofa,South,1.0,13686.38,0,13686.38,2024-01,1,Saturday
+2023-09-18,Groceries,Sugar,South,4.0,49.86,0,199.43,2023-09,9,Monday
+2023-12-02,Sports,Cricket Bat,East,10.0,841.29,0,8412.91,2023-12,12,Saturday
+2023-07-29,Clothing,Jacket,South,14.0,1448.52,0,20279.26,2023-07,7,Saturday
+2023-10-23,Groceries,Oil,East,14.0,173.23,10,2182.75,2023-10,10,Monday
+2023-09-28,Sports,Football,East,5.0,413.58,0,2067.88,2023-09,9,Thursday
+2023-07-20,Groceries,Sugar,East,6.0,53.59,0,321.51,2023-07,7,Thursday
+2024-01-16,Electronics,Laptop,East,8.0,10292.65,0,82341.16,2024-01,1,Tuesday
+2023-10-12,Groceries,Oil,North,7.0,187.83,0,1314.8,2023-10,10,Thursday
+2023-10-31,Furniture,Sofa,North,11.0,15528.9,0,170817.88,2023-10,10,Tuesday
+2024-01-03,Furniture,Chair,North,1.0,2975.55,10,2677.99,2024-01,1,Wednesday
+2024-01-06,Groceries,Sugar,East,3.0,53.39,0,160.17,2024-01,1,Saturday
+2023-10-03,Sports,Cricket Bat,East,1.0,767.72,0,767.72,2023-10,10,Tuesday
+2024-01-22,Clothing,Jeans,South,2.0,908.53,20,1453.65,2024-01,1,Monday
+2023-07-08,Clothing,Shoes,East,3.0,1332.68,10,3598.23,2023-07,7,Saturday
+2023-10-04,Clothing,Shoes,West,13.0,1205.28,0,15668.62,2023-10,10,Wednesday
+2023-08-03,Electronics,Laptop,North,14.0,9510.33,0,133144.58,2023-08,8,Thursday
+2024-01-15,Sports,Football,South,13.0,361.75,0,4702.81,2024-01,1,Monday
+2023-11-13,Electronics,Smartphone,South,11.0,7124.01,0,78364.1,2023-11,11,Monday
+2023-10-01,Electronics,Tablet,South,4.0,4921.21,5,18700.59,2023-10,10,Sunday
+2023-08-19,Groceries,Rice,West,10.0,124.17,0,1241.65,2023-08,8,Saturday
+2023-09-07,Electronics,Headphones,North,5.0,1408.3,0,7041.48,2023-09,9,Thursday
+2024-01-17,Electronics,Laptop,West,5.0,10723.08,0,53615.4,2024-01,1,Wednesday
+2023-07-18,Groceries,Oil,North,7.0,195.44,0,1368.06,2023-07,7,Tuesday
+2023-09-20,Furniture,Shelf,North,11.0,1948.96,0,21438.51,2023-09,9,Wednesday
+2023-12-30,Furniture,Table,North,4.0,5416.76,0,21667.03,2023-12,12,Saturday
+2023-10-14,Clothing,Jacket,South,8.0,1360.78,0,10886.24,2023-10,10,Saturday
+2023-10-21,Clothing,Jeans,North,5.0,1036.27,10,4663.19,2023-10,10,Saturday
+2023-11-28,Electronics,Headphones,South,6.0,1171.67,5,6678.55,2023-11,11,Tuesday
+2023-09-09,Clothing,Shoes,East,8.0,1252.42,0,10019.39,2023-09,9,Saturday
+2023-08-18,Clothing,T-Shirt,West,4.0,535.22,0,2140.88,2023-08,8,Friday
+2023-12-22,Clothing,Jeans,North,12.0,1089.72,0,13076.61,2023-12,12,Friday
+2023-12-13,Furniture,Shelf,East,8.0,1922.17,0,15377.33,2023-12,12,Wednesday
+2024-01-01,Groceries,Oil,East,7.0,170.06,0,1190.43,2024-01,1,Monday
+2024-01-28,Sports,Football,East,14.0,398.44,0,5578.13,2024-01,1,Sunday
+2023-12-05,Clothing,T-Shirt,East,2.0,478.81,0,957.61,2023-12,12,Tuesday
+2023-12-31,Electronics,Headphones,South,6.0,1355.62,0,8133.71,2023-12,12,Sunday
+2023-08-04,Electronics,Tablet,South,2.0,4689.19,10,8440.54,2023-08,8,Friday
+2023-09-03,Sports,Football,North,3.0,397.13,5,1131.81,2023-09,9,Sunday
+2023-08-23,Furniture,Sofa,North,8.0,14135.91,0,113087.32,2023-08,8,Wednesday
+2023-12-18,Furniture,Table,West,1.0,5318.56,10,4786.7,2023-12,12,Monday
+2023-10-16,Furniture,Chair,East,2.0,2925.26,0,5850.51,2023-10,10,Monday
+2023-12-25,Groceries,Oil,South,13.0,178.1,10,2083.76,2023-12,12,Monday
+2023-12-29,Electronics,Tablet,North,5.0,4900.52,5,23277.46,2023-12,12,Friday
+2023-07-23,Sports,Cricket Bat,East,10.0,752.64,0,7526.42,2023-07,7,Sunday
+2024-01-23,Groceries,Oil,North,4.0,168.45,0,673.79,2024-01,1,Tuesday
+2023-11-07,Electronics,Laptop,North,7.0,10657.24,0,74600.65,2023-11,11,Tuesday
+2023-09-17,Sports,Football,East,3.0,374.42,0,1123.27,2023-09,9,Sunday
+2023-09-09,Electronics,Laptop,East,3.0,10650.82,0,31952.45,2023-09,9,Saturday
+2023-07-01,Groceries,Flour,North,13.0,57.76,0,750.94,2023-07,7,Saturday
+2023-12-05,Clothing,Jacket,South,4.0,1514.57,0,6058.28,2023-12,12,Tuesday
+2024-01-07,Electronics,Smartphone,East,10.0,7595.58,15,64562.43,2024-01,1,Sunday
+2023-08-31,Electronics,Tablet,East,11.0,5211.62,0,57327.85,2023-08,8,Thursday
+2023-11-07,Groceries,Oil,South,4.0,180.62,0,722.49,2023-11,11,Tuesday
+2023-07-22,Electronics,Headphones,West,10.0,1251.22,0,12512.23,2023-07,7,Saturday
+2023-10-25,Sports,Dumbbells,East,6.0,1127.58,0,6765.45,2023-10,10,Wednesday
+2023-08-26,Electronics,Laptop,West,2.0,9793.56,0,19587.13,2023-08,8,Saturday
+2023-07-17,Electronics,Tablet,North,5.0,5069.4,0,25346.98,2023-07,7,Monday
+2023-11-26,Clothing,Jacket,North,2.0,1614.27,0,3228.53,2023-11,11,Sunday
+2023-08-11,Sports,Cricket Bat,South,4.0,865.55,0,3462.22,2023-08,8,Friday
+2023-12-04,Electronics,Smartphone,North,4.0,8177.0,5,31072.61,2023-12,12,Monday
+2024-01-21,Groceries,Sugar,North,11.0,49.65,0,546.15,2024-01,1,Sunday
+2023-07-26,Groceries,Oil,West,9.0,186.89,0,1682.02,2023-07,7,Wednesday
+2023-12-28,Electronics,Smartphone,West,3.0,7276.5,15,18555.09,2023-12,12,Thursday
+2023-09-14,Electronics,Tablet,North,1.0,4811.23,5,4570.67,2023-09,9,Thursday
+2023-10-07,Electronics,Headphones,South,8.0,1375.36,15,9352.48,2023-10,10,Saturday
+2024-01-05,Furniture,Shelf,West,6.0,1957.04,0,11742.25,2024-01,1,Friday
+2023-11-21,Clothing,Jeans,West,10.0,1015.67,0,10156.68,2023-11,11,Tuesday
+2023-09-16,Furniture,Shelf,East,11.0,1844.21,0,20286.36,2023-09,9,Saturday
+2023-08-14,Electronics,Smartphone,North,4.0,7073.1,20,22633.93,2023-08,8,Monday
+2023-07-02,Sports,Football,East,14.0,423.39,0,5927.42,2023-07,7,Sunday
+2023-07-13,Clothing,Shoes,North,14.0,1234.61,0,17284.6,2023-07,7,Thursday
+2023-08-17,Clothing,T-Shirt,West,4.0,454.47,0,1817.87,2023-08,8,Thursday
+2023-08-17,Sports,Yoga Mat,North,12.0,522.77,10,5645.91,2023-08,8,Thursday
+2023-08-09,Groceries,Flour,West,2.0,64.27,0,128.53,2023-08,8,Wednesday
+2023-11-11,Groceries,Oil,West,13.0,194.31,0,2525.98,2023-11,11,Saturday
+2023-10-25,Furniture,Shelf,East,3.0,1875.76,0,5627.27,2023-10,10,Wednesday
+2023-12-02,Groceries,Oil,West,5.0,165.17,5,784.57,2023-12,12,Saturday
+2023-11-20,Groceries,Rice,East,3.0,111.97,5,319.12,2023-11,11,Monday
+2023-11-08,Sports,Cricket Bat,East,13.0,764.88,0,9943.42,2023-11,11,Wednesday
+2023-12-13,Sports,Cricket Bat,East,8.0,867.49,5,6592.92,2023-12,12,Wednesday
+2024-01-11,Clothing,T-Shirt,North,14.0,530.09,0,7421.33,2024-01,1,Thursday
+2023-11-07,Clothing,T-Shirt,East,12.0,525.17,0,6302.03,2023-11,11,Tuesday
+2024-01-07,Sports,Yoga Mat,East,9.0,509.23,0,4583.04,2024-01,1,Sunday
+2023-08-22,Clothing,Jacket,West,4.0,1408.33,10,5069.98,2023-08,8,Tuesday
+2024-01-20,Furniture,Chair,South,13.0,3093.95,0,40221.39,2024-01,1,Saturday
+2023-08-19,Sports,Football,North,14.0,433.54,15,5159.16,2023-08,8,Saturday
+2023-12-13,Electronics,Laptop,South,6.0,9072.52,0,54435.11,2023-12,12,Wednesday
+2024-01-06,Furniture,Table,East,10.0,4548.75,0,45487.52,2024-01,1,Saturday
+2024-01-16,Groceries,Oil,West,5.0,180.65,0,903.24,2024-01,1,Tuesday
+2023-12-31,Electronics,Headphones,South,12.0,1196.68,10,12924.15,2023-12,12,Sunday
+2023-10-18,Clothing,Jacket,South,9.0,1579.57,0,14216.13,2023-10,10,Wednesday
+2023-07-23,Clothing,T-Shirt,East,2.0,489.25,0,978.5,2023-07,7,Sunday
+2024-01-15,Sports,Yoga Mat,West,8.0,543.29,0,4346.31,2024-01,1,Monday
+2023-09-22,Electronics,Laptop,South,3.0,10720.53,0,32161.58,2023-09,9,Friday
+2023-09-26,Clothing,Jeans,South,8.0,920.4,0,7363.23,2023-09,9,Tuesday
+2023-12-24,Clothing,Jacket,West,11.0,1609.49,0,17704.43,2023-12,12,Sunday
+2024-01-02,Sports,Football,East,7.0,380.26,0,2661.85,2024-01,1,Tuesday
+2023-08-22,Furniture,Shelf,South,9.0,1993.26,15,15248.41,2023-08,8,Tuesday
+2023-12-29,Sports,Football,South,13.0,384.43,0,4997.56,2023-12,12,Friday
+2023-09-14,Groceries,Oil,South,2.0,162.58,20,260.12,2023-09,9,Thursday
+2024-01-20,Sports,Cricket Bat,South,2.0,720.79,0,1441.57,2024-01,1,Saturday
+2023-07-16,Clothing,Shoes,West,7.0,1320.23,5,8779.54,2023-07,7,Sunday
+2024-01-19,Sports,Cricket Bat,North,10.0,834.03,0,8340.34,2024-01,1,Friday
+2023-11-04,Clothing,Jacket,South,7.0,1577.07,0,11039.48,2023-11,11,Saturday
+2023-09-03,Furniture,Chair,South,4.0,2834.53,0,11338.11,2023-09,9,Sunday
+2023-09-23,Sports,Yoga Mat,North,13.0,463.87,20,4824.21,2023-09,9,Saturday
+2023-11-21,Sports,Yoga Mat,East,14.0,525.85,0,7361.93,2023-11,11,Tuesday
+2023-08-13,Sports,Football,North,12.0,389.59,0,4675.13,2023-08,8,Sunday
+2023-07-12,Electronics,Tablet,North,5.0,5412.15,0,27060.74,2023-07,7,Wednesday
+2023-10-18,Groceries,Rice,South,2.0,126.03,15,214.26,2023-10,10,Wednesday
+2023-08-11,Clothing,Jeans,East,6.0,954.16,0,5724.95,2023-08,8,Friday
+2023-08-20,Electronics,Tablet,North,10.0,4531.54,0,45315.45,2023-08,8,Sunday
+2023-12-29,Sports,Cricket Bat,East,3.0,751.62,20,1803.88,2023-12,12,Friday
+2023-08-05,Clothing,Shoes,West,9.0,1274.36,0,11469.22,2023-08,8,Saturday
+2023-08-30,Sports,Yoga Mat,North,5.0,467.13,15,1985.3,2023-08,8,Wednesday
+2023-10-13,Electronics,Headphones,South,14.0,1271.4,0,17799.57,2023-10,10,Friday
+2023-07-28,Sports,Football,East,10.0,432.86,0,4328.6,2023-07,7,Friday
+2023-12-14,Clothing,Jeans,North,10.0,922.72,20,7381.79,2023-12,12,Thursday
+2023-12-14,Groceries,Oil,South,10.0,183.52,0,1835.21,2023-12,12,Thursday
+2024-01-17,Furniture,Chair,East,4.0,3001.78,0,12007.13,2024-01,1,Wednesday
+2023-12-30,Groceries,Flour,South,8.0,59.6,0,476.82,2023-12,12,Saturday
+2023-11-20,Electronics,Headphones,North,11.0,1287.8,0,14165.79,2023-11,11,Monday
+2024-01-11,Furniture,Table,West,6.0,5188.08,10,28015.65,2024-01,1,Thursday
+2023-09-25,Furniture,Sofa,South,6.0,15172.05,0,91032.33,2023-09,9,Monday
+2023-11-26,Furniture,Shelf,North,1.0,1986.77,10,1788.09,2023-11,11,Sunday
+2023-08-31,Sports,Football,South,4.0,382.87,5,1454.9,2023-08,8,Thursday
+2023-12-19,Sports,Dumbbells,East,5.0,1158.89,15,4925.28,2023-12,12,Tuesday
+2023-08-11,Sports,Yoga Mat,South,9.0,466.98,10,3782.54,2023-08,8,Friday
+2024-01-04,Clothing,Jeans,South,3.0,1003.31,0,3009.92,2024-01,1,Thursday
+2023-09-23,Electronics,Headphones,South,14.0,1179.33,0,16510.57,2023-09,9,Saturday
+2023-08-31,Sports,Football,North,4.0,407.45,0,1629.8,2023-08,8,Thursday
+2023-12-08,Groceries,Sugar,South,13.0,52.62,10,615.64,2023-12,12,Friday
+2023-08-05,Sports,Yoga Mat,North,10.0,474.14,0,4741.37,2023-08,8,Saturday
+2024-01-02,Electronics,Laptop,East,11.0,10229.12,15,95642.24,2024-01,1,Tuesday
+2023-12-29,Furniture,Shelf,South,9.0,2182.46,0,19642.11,2023-12,12,Friday
+2023-08-26,Clothing,Jacket,South,13.0,1596.03,5,19710.96,2023-08,8,Saturday
+2023-07-21,Sports,Yoga Mat,South,3.0,457.34,0,1372.02,2023-07,7,Friday
+2023-08-24,Sports,Football,North,4.0,384.35,0,1537.41,2023-08,8,Thursday
+2023-10-20,Sports,Dumbbells,East,7.0,1173.32,0,8213.24,2023-10,10,Friday
+2023-09-19,Electronics,Headphones,North,13.0,1379.72,15,15245.86,2023-09,9,Tuesday
+2023-09-07,Furniture,Sofa,North,7.0,16100.46,20,90162.57,2023-09,9,Thursday
+2023-12-15,Electronics,Headphones,West,13.0,1183.57,0,15386.44,2023-12,12,Friday
+2023-07-29,Furniture,Shelf,West,9.0,1907.71,0,17169.4,2023-07,7,Saturday
+2023-08-26,Sports,Football,South,3.0,407.89,0,1223.66,2023-08,8,Saturday
+2024-01-25,Groceries,Flour,East,1.0,58.16,0,58.16,2024-01,1,Thursday
+2023-12-10,Furniture,Shelf,West,6.0,2117.6,0,12705.59,2023-12,12,Sunday
+2023-12-24,Furniture,Chair,North,13.0,3001.7,0,39022.11,2023-12,12,Sunday
+2023-10-11,Groceries,Sugar,South,12.0,50.13,10,541.39,2023-10,10,Wednesday
+2023-12-14,Groceries,Sugar,South,1.0,50.69,10,45.62,2023-12,12,Thursday
+2023-11-23,Clothing,Jacket,West,12.0,1486.38,0,17836.54,2023-11,11,Thursday
+2024-01-16,Groceries,Rice,South,3.0,131.0,0,392.99,2024-01,1,Tuesday
+2023-12-14,Furniture,Table,West,4.0,4822.03,10,17359.29,2023-12,12,Thursday
+2023-11-27,Clothing,Jacket,South,7.0,1384.94,0,9694.55,2023-11,11,Monday
+2023-07-01,Furniture,Sofa,West,7.0,14445.94,0,101121.56,2023-07,7,Saturday
+2023-08-11,Sports,Dumbbells,South,6.0,1262.27,0,7573.64,2023-08,8,Friday
+2023-10-16,Clothing,Jeans,East,10.0,1056.21,0,10562.09,2023-10,10,Monday
+2023-10-27,Electronics,Headphones,East,2.0,1185.75,0,2371.5,2023-10,10,Friday
+2023-12-09,Clothing,Jacket,South,12.0,1555.12,10,16795.29,2023-12,12,Saturday
+2024-01-11,Sports,Football,West,3.0,369.78,20,887.46,2024-01,1,Thursday
+2023-10-01,Groceries,Rice,West,1.0,122.89,0,122.89,2023-10,10,Sunday
+2023-09-26,Furniture,Table,East,1.0,4770.19,5,4531.68,2023-09,9,Tuesday
+2024-01-21,Clothing,T-Shirt,East,3.0,463.0,10,1250.11,2024-01,1,Sunday
+2023-09-06,Groceries,Flour,East,9.0,57.64,5,492.82,2023-09,9,Wednesday
+2023-10-16,Groceries,Flour,West,9.0,63.33,10,513.0,2023-10,10,Monday
+2023-07-17,Sports,Yoga Mat,South,4.0,480.32,0,1921.28,2023-07,7,Monday
+2023-09-15,Electronics,Smartphone,North,4.0,7087.81,0,28351.26,2023-09,9,Friday
+2023-10-19,Groceries,Oil,South,11.0,191.22,0,2103.4,2023-10,10,Thursday
+2023-09-07,Clothing,Shoes,West,4.0,1390.4,0,5561.58,2023-09,9,Thursday
+2023-07-12,Electronics,Laptop,North,13.0,10829.11,0,140778.48,2023-07,7,Wednesday
+2023-10-28,Sports,Yoga Mat,East,5.0,500.82,5,2378.92,2023-10,10,Saturday
+2023-10-14,Sports,Dumbbells,South,4.0,1203.5,0,4813.98,2023-10,10,Saturday
+2023-09-04,Groceries,Rice,East,6.0,112.36,0,674.17,2023-09,9,Monday
+2024-01-24,Electronics,Smartphone,South,9.0,7579.96,0,68219.63,2024-01,1,Wednesday
+2023-11-02,Sports,Yoga Mat,South,7.0,459.7,5,3057.01,2023-11,11,Thursday
+2023-09-22,Clothing,Shoes,South,9.0,1283.06,0,11547.55,2023-09,9,Friday
+2023-08-02,Sports,Cricket Bat,West,6.0,848.02,0,5088.13,2023-08,8,Wednesday
+2023-10-25,Clothing,Jeans,South,5.0,986.02,0,4930.08,2023-10,10,Wednesday
+2023-10-31,Clothing,Jacket,South,12.0,1587.44,0,19049.33,2023-10,10,Tuesday
+2023-07-02,Groceries,Oil,West,14.0,186.01,0,2604.14,2023-07,7,Sunday
+2023-12-28,Sports,Yoga Mat,West,7.0,531.75,0,3722.27,2023-12,12,Thursday
+2023-12-02,Groceries,Oil,South,10.0,171.27,0,1712.69,2023-12,12,Saturday
+2024-01-13,Sports,Yoga Mat,South,7.0,531.05,20,2973.88,2024-01,1,Saturday
+2023-11-24,Clothing,Shoes,East,9.0,1411.32,10,11431.72,2023-11,11,Friday
+2023-07-04,Clothing,Jacket,East,14.0,1428.11,0,19993.58,2023-07,7,Tuesday
+2023-10-10,Furniture,Sofa,North,10.0,13723.97,0,137239.65,2023-10,10,Tuesday
+2024-01-19,Clothing,Jacket,West,2.0,1612.72,0,3225.44,2024-01,1,Friday
+2023-10-11,Groceries,Flour,West,1.0,64.94,0,64.94,2023-10,10,Wednesday
+2023-11-07,Groceries,Flour,East,2.0,54.77,0,109.54,2023-11,11,Tuesday
+2023-07-02,Clothing,T-Shirt,North,2.0,495.91,15,843.04,2023-07,7,Sunday
+2023-12-11,Clothing,Jeans,West,6.0,1085.21,0,6511.26,2023-12,12,Monday
+2023-07-26,Clothing,Jeans,East,8.0,967.64,0,7741.13,2023-07,7,Wednesday
+2023-07-03,Electronics,Tablet,North,4.0,5214.69,20,16687.02,2023-07,7,Monday
+2023-12-29,Groceries,Rice,South,11.0,127.71,0,1404.81,2023-12,12,Friday
+2023-11-16,Groceries,Oil,South,8.0,170.75,0,1366.04,2023-11,11,Thursday
+2024-01-07,Sports,Dumbbells,East,5.0,1261.36,0,6306.78,2024-01,1,Sunday
+2023-10-01,Clothing,Jeans,East,9.0,917.35,5,7843.36,2023-10,10,Sunday
+2023-08-05,Sports,Football,West,4.0,374.22,0,1496.87,2023-08,8,Saturday
+2023-09-18,Electronics,Tablet,North,6.0,4548.09,0,27288.57,2023-09,9,Monday
+2023-09-11,Sports,Cricket Bat,North,9.0,814.4,0,7329.57,2023-09,9,Monday
+2023-08-18,Clothing,T-Shirt,East,11.0,532.77,5,5567.47,2023-08,8,Friday
+2023-11-12,Sports,Cricket Bat,South,10.0,775.43,0,7754.26,2023-11,11,Sunday
+2023-10-25,Clothing,T-Shirt,North,11.0,545.18,0,5996.99,2023-10,10,Wednesday
+2023-11-02,Furniture,Chair,South,3.0,3060.33,0,9181.0,2023-11,11,Thursday
+2023-09-20,Sports,Football,South,7.0,423.67,0,2965.72,2023-09,9,Wednesday
+2023-10-20,Furniture,Sofa,West,4.0,15420.31,0,61681.25,2023-10,10,Friday
+2023-10-13,Electronics,Laptop,West,3.0,10423.4,0,31270.19,2023-10,10,Friday
+2023-09-15,Furniture,Chair,South,1.0,2707.89,15,2301.7,2023-09,9,Friday
+2023-07-16,Furniture,Shelf,West,11.0,2057.34,0,22630.76,2023-07,7,Sunday
+2024-01-09,Electronics,Smartphone,East,10.0,7213.23,0,72132.32,2024-01,1,Tuesday
+2023-09-13,Groceries,Rice,South,2.0,131.61,15,223.74,2023-09,9,Wednesday
+2023-08-28,Clothing,Jacket,East,7.0,1623.5,0,11364.53,2023-08,8,Monday
+2023-12-23,Clothing,T-Shirt,North,2.0,539.62,0,1079.23,2023-12,12,Saturday
+2023-10-25,Furniture,Shelf,South,4.0,1875.15,0,7500.61,2023-10,10,Wednesday
+2023-10-20,Furniture,Shelf,East,14.0,1836.29,0,25708.04,2023-10,10,Friday
+2023-09-21,Electronics,Tablet,South,1.0,4606.3,0,4606.3,2023-09,9,Thursday
+2023-10-09,Groceries,Rice,West,5.0,121.08,0,605.4,2023-10,10,Monday
+2023-12-25,Furniture,Chair,South,9.0,2918.57,0,26267.1,2023-12,12,Monday
+2023-10-11,Furniture,Shelf,West,7.0,1840.19,0,12881.31,2023-10,10,Wednesday
+2023-12-06,Electronics,Tablet,West,3.0,5331.32,20,12795.18,2023-12,12,Wednesday
+2023-12-23,Sports,Football,West,14.0,396.37,0,5549.15,2023-12,12,Saturday
+2023-12-26,Clothing,Jacket,South,4.0,1431.55,0,5726.21,2023-12,12,Tuesday
+2023-11-21,Groceries,Rice,South,4.0,123.14,0,492.54,2023-11,11,Tuesday
+2023-09-19,Furniture,Sofa,North,10.0,16307.44,15,138613.26,2023-09,9,Tuesday
+2023-10-14,Electronics,Laptop,North,9.0,10247.2,0,92224.82,2023-10,10,Saturday
+2024-01-01,Clothing,T-Shirt,South,13.0,512.29,5,6326.8,2024-01,1,Monday
+2023-10-01,Clothing,T-Shirt,East,4.0,511.65,0,2046.6,2023-10,10,Sunday
+2023-09-13,Furniture,Sofa,West,14.0,16438.31,10,207122.76,2023-09,9,Wednesday
+2023-12-20,Clothing,Shoes,South,10.0,1405.4,0,14054.05,2023-12,12,Wednesday
+2023-08-26,Clothing,Shoes,North,6.0,1189.05,0,7134.31,2023-08,8,Saturday
+2023-08-06,Electronics,Tablet,West,8.0,5001.87,5,38014.25,2023-08,8,Sunday
+2023-11-14,Sports,Yoga Mat,North,10.0,465.44,0,4654.4,2023-11,11,Tuesday
+2023-11-08,Clothing,Shoes,North,10.0,1267.39,0,12673.86,2023-11,11,Wednesday
+2023-07-03,Clothing,Jeans,South,14.0,1001.91,5,13325.4,2023-07,7,Monday
+2024-01-31,Furniture,Sofa,East,9.0,13554.69,0,121992.21,2024-01,1,Wednesday
+2023-08-16,Furniture,Shelf,East,2.0,1896.53,0,3793.07,2023-08,8,Wednesday
+2023-08-13,Sports,Football,South,10.0,417.5,0,4175.03,2023-08,8,Sunday
+2023-07-30,Electronics,Smartphone,North,7.0,6940.79,0,48585.55,2023-07,7,Sunday
+2023-07-26,Groceries,Rice,East,9.0,127.59,0,1148.27,2023-07,7,Wednesday
+2023-08-18,Groceries,Sugar,South,10.0,53.14,5,504.79,2023-08,8,Friday
+2023-11-23,Groceries,Flour,South,5.0,61.52,0,307.61,2023-11,11,Thursday
+2024-01-03,Furniture,Table,North,14.0,4710.56,5,62650.51,2024-01,1,Wednesday
+2023-10-06,Furniture,Table,West,9.0,5457.99,0,49121.93,2023-10,10,Friday
+2023-09-13,Electronics,Headphones,North,8.0,1348.31,15,9168.49,2023-09,9,Wednesday
+2023-09-21,Clothing,Jacket,South,2.0,1351.34,0,2702.67,2023-09,9,Thursday
+2024-01-27,Electronics,Laptop,East,1.0,9465.09,10,8518.58,2024-01,1,Saturday
+2023-09-10,Clothing,Shoes,West,5.0,1283.46,0,6417.29,2023-09,9,Sunday
+2023-07-22,Electronics,Smartphone,North,13.0,6792.85,0,88307.04,2023-07,7,Saturday
+2023-10-25,Electronics,Headphones,South,14.0,1405.97,5,18699.36,2023-10,10,Wednesday
+2024-01-09,Electronics,Smartphone,West,1.0,7597.76,15,6458.1,2024-01,1,Tuesday
+2023-11-23,Clothing,Jeans,South,11.0,1042.82,0,11470.98,2023-11,11,Thursday
+2023-12-04,Electronics,Headphones,South,10.0,1406.78,0,14067.76,2023-12,12,Monday
+2023-10-07,Clothing,Jacket,West,14.0,1511.87,0,21166.23,2023-10,10,Saturday
+2024-01-29,Clothing,T-Shirt,North,9.0,467.23,0,4205.04,2024-01,1,Monday
+2023-11-07,Electronics,Headphones,West,9.0,1409.83,5,12054.02,2023-11,11,Tuesday
+2023-11-08,Clothing,Jacket,South,10.0,1644.28,0,16442.76,2023-11,11,Wednesday
+2024-01-26,Electronics,Headphones,East,7.0,1248.71,20,6992.8,2024-01,1,Friday
+2023-10-02,Groceries,Flour,North,4.0,63.32,0,253.29,2023-10,10,Monday
+2023-09-15,Sports,Football,West,9.0,385.51,0,3469.56,2023-09,9,Friday
+2023-11-16,Groceries,Oil,West,7.0,190.82,10,1202.16,2023-11,11,Thursday
+2023-08-12,Furniture,Sofa,South,10.0,13809.99,5,131194.9,2023-08,8,Saturday
+2024-01-31,Groceries,Oil,West,2.0,186.49,10,335.68,2024-01,1,Wednesday
+2023-09-16,Clothing,T-Shirt,East,9.0,452.25,0,4070.21,2023-09,9,Saturday
+2023-08-07,Clothing,Jeans,North,7.0,925.88,0,6481.15,2023-08,8,Monday
+2024-01-14,Groceries,Oil,East,7.0,189.79,0,1328.5,2024-01,1,Sunday
+2023-10-31,Sports,Cricket Bat,East,8.0,773.67,0,6189.33,2023-10,10,Tuesday
+2023-08-15,Furniture,Table,West,6.0,5467.12,0,32802.69,2023-08,8,Tuesday
+2023-10-07,Sports,Yoga Mat,North,11.0,464.06,0,5104.67,2023-10,10,Saturday
+2023-12-21,Electronics,Headphones,South,5.0,1424.45,0,7122.24,2023-12,12,Thursday
+2023-11-07,Groceries,Flour,North,8.0,60.8,15,413.46,2023-11,11,Tuesday
+2023-11-10,Sports,Cricket Bat,South,4.0,805.71,0,3222.86,2023-11,11,Friday
+2023-07-25,Sports,Football,West,2.0,420.19,0,840.38,2023-07,7,Tuesday
+2023-07-01,Electronics,Laptop,East,3.0,10718.81,0,32156.43,2023-07,7,Saturday
+2023-08-04,Electronics,Laptop,East,12.0,10524.02,0,126288.19,2023-08,8,Friday
+2023-12-29,Sports,Cricket Bat,East,3.0,818.54,15,2087.29,2023-12,12,Friday
+2023-12-08,Sports,Dumbbells,West,8.0,1204.01,0,9632.06,2023-12,12,Friday
+2024-01-21,Clothing,Shoes,West,13.0,1169.26,20,12160.34,2024-01,1,Sunday
+2024-01-31,Furniture,Chair,West,2.0,3072.86,0,6145.72,2024-01,1,Wednesday
+2023-09-01,Clothing,Jacket,West,5.0,1419.76,5,6743.85,2023-09,9,Friday
+2023-07-07,Clothing,T-Shirt,South,4.0,508.34,0,2033.36,2023-07,7,Friday
+2024-01-26,Groceries,Sugar,South,13.0,52.59,0,683.65,2024-01,1,Friday
+2023-07-21,Electronics,Laptop,North,1.0,9948.09,0,9948.09,2023-07,7,Friday
+2023-07-20,Clothing,Jeans,North,14.0,1068.57,0,14959.99,2023-07,7,Thursday
+2024-01-06,Sports,Football,East,14.0,363.52,0,5089.33,2024-01,1,Saturday
+2024-01-05,Electronics,Laptop,West,6.0,10144.53,0,60867.18,2024-01,1,Friday
+2023-08-03,Groceries,Sugar,North,4.0,50.57,20,161.84,2023-08,8,Thursday
+2023-11-21,Sports,Yoga Mat,East,10.0,466.12,0,4661.2,2023-11,11,Tuesday
+2023-07-16,Electronics,Tablet,East,3.0,5043.1,0,15129.3,2023-07,7,Sunday
+2023-07-21,Furniture,Sofa,North,2.0,14485.31,0,28970.63,2023-07,7,Friday
+2023-07-27,Electronics,Smartphone,West,4.0,7845.47,0,31381.88,2023-07,7,Thursday
+2023-07-03,Sports,Cricket Bat,South,4.0,843.08,0,3372.33,2023-07,7,Monday
+2023-08-14,Electronics,Laptop,South,2.0,10165.84,0,20331.67,2023-08,8,Monday
+2023-12-29,Electronics,Smartphone,South,7.0,7277.82,5,48397.53,2023-12,12,Friday
+2023-10-14,Groceries,Flour,North,1.0,60.23,0,60.23,2023-10,10,Saturday
+2023-10-17,Clothing,Shoes,West,6.0,1359.99,0,8159.94,2023-10,10,Tuesday
+2023-09-24,Furniture,Table,South,3.0,4701.14,0,14103.42,2023-09,9,Sunday
+2023-07-31,Groceries,Flour,East,1.0,63.44,0,63.44,2023-07,7,Monday
+2023-12-06,Groceries,Sugar,East,11.0,48.76,5,509.54,2023-12,12,Wednesday
+2023-10-16,Clothing,Jacket,South,2.0,1535.14,0,3070.29,2023-10,10,Monday
+2023-08-28,Clothing,Jeans,East,10.0,1005.56,0,10055.63,2023-08,8,Monday
+2023-12-04,Clothing,Jacket,West,11.0,1583.89,0,17422.81,2023-12,12,Monday
+2024-01-18,Clothing,Jeans,South,3.0,1097.62,0,3292.85,2024-01,1,Thursday
+2023-12-28,Furniture,Shelf,East,7.0,1824.25,0,12769.75,2023-12,12,Thursday
+2023-12-18,Electronics,Laptop,South,3.0,10330.27,0,30990.8,2023-12,12,Monday
+2023-08-19,Furniture,Shelf,West,7.0,1947.95,0,13635.64,2023-08,8,Saturday
+2023-12-10,Electronics,Laptop,East,5.0,10298.06,0,51490.28,2023-12,12,Sunday
+2023-09-19,Groceries,Rice,West,11.0,111.83,10,1107.11,2023-09,9,Tuesday
+2023-07-12,Groceries,Sugar,West,13.0,48.32,5,596.71,2023-07,7,Wednesday
+2023-11-12,Sports,Cricket Bat,West,14.0,874.12,0,12237.75,2023-11,11,Sunday
+2023-09-08,Electronics,Tablet,South,3.0,4588.9,0,13766.71,2023-09,9,Friday
+2023-10-10,Sports,Dumbbells,West,2.0,1318.86,0,2637.73,2023-10,10,Tuesday
+2023-09-14,Electronics,Smartphone,West,9.0,8181.5,0,73633.53,2023-09,9,Thursday
+2024-01-30,Sports,Football,East,10.0,366.32,15,3113.68,2024-01,1,Tuesday
+2024-01-22,Furniture,Sofa,South,2.0,15865.78,0,31731.56,2024-01,1,Monday
+2023-11-09,Sports,Cricket Bat,West,11.0,867.98,0,9547.77,2023-11,11,Thursday
+2023-10-11,Clothing,Jeans,West,10.0,929.35,5,8828.84,2023-10,10,Wednesday
+2023-10-11,Furniture,Sofa,South,12.0,13640.77,0,163689.18,2023-10,10,Wednesday
+2023-10-16,Furniture,Table,South,9.0,5077.55,15,38843.24,2023-10,10,Monday
+2023-10-19,Groceries,Sugar,East,10.0,54.72,0,547.21,2023-10,10,Thursday
+2023-09-05,Furniture,Sofa,West,7.0,16180.84,15,96276.0,2023-09,9,Tuesday
+2023-08-27,Clothing,Jeans,East,9.0,1050.33,0,9453.01,2023-08,8,Sunday
+2023-10-24,Sports,Football,North,14.0,365.97,0,5123.63,2023-10,10,Tuesday
+2024-01-07,Groceries,Sugar,South,4.0,50.5,0,202.0,2024-01,1,Sunday
+2024-01-22,Sports,Yoga Mat,East,1.0,537.21,0,537.21,2024-01,1,Monday
+2024-01-26,Groceries,Rice,North,11.0,129.67,0,1426.4,2024-01,1,Friday
+2023-10-31,Groceries,Flour,West,14.0,62.05,0,868.71,2023-10,10,Tuesday
+2023-12-30,Sports,Cricket Bat,South,8.0,759.96,0,6079.64,2023-12,12,Saturday
+2023-11-24,Furniture,Sofa,West,11.0,13686.42,0,150550.62,2023-11,11,Friday
+2023-07-08,Electronics,Cricket Bat,South,9.0,732.71,0,6594.35,2023-07,7,Saturday
+2024-01-23,Groceries,Oil,East,5.0,197.73,0,988.67,2024-01,1,Tuesday
+2023-12-30,Groceries,Sugar,South,14.0,52.25,0,731.44,2023-12,12,Saturday
+2023-08-08,Groceries,Sugar,West,11.0,51.31,0,564.43,2023-08,8,Tuesday
+2023-08-09,Sports,Yoga Mat,West,2.0,501.59,10,902.86,2023-08,8,Wednesday
+2023-10-18,Electronics,Laptop,East,4.0,10455.8,0,41823.2,2023-10,10,Wednesday
+2024-01-21,Electronics,Tablet,North,5.0,4813.6,0,24068.01,2024-01,1,Sunday
+2023-09-03,Groceries,Rice,North,4.0,116.63,0,466.5,2023-09,9,Sunday
+2024-01-11,Clothing,T-Shirt,North,11.0,495.67,0,5452.42,2024-01,1,Thursday
+2024-01-06,Electronics,Laptop,East,6.0,9533.56,0,57201.38,2024-01,1,Saturday
+2023-11-09,Electronics,Tablet,South,13.0,4785.32,0,62209.19,2023-11,11,Thursday
+2023-10-10,Sports,Dumbbells,East,11.0,1272.32,10,12595.99,2023-10,10,Tuesday
+2023-08-27,Sports,Yoga Mat,West,13.0,548.83,0,7134.84,2023-08,8,Sunday
+2023-10-14,Groceries,Flour,East,14.0,65.62,0,918.69,2023-10,10,Saturday
+2023-09-15,Electronics,Smartphone,North,7.0,7062.65,10,44494.67,2023-09,9,Friday
+2023-11-18,Furniture,Chair,South,13.0,2853.2,10,33382.41,2023-11,11,Saturday
+2023-11-17,Electronics,Tablet,South,5.0,4837.4,15,20558.95,2023-11,11,Friday
+2023-09-23,Groceries,Rice,North,13.0,127.86,20,1329.77,2023-09,9,Saturday
+2023-11-18,Groceries,Oil,North,12.0,186.85,0,2242.15,2023-11,11,Saturday
+2023-12-14,Groceries,Oil,North,5.0,191.99,0,959.97,2023-12,12,Thursday
+2023-08-02,Electronics,Tablet,East,14.0,4639.58,0,64954.11,2023-08,8,Wednesday
+2023-11-28,Groceries,Sugar,West,12.0,53.57,0,642.83,2023-11,11,Tuesday
+2023-10-22,Groceries,Oil,North,4.0,196.57,0,786.27,2023-10,10,Sunday
+2023-10-08,Sports,Cricket Bat,North,10.0,752.38,0,7523.83,2023-10,10,Sunday
+2023-12-14,Electronics,Headphones,North,10.0,1399.26,5,13292.99,2023-12,12,Thursday
+2023-07-06,Clothing,Jacket,West,10.0,1615.16,0,16151.55,2023-07,7,Thursday
+2023-12-29,Clothing,Jeans,West,9.0,930.45,15,7117.94,2023-12,12,Friday
+2023-09-28,Electronics,Tablet,South,4.0,5220.4,15,17749.38,2023-09,9,Thursday
+2023-09-30,Electronics,Tablet,North,6.0,5061.13,0,30366.79,2023-09,9,Saturday
+2024-01-24,Electronics,Smartphone,East,6.0,7152.34,0,42914.03,2024-01,1,Wednesday
+2023-09-16,Groceries,Sugar,East,7.0,46.44,20,260.06,2023-09,9,Saturday
+2023-07-23,Electronics,Smartphone,South,14.0,7649.89,0,107098.46,2023-07,7,Sunday
+2023-12-13,Sports,Yoga Mat,East,4.0,483.76,0,1935.04,2023-12,12,Wednesday
+2023-08-28,Furniture,Table,North,10.0,4985.75,5,47364.66,2023-08,8,Monday
+2024-01-03,Sports,Dumbbells,East,14.0,1303.08,5,17330.98,2024-01,1,Wednesday
+2023-09-08,Clothing,Jacket,South,11.0,1513.11,0,16644.2,2023-09,9,Friday
+2023-10-12,Furniture,Chair,North,6.0,3148.72,5,17947.7,2023-10,10,Thursday
+2023-09-02,Groceries,Oil,North,3.0,196.94,0,590.81,2023-09,9,Saturday
+2023-12-18,Clothing,Shoes,West,7.0,1211.62,0,8481.36,2023-12,12,Monday
+2023-10-18,Sports,Football,East,7.0,376.47,20,2108.25,2023-10,10,Wednesday
+2023-08-24,Sports,Dumbbells,West,9.0,1113.92,0,10025.32,2023-08,8,Thursday
+2024-01-15,Sports,Football,East,10.0,426.22,0,4262.2,2024-01,1,Monday
+2024-01-01,Groceries,Flour,West,13.0,64.25,0,835.3,2024-01,1,Monday
+2024-01-15,Electronics,Tablet,South,11.0,5007.48,0,55082.25,2024-01,1,Monday
+2023-10-11,Sports,Yoga Mat,South,9.0,464.64,0,4181.74,2023-10,10,Wednesday
+2023-07-16,Groceries,Rice,South,7.0,109.6,20,613.76,2023-07,7,Sunday
+2024-01-15,Furniture,Shelf,East,6.0,1942.81,10,10491.2,2024-01,1,Monday
+2024-01-14,Electronics,Smartphone,East,13.0,7079.71,15,78230.83,2024-01,1,Sunday
+2023-12-04,Groceries,Oil,East,11.0,178.56,0,1964.14,2023-12,12,Monday
+2023-08-26,Clothing,Jeans,North,5.0,966.31,0,4831.56,2023-08,8,Saturday
+2023-11-04,Electronics,Laptop,North,1.0,10004.57,0,10004.57,2023-11,11,Saturday
+2024-01-09,Furniture,Sofa,North,13.0,14950.14,0,194351.88,2024-01,1,Tuesday
+2024-01-22,Groceries,Oil,North,11.0,181.94,0,2001.37,2024-01,1,Monday
+2023-08-22,Furniture,Chair,South,1.0,2893.15,0,2893.15,2023-08,8,Tuesday
+2023-07-06,Sports,Dumbbells,West,4.0,1107.08,0,4428.33,2023-07,7,Thursday
+2023-12-14,Electronics,Smartphone,East,4.0,7427.54,0,29710.16,2023-12,12,Thursday
+2023-11-21,Electronics,Laptop,South,14.0,10838.99,0,151745.89,2023-11,11,Tuesday
+2023-11-08,Furniture,Shelf,West,9.0,2063.81,15,15788.16,2023-11,11,Wednesday
+2023-11-27,Furniture,Table,South,14.0,4838.72,5,64355.04,2023-11,11,Monday
+2023-12-02,Sports,Football,North,9.0,395.33,0,3557.93,2023-12,12,Saturday
+2023-10-02,Groceries,Flour,North,3.0,57.27,0,171.8,2023-10,10,Monday
+2024-01-01,Furniture,Shelf,East,9.0,1988.89,0,17900.04,2024-01,1,Monday
+2024-01-20,Furniture,Table,West,11.0,4694.42,0,51638.62,2024-01,1,Saturday
+2023-11-11,Electronics,Laptop,North,1.0,9202.77,5,8742.64,2023-11,11,Saturday
+2023-09-28,Electronics,Laptop,East,8.0,10449.89,0,83599.13,2023-09,9,Thursday
+2023-10-14,Sports,Football,South,1.0,424.41,0,424.41,2023-10,10,Saturday
+2023-07-12,Furniture,Table,East,10.0,5242.25,0,52422.46,2023-07,7,Wednesday
+2023-08-02,Furniture,Shelf,East,13.0,2008.86,0,26115.23,2023-08,8,Wednesday
+2023-08-24,Electronics,Tablet,East,13.0,4584.49,0,59598.31,2023-08,8,Thursday
+2024-01-14,Groceries,Flour,East,3.0,55.09,0,165.26,2024-01,1,Sunday
+2023-11-15,Sports,Dumbbells,West,6.0,1243.53,10,6715.08,2023-11,11,Wednesday
+2023-10-13,Clothing,Jeans,West,8.0,984.8,0,7878.38,2023-10,10,Friday
+2023-12-13,Groceries,Oil,East,14.0,166.86,0,2336.03,2023-12,12,Wednesday
+2024-01-27,Clothing,Shoes,North,2.0,1269.92,5,2412.84,2024-01,1,Saturday
+2023-11-04,Sports,Dumbbells,West,12.0,1257.62,0,15091.41,2023-11,11,Saturday
+2023-08-05,Electronics,Tablet,South,5.0,4540.74,10,20433.31,2023-08,8,Saturday
+2024-01-21,Sports,Dumbbells,West,8.0,1288.8,0,10310.39,2024-01,1,Sunday
+2023-12-26,Electronics,Laptop,East,3.0,9617.78,0,28853.33,2023-12,12,Tuesday
+2023-08-11,Clothing,Jeans,East,12.0,1035.31,0,12423.7,2023-08,8,Friday
+2023-11-19,Clothing,Jacket,South,12.0,1552.08,10,16762.42,2023-11,11,Sunday
+2023-10-23,Clothing,Shoes,South,1.0,1261.47,10,1135.32,2023-10,10,Monday
+2023-10-28,Clothing,T-Shirt,South,7.0,449.49,0,3146.43,2023-10,10,Saturday
+2023-11-06,Clothing,Jeans,North,9.0,952.48,0,8572.32,2023-11,11,Monday
+2024-01-12,Furniture,Shelf,North,9.0,1891.89,5,16175.62,2024-01,1,Friday
+2023-12-14,Furniture,Table,East,9.0,4653.03,5,39783.43,2023-12,12,Thursday
+2023-10-23,Sports,Dumbbells,North,5.0,1292.25,5,6138.18,2023-10,10,Monday
+2024-01-30,Sports,Cricket Bat,West,14.0,721.86,0,10106.08,2024-01,1,Tuesday
+2023-07-20,Clothing,Jeans,East,12.0,943.78,15,9626.51,2023-07,7,Thursday
+2023-09-15,Furniture,Chair,West,9.0,2805.79,10,22726.92,2023-09,9,Friday
+2023-08-27,Clothing,Shoes,North,3.0,1374.34,0,4123.01,2023-08,8,Sunday
+2023-08-11,Sports,Football,North,5.0,393.72,5,1870.19,2023-08,8,Friday
+2023-10-13,Groceries,Rice,North,10.0,121.39,0,1213.89,2023-10,10,Friday
+2023-10-13,Furniture,Chair,East,6.0,3042.37,20,14603.4,2023-10,10,Friday
+2023-08-20,Furniture,Chair,North,12.0,2797.51,0,33570.06,2023-08,8,Sunday
+2024-01-02,Electronics,Smartphone,North,14.0,7529.17,0,105408.37,2024-01,1,Tuesday
+2023-09-23,Clothing,Shoes,West,12.0,1378.68,0,16544.12,2023-09,9,Saturday
+2023-10-12,Furniture,Shelf,East,6.0,2093.67,0,12562.02,2023-10,10,Thursday
+2023-12-14,Clothing,Jeans,South,2.0,984.24,0,1968.48,2023-12,12,Thursday
+2023-11-25,Furniture,Shelf,North,10.0,2110.28,15,17937.38,2023-11,11,Saturday
+2023-08-30,Electronics,Smartphone,East,10.0,7204.3,0,72042.95,2023-08,8,Wednesday
+2023-07-15,Electronics,Laptop,West,1.0,9508.37,20,7606.7,2023-07,7,Saturday
+2023-10-21,Sports,Yoga Mat,North,2.0,454.8,0,909.6,2023-10,10,Saturday
+2023-08-30,Clothing,Shoes,East,11.0,1373.93,10,13601.87,2023-08,8,Wednesday
+2023-11-26,Electronics,Smartphone,West,13.0,7223.74,5,89213.19,2023-11,11,Sunday
+2023-08-17,Electronics,Headphones,West,9.0,1301.26,0,11711.3,2023-08,8,Thursday
+2023-07-25,Furniture,Table,South,3.0,5208.74,0,15626.23,2023-07,7,Tuesday
+2023-09-12,Clothing,Jeans,East,14.0,1048.49,0,14678.87,2023-09,9,Tuesday
+2023-11-21,Clothing,Shoes,South,12.0,1419.08,0,17028.94,2023-11,11,Tuesday
+2023-08-22,Clothing,T-Shirt,East,12.0,540.77,15,5515.84,2023-08,8,Tuesday
+2023-12-13,Clothing,Jacket,East,11.0,1550.1,0,17051.1,2023-12,12,Wednesday
+2023-08-26,Furniture,Chair,South,2.0,2771.77,0,5543.54,2023-08,8,Saturday
+2023-12-06,Electronics,Smartphone,East,10.0,7213.84,0,72138.37,2023-12,12,Wednesday
+2023-09-13,Electronics,Smartphone,East,14.0,8237.01,0,115318.19,2023-09,9,Wednesday
+2023-09-27,Clothing,Shoes,South,3.0,1380.72,0,4142.17,2023-09,9,Wednesday
+2023-07-13,Furniture,Sofa,East,9.0,14038.02,0,126342.16,2023-07,7,Thursday
+2023-12-16,Furniture,Chair,East,13.0,3138.66,0,40802.53,2023-12,12,Saturday
+2023-08-10,Clothing,Shoes,East,2.0,1216.03,0,2432.06,2023-08,8,Thursday
+2023-10-13,Clothing,Shoes,North,1.0,1222.59,0,1222.59,2023-10,10,Friday
+2023-12-22,Groceries,Oil,South,11.0,195.72,0,2152.92,2023-12,12,Friday
+2024-01-10,Electronics,Tablet,East,11.0,4959.59,15,46372.17,2024-01,1,Wednesday
+2023-07-14,Clothing,Shoes,East,2.0,1294.69,0,2589.38,2023-07,7,Friday
+2024-01-26,Clothing,Jeans,West,14.0,995.32,0,13934.5,2024-01,1,Friday
+2023-07-03,Furniture,Shelf,East,3.0,2105.06,0,6315.17,2023-07,7,Monday
+2023-07-09,Furniture,Chair,South,14.0,3240.92,0,45372.89,2023-07,7,Sunday
+2023-08-22,Groceries,Sugar,East,14.0,46.73,0,654.19,2023-08,8,Tuesday
+2023-10-10,Groceries,Sugar,West,14.0,54.34,0,760.82,2023-10,10,Tuesday
+2023-09-06,Sports,Dumbbells,West,11.0,1088.59,0,11974.44,2023-09,9,Wednesday
+2023-08-17,Furniture,Chair,North,10.0,2891.37,0,28913.74,2023-08,8,Thursday
+2023-09-26,Furniture,Table,East,3.0,4944.7,0,14834.11,2023-09,9,Tuesday
+2023-07-10,Furniture,Chair,South,14.0,2885.06,10,36351.74,2023-07,7,Monday
+2023-10-20,Electronics,Smartphone,North,4.0,6857.67,0,27430.68,2023-10,10,Friday
+2023-08-16,Sports,Football,East,2.0,378.49,15,643.43,2023-08,8,Wednesday
+2023-07-12,Furniture,Sofa,North,4.0,14578.5,0,58314.01,2023-07,7,Wednesday
+2024-01-06,Sports,Cricket Bat,East,11.0,800.43,0,8804.72,2024-01,1,Saturday
+2023-09-20,Groceries,Sugar,East,12.0,46.26,10,499.66,2023-09,9,Wednesday
+2024-01-23,Electronics,Laptop,South,7.0,9223.85,0,64566.95,2024-01,1,Tuesday
+2023-09-13,Electronics,Smartphone,West,13.0,7871.96,10,92101.91,2023-09,9,Wednesday
+2023-11-27,Electronics,Headphones,South,4.0,1356.45,0,5425.79,2023-11,11,Monday
+2023-09-25,Electronics,Smartphone,North,5.0,7393.19,0,36965.93,2023-09,9,Monday
+2023-07-27,Electronics,Headphones,North,11.0,1385.06,5,14473.85,2023-07,7,Thursday
+2023-07-15,Electronics,Tablet,North,3.0,5334.82,0,16004.46,2023-07,7,Saturday
+2023-09-11,Furniture,Chair,East,10.0,2799.13,0,27991.25,2023-09,9,Monday
+2023-07-09,Groceries,Rice,West,13.0,109.88,0,1428.5,2023-07,7,Sunday
+2023-10-08,Furniture,Chair,South,1.0,2884.88,10,2596.39,2023-10,10,Sunday
+2023-10-17,Sports,Dumbbells,East,11.0,1254.8,0,13802.82,2023-10,10,Tuesday
+2023-10-13,Furniture,Sofa,West,10.0,14277.25,0,142772.47,2023-10,10,Friday
+2023-11-17,Sports,Dumbbells,East,14.0,1142.64,0,15996.95,2023-11,11,Friday
+2023-07-25,Sports,Yoga Mat,West,12.0,508.06,0,6096.76,2023-07,7,Tuesday
+2024-01-06,Electronics,Smartphone,South,9.0,7781.29,5,66530.04,2024-01,1,Saturday
+2024-01-03,Electronics,Laptop,North,8.0,10657.79,0,85262.33,2024-01,1,Wednesday
+2023-10-26,Groceries,Flour,North,14.0,55.44,10,698.51,2023-10,10,Thursday
+2023-09-27,Electronics,Smartphone,South,10.0,7174.66,0,71746.62,2023-09,9,Wednesday
+2023-12-30,Sports,Dumbbells,East,3.0,1172.17,0,3516.5,2023-12,12,Saturday
+2023-09-10,Clothing,Jacket,East,12.0,1354.93,20,13007.33,2023-09,9,Sunday
+2023-09-03,Sports,Football,North,4.0,404.9,0,1619.61,2023-09,9,Sunday
+2023-10-11,Electronics,Smartphone,North,7.0,7135.76,0,49950.35,2023-10,10,Wednesday
+2023-11-01,Sports,Dumbbells,South,3.0,1083.5,0,3250.51,2023-11,11,Wednesday
+2023-07-10,Groceries,Oil,East,9.0,197.81,0,1780.25,2023-07,7,Monday
+2023-10-03,Furniture,Chair,North,12.0,2884.8,0,34617.58,2023-10,10,Tuesday
+2023-08-07,Sports,Football,East,7.0,430.1,0,3010.71,2023-08,8,Monday
+2023-10-27,Sports,Football,West,10.0,374.36,0,3743.59,2023-10,10,Friday
+2023-07-10,Clothing,T-Shirt,South,13.0,490.61,5,6059.01,2023-07,7,Monday
+2024-01-23,Groceries,Oil,East,5.0,180.62,15,767.62,2024-01,1,Tuesday
+2023-10-14,Furniture,Sofa,North,13.0,15214.68,15,168122.19,2023-10,10,Saturday
+2024-01-30,Sports,Dumbbells,West,8.0,1219.13,0,9753.0,2024-01,1,Tuesday
+2023-08-26,Electronics,Tablet,South,14.0,4671.41,5,62129.82,2023-08,8,Saturday
+2023-09-08,Clothing,Jeans,West,14.0,931.5,0,13041.06,2023-09,9,Friday
+2023-10-17,Clothing,Jacket,North,9.0,1644.14,5,14057.39,2023-10,10,Tuesday
+2023-08-01,Sports,Cricket Bat,North,4.0,823.87,0,3295.48,2023-08,8,Tuesday
+2024-01-08,Sports,Football,South,14.0,399.68,0,5595.53,2024-01,1,Monday
+2024-01-28,Furniture,Chair,North,2.0,2741.15,10,4934.06,2024-01,1,Sunday
+2023-09-11,Sports,Yoga Mat,East,11.0,511.39,0,5625.34,2023-09,9,Monday
+2023-07-13,Furniture,Table,West,11.0,5385.75,0,59243.3,2023-07,7,Thursday
+2023-07-24,Groceries,Oil,East,10.0,196.63,0,1966.28,2023-07,7,Monday
+2023-12-04,Clothing,Shoes,West,1.0,1424.08,0,1424.08,2023-12,12,Monday
+2023-09-12,Groceries,Rice,West,9.0,130.13,0,1171.2,2023-09,9,Tuesday
+2024-01-14,Electronics,Laptop,North,10.0,10827.97,0,108279.69,2024-01,1,Sunday
+2024-01-05,Clothing,Jeans,North,7.0,1076.25,0,7533.72,2024-01,1,Friday
+2023-07-08,Sports,Yoga Mat,East,6.0,543.64,0,3261.85,2023-07,7,Saturday
+2023-10-10,Clothing,Jacket,South,14.0,1623.44,0,22728.19,2023-10,10,Tuesday
+2024-01-15,Sports,Yoga Mat,East,3.0,487.34,5,1388.92,2024-01,1,Monday
+2023-08-17,Clothing,T-Shirt,East,13.0,499.91,0,6498.82,2023-08,8,Thursday
+2023-09-07,Furniture,Sofa,East,9.0,13802.57,0,124223.14,2023-09,9,Thursday
+2023-07-13,Electronics,Headphones,South,11.0,1309.59,20,11524.38,2023-07,7,Thursday
+2023-09-11,Furniture,Shelf,North,10.0,1843.09,15,15666.22,2023-09,9,Monday
+2023-12-08,Clothing,Jacket,West,13.0,1578.34,0,20518.42,2023-12,12,Friday
+2023-08-29,Groceries,Flour,West,9.0,61.36,10,497.0,2023-08,8,Tuesday
+2023-07-02,Clothing,T-Shirt,East,8.0,526.9,0,4215.2,2023-07,7,Sunday
+2023-12-02,Furniture,Table,West,5.0,4546.15,0,22730.76,2023-12,12,Saturday
+2023-07-04,Clothing,T-Shirt,West,13.0,493.03,10,5768.5,2023-07,7,Tuesday
+2023-08-31,Groceries,Oil,East,1.0,163.82,0,163.82,2023-08,8,Thursday
+2023-11-16,Sports,Cricket Bat,North,11.0,749.53,0,8244.81,2023-11,11,Thursday
+2023-07-31,Electronics,Football,West,6.0,365.46,0,2192.74,2023-07,7,Monday
+2023-12-22,Furniture,Table,West,10.0,4819.75,20,38557.98,2023-12,12,Friday
+2023-12-17,Clothing,Shoes,East,10.0,1396.43,0,13964.27,2023-12,12,Sunday
+2023-09-03,Furniture,Chair,North,1.0,3041.17,0,3041.17,2023-09,9,Sunday
+2023-10-09,Groceries,Sugar,North,9.0,50.04,0,450.37,2023-10,10,Monday
+2023-09-03,Electronics,Headphones,West,12.0,1356.77,0,16281.27,2023-09,9,Sunday
+2023-07-01,Electronics,Laptop,North,10.0,10955.44,0,109554.35,2023-07,7,Saturday
+2023-12-25,Furniture,Sofa,North,2.0,15903.8,0,31807.6,2023-12,12,Monday
+2023-08-18,Furniture,Chair,North,12.0,2742.27,0,32907.29,2023-08,8,Friday
+2024-01-12,Groceries,Rice,South,1.0,108.75,20,87.0,2024-01,1,Friday
+2023-11-25,Electronics,Tablet,East,6.0,5167.47,20,24803.86,2023-11,11,Saturday
+2023-09-26,Clothing,T-Shirt,West,9.0,473.65,0,4262.86,2023-09,9,Tuesday
+2023-07-15,Electronics,Tablet,North,14.0,5312.34,5,70654.18,2023-07,7,Saturday
+2023-07-12,Sports,Football,East,14.0,405.08,0,5671.09,2023-07,7,Wednesday
+2023-12-06,Furniture,Sofa,West,11.0,16331.04,0,179641.39,2023-12,12,Wednesday
+2023-12-05,Electronics,Laptop,East,3.0,9908.91,0,29726.73,2023-12,12,Tuesday
+2023-07-27,Groceries,Sugar,East,5.0,51.46,0,257.29,2023-07,7,Thursday
+2023-11-24,Sports,Football,North,10.0,373.15,5,3544.94,2023-11,11,Friday
+2023-12-03,Clothing,Jacket,West,1.0,1545.4,0,1545.4,2023-12,12,Sunday
+2023-12-13,Clothing,T-Shirt,West,5.0,498.33,0,2491.63,2023-12,12,Wednesday
+2023-10-31,Sports,Dumbbells,West,2.0,1203.6,0,2407.19,2023-10,10,Tuesday
+2023-09-19,Clothing,T-Shirt,North,7.0,465.43,0,3258.0,2023-09,9,Tuesday
+2023-11-14,Sports,Yoga Mat,East,3.0,492.11,0,1476.34,2023-11,11,Tuesday
+2023-07-02,Clothing,T-Shirt,East,2.0,510.87,0,1021.74,2023-07,7,Sunday
+2023-11-05,Groceries,Rice,South,7.0,123.6,0,865.18,2023-11,11,Sunday
+2024-01-24,Furniture,Chair,East,3.0,2776.22,0,8328.67,2024-01,1,Wednesday
+2023-08-19,Groceries,Rice,North,1.0,124.57,0,124.57,2023-08,8,Saturday
+2023-08-28,Sports,Yoga Mat,West,4.0,498.57,0,1994.28,2023-08,8,Monday
+2023-09-28,Electronics,Laptop,East,4.0,9892.39,0,39569.55,2023-09,9,Thursday
+2023-08-21,Sports,Yoga Mat,North,2.0,535.32,0,1070.65,2023-08,8,Monday
+2023-07-10,Electronics,Tablet,West,8.0,4942.87,0,39542.94,2023-07,7,Monday
+2023-12-31,Groceries,Oil,East,7.0,172.3,0,1206.13,2023-12,12,Sunday
+2023-08-28,Sports,Football,East,12.0,426.37,0,5116.41,2023-08,8,Monday
+2023-12-08,Groceries,Rice,North,4.0,111.06,0,444.23,2023-12,12,Friday
+2023-12-08,Furniture,Chair,South,6.0,3162.2,10,17075.88,2023-12,12,Friday
+2023-07-21,Electronics,Headphones,West,5.0,1199.31,0,5996.54,2023-07,7,Friday
+2023-08-07,Electronics,Smartphone,East,8.0,7494.86,0,59958.89,2023-08,8,Monday
+2023-08-30,Furniture,Sofa,North,6.0,14270.34,0,85622.02,2023-08,8,Wednesday
+2023-11-19,Electronics,Laptop,East,12.0,9745.91,0,116950.97,2023-11,11,Sunday
+2023-08-20,Electronics,Tablet,East,6.0,5197.13,0,31182.81,2023-08,8,Sunday
+2023-09-18,Sports,Football,East,9.0,405.59,0,3650.3,2023-09,9,Monday
+2023-09-12,Furniture,Table,West,9.0,5370.48,0,48334.3,2023-09,9,Tuesday
+2023-12-24,Clothing,Shoes,South,12.0,1190.16,5,13567.82,2023-12,12,Sunday
+2023-09-07,Sports,Cricket Bat,South,8.0,814.86,10,5867.02,2023-09,9,Thursday
+2023-07-30,Sports,Cricket Bat,East,12.0,856.71,0,10280.47,2023-07,7,Sunday
+2023-11-02,Electronics,Laptop,North,8.0,9808.74,0,78469.91,2023-11,11,Thursday
+2024-01-13,Sports,Cricket Bat,North,6.0,808.08,15,4121.21,2024-01,1,Saturday
+2023-12-08,Furniture,Sofa,South,1.0,14056.86,0,14056.86,2023-12,12,Friday
+2023-11-04,Sports,Yoga Mat,West,10.0,509.92,10,4589.32,2023-11,11,Saturday
+2023-09-03,Furniture,Table,West,10.0,5282.87,0,52828.72,2023-09,9,Sunday
+2023-12-26,Clothing,T-Shirt,South,8.0,542.02,5,4119.37,2023-12,12,Tuesday
+2023-11-29,Clothing,T-Shirt,South,9.0,513.02,0,4617.18,2023-11,11,Wednesday
+2023-08-16,Sports,Yoga Mat,North,6.0,499.02,10,2694.71,2023-08,8,Wednesday
+2024-01-28,Sports,Yoga Mat,West,8.0,489.48,0,3915.88,2024-01,1,Sunday
+2023-07-19,Electronics,Laptop,South,14.0,9834.83,5,130803.26,2023-07,7,Wednesday
+2023-11-01,Sports,Football,North,9.0,379.26,10,3071.98,2023-11,11,Wednesday
+2023-09-20,Groceries,Flour,East,10.0,60.01,10,540.06,2023-09,9,Wednesday
+2023-10-29,Electronics,Headphones,North,1.0,1310.06,0,1310.06,2023-10,10,Sunday
+2023-10-18,Clothing,Shoes,West,3.0,1333.0,0,3998.99,2023-10,10,Wednesday
+2023-09-26,Sports,Dumbbells,East,8.0,1092.33,10,7864.75,2023-09,9,Tuesday
+2024-01-28,Clothing,Jacket,West,8.0,1393.5,5,10590.6,2024-01,1,Sunday
+2023-11-02,Furniture,Sofa,West,11.0,16248.85,5,169800.44,2023-11,11,Thursday
+2023-07-09,Groceries,Rice,South,9.0,110.88,0,997.95,2023-07,7,Sunday
+2024-01-24,Electronics,Laptop,West,2.0,10648.19,0,21296.38,2024-01,1,Wednesday
+2023-12-30,Furniture,Table,North,5.0,5223.87,10,23507.4,2023-12,12,Saturday
+2023-12-29,Clothing,T-Shirt,East,13.0,486.46,0,6323.92,2023-12,12,Friday
+2023-12-15,Clothing,T-Shirt,East,3.0,466.73,0,1400.2,2023-12,12,Friday
+2023-11-02,Electronics,Headphones,South,9.0,1389.32,5,11878.66,2023-11,11,Thursday
+2023-12-28,Electronics,Headphones,South,9.0,1387.49,0,12487.4,2023-12,12,Thursday
+2023-09-14,Furniture,Chair,West,1.0,3254.68,20,2603.75,2023-09,9,Thursday
+2023-07-05,Sports,Dumbbells,West,12.0,1116.81,0,13401.66,2023-07,7,Wednesday
+2023-12-31,Electronics,Smartphone,South,12.0,6967.42,0,83609.07,2023-12,12,Sunday
+2023-10-08,Sports,Yoga Mat,East,13.0,509.3,0,6620.92,2023-10,10,Sunday
+2023-09-05,Groceries,Rice,South,7.0,130.13,0,910.9,2023-09,9,Tuesday
+2023-08-30,Clothing,Jacket,West,6.0,1555.71,0,9334.23,2023-08,8,Wednesday
+2023-12-27,Furniture,Chair,North,2.0,3166.35,0,6332.69,2023-12,12,Wednesday
+2023-09-15,Groceries,Oil,East,8.0,189.09,5,1437.06,2023-09,9,Friday
+2023-10-03,Furniture,Chair,North,13.0,2792.92,10,32677.22,2023-10,10,Tuesday
+2023-07-30,Sports,Cricket Bat,North,9.0,826.36,0,7437.25,2023-07,7,Sunday
+2023-11-21,Sports,Football,South,5.0,386.42,5,1835.49,2023-11,11,Tuesday
+2024-01-16,Sports,Yoga Mat,South,11.0,547.54,0,6022.89,2024-01,1,Tuesday
+2023-12-04,Clothing,Jacket,North,5.0,1371.15,0,6855.77,2023-12,12,Monday
+2023-12-10,Groceries,Flour,East,8.0,62.88,0,503.0,2023-12,12,Sunday
+2023-08-29,Clothing,Jacket,East,6.0,1564.65,0,9387.92,2023-08,8,Tuesday
+2023-11-24,Furniture,Chair,East,3.0,3054.77,15,7789.67,2023-11,11,Friday
+2023-10-17,Electronics,Headphones,East,10.0,1402.29,0,14022.87,2023-10,10,Tuesday
+2023-09-16,Sports,Cricket Bat,North,11.0,808.65,0,8895.17,2023-09,9,Saturday
+2023-08-23,Furniture,Sofa,East,4.0,14937.56,0,59750.25,2023-08,8,Wednesday
+2024-01-22,Electronics,Laptop,North,7.0,9473.19,0,66312.35,2024-01,1,Monday
+2023-09-08,Sports,Yoga Mat,East,10.0,463.29,0,4632.86,2023-09,9,Friday
+2023-07-19,Groceries,Oil,West,1.0,162.19,5,154.08,2023-07,7,Wednesday
+2023-08-07,Sports,Football,West,7.0,392.98,15,2338.24,2023-08,8,Monday
+2023-09-24,Groceries,Sugar,West,4.0,54.6,0,218.38,2023-09,9,Sunday
+2023-09-08,Clothing,Shoes,East,5.0,1406.72,0,7033.59,2023-09,9,Friday
+2023-07-24,Furniture,Shelf,South,12.0,1864.64,5,21256.89,2023-07,7,Monday
+2023-12-16,Groceries,Sugar,South,2.0,46.71,5,88.75,2023-12,12,Saturday
+2023-12-11,Clothing,Jeans,North,9.0,988.17,10,8004.15,2023-12,12,Monday
+2023-12-17,Furniture,Table,North,13.0,5168.65,20,53753.96,2023-12,12,Sunday
+2023-10-24,Clothing,Jeans,South,8.0,1014.42,15,6898.05,2023-10,10,Tuesday
+2023-07-17,Sports,Cricket Bat,East,2.0,764.25,0,1528.5,2023-07,7,Monday
+2023-09-25,Electronics,Laptop,East,14.0,9938.96,10,125230.93,2023-09,9,Monday
+2023-11-15,Groceries,Rice,North,2.0,123.18,0,246.36,2023-11,11,Wednesday
+2023-08-09,Furniture,Shelf,East,7.0,1994.69,0,13962.82,2023-08,8,Wednesday
+2023-07-01,Sports,Cricket Bat,North,11.0,806.82,0,8875.01,2023-07,7,Saturday
+2023-09-29,Furniture,Table,East,4.0,4702.47,0,18809.89,2023-09,9,Friday
+2023-11-21,Electronics,Tablet,East,8.0,4952.88,0,39623.02,2023-11,11,Tuesday
+2023-12-06,Furniture,Chair,North,12.0,2847.62,0,34171.45,2023-12,12,Wednesday
+2023-10-29,Groceries,Flour,South,7.0,54.68,0,382.75,2023-10,10,Sunday
+2023-07-31,Electronics,Laptop,West,5.0,10172.28,0,50861.38,2023-07,7,Monday
+2024-01-07,Sports,Yoga Mat,East,2.0,487.14,0,974.28,2024-01,1,Sunday
+2023-10-02,Clothing,Jeans,North,12.0,1087.73,0,13052.76,2023-10,10,Monday
+2023-12-23,Electronics,Tablet,North,4.0,4912.48,0,19649.93,2023-12,12,Saturday
+2023-07-01,Sports,Yoga Mat,East,3.0,509.55,0,1528.65,2023-07,7,Saturday
+2023-10-13,Electronics,Smartphone,South,14.0,7103.9,5,94481.93,2023-10,10,Friday
+2023-10-19,Groceries,Oil,West,13.0,184.12,10,2154.24,2023-10,10,Thursday
+2023-12-11,Clothing,Jacket,North,9.0,1440.01,0,12960.05,2023-12,12,Monday
+2023-12-12,Furniture,Shelf,East,2.0,2027.38,0,4054.76,2023-12,12,Tuesday
+2023-10-30,Electronics,Headphones,East,10.0,1171.49,0,11714.9,2023-10,10,Monday
+2024-01-18,Furniture,Shelf,West,2.0,1937.36,0,3874.72,2024-01,1,Thursday
+2023-11-12,Clothing,Shoes,West,9.0,1254.52,0,11290.64,2023-11,11,Sunday
+2023-12-27,Sports,Football,West,6.0,410.75,0,2464.49,2023-12,12,Wednesday
+2023-07-17,Clothing,Jacket,South,8.0,1615.27,0,12922.14,2023-07,7,Monday
+2023-10-15,Groceries,Sugar,East,2.0,48.17,0,96.33,2023-10,10,Sunday
+2023-12-10,Electronics,Laptop,East,4.0,10414.53,0,41658.11,2023-12,12,Sunday
+2024-01-20,Sports,Football,North,5.0,429.72,0,2148.59,2024-01,1,Saturday
+2024-01-31,Groceries,Flour,East,13.0,59.74,0,776.67,2024-01,1,Wednesday
+2023-11-30,Sports,Dumbbells,West,7.0,1173.77,0,8216.37,2023-11,11,Thursday
+2023-11-16,Groceries,Sugar,South,3.0,49.32,0,147.97,2023-11,11,Thursday
+2023-12-04,Electronics,Tablet,North,10.0,4620.34,0,46203.41,2023-12,12,Monday
+2023-09-09,Furniture,Table,North,12.0,5470.86,0,65650.28,2023-09,9,Saturday
+2023-09-05,Groceries,Rice,West,1.0,110.54,0,110.54,2023-09,9,Tuesday
+2023-10-08,Electronics,Tablet,South,5.0,4823.17,20,19292.68,2023-10,10,Sunday
+2023-11-04,Electronics,Headphones,East,13.0,1321.15,0,17174.96,2023-11,11,Saturday
+2023-12-16,Clothing,Jeans,North,1.0,928.09,15,788.88,2023-12,12,Saturday
+2024-01-18,Sports,Football,West,7.0,412.05,0,2884.33,2024-01,1,Thursday
+2024-01-23,Groceries,Flour,South,8.0,63.42,10,456.6,2024-01,1,Tuesday
+2023-09-09,Clothing,Jacket,West,14.0,1422.27,5,18916.2,2023-09,9,Saturday
+2023-12-14,Furniture,Chair,West,4.0,3237.66,0,12950.64,2023-12,12,Thursday
+2023-07-29,Sports,Football,South,10.0,433.78,0,4337.78,2023-07,7,Saturday
+2023-07-03,Groceries,Rice,South,11.0,108.86,15,1017.85,2023-07,7,Monday
+2023-08-10,Electronics,Laptop,North,10.0,9540.09,10,85860.81,2023-08,8,Thursday
+2023-10-01,Clothing,T-Shirt,East,3.0,478.81,0,1436.42,2023-10,10,Sunday
+2023-11-26,Electronics,Smartphone,South,12.0,7661.85,0,91942.24,2023-11,11,Sunday
+2023-09-18,Clothing,Jeans,East,3.0,990.07,15,2524.69,2023-09,9,Monday
+2023-12-27,Electronics,Headphones,West,4.0,1235.96,0,4943.85,2023-12,12,Wednesday
+2023-09-16,Groceries,Oil,North,4.0,192.35,0,769.4,2023-09,9,Saturday
+2024-01-16,Furniture,Table,West,2.0,5302.2,0,10604.41,2024-01,1,Tuesday
+2024-01-18,Furniture,Chair,South,7.0,3204.02,10,20185.31,2024-01,1,Thursday
+2023-10-23,Sports,Cricket Bat,West,14.0,753.23,0,10545.19,2023-10,10,Monday
+2023-09-08,Electronics,Dumbbells,East,11.0,1163.86,0,12802.5,2023-09,9,Friday
+2024-01-07,Clothing,T-Shirt,North,5.0,458.98,0,2294.89,2024-01,1,Sunday
+2023-07-07,Clothing,Jacket,West,1.0,1486.09,15,1263.18,2023-07,7,Friday
+2023-08-02,Clothing,Jacket,East,14.0,1590.68,0,22269.47,2023-08,8,Wednesday
+2023-10-31,Electronics,Tablet,West,6.0,4626.39,0,27758.32,2023-10,10,Tuesday
+2023-09-30,Furniture,Sofa,North,1.0,14574.12,0,14574.12,2023-09,9,Saturday
+2023-08-08,Sports,Cricket Bat,South,7.0,738.7,0,5170.87,2023-08,8,Tuesday
+2023-12-31,Groceries,Rice,North,9.0,108.24,0,974.13,2023-12,12,Sunday
+2023-09-25,Electronics,Tablet,South,2.0,4628.97,5,8795.05,2023-09,9,Monday
+2023-09-25,Clothing,T-Shirt,East,9.0,474.05,0,4266.41,2023-09,9,Monday
+2023-10-01,Clothing,Jacket,South,9.0,1443.17,0,12988.55,2023-10,10,Sunday
+2024-01-17,Electronics,Smartphone,West,4.0,7740.06,20,24768.19,2024-01,1,Wednesday
+2023-11-27,Clothing,Shoes,West,13.0,1284.27,0,16695.57,2023-11,11,Monday
+2023-07-03,Clothing,Jacket,West,4.0,1471.79,5,5592.79,2023-07,7,Monday
+2023-09-14,Electronics,Tablet,East,14.0,4885.18,20,54714.0,2023-09,9,Thursday
+2023-10-23,Furniture,Sofa,South,9.0,14983.49,5,128108.81,2023-10,10,Monday
+2023-07-16,Sports,Football,South,6.0,436.8,0,2620.83,2023-07,7,Sunday
+2023-12-14,Furniture,Sofa,South,9.0,14225.6,0,128030.42,2023-12,12,Thursday
+2023-11-28,Electronics,Tablet,South,5.0,5178.12,20,20712.49,2023-11,11,Tuesday
+2023-12-05,Furniture,Chair,East,13.0,2856.43,10,33420.24,2023-12,12,Tuesday
+2023-11-14,Furniture,Sofa,South,12.0,15324.69,20,147117.05,2023-11,11,Tuesday
+2023-09-24,Sports,Dumbbells,West,5.0,1153.58,0,5767.88,2023-09,9,Sunday
+2023-11-15,Sports,Football,East,10.0,392.26,0,3922.56,2023-11,11,Wednesday
+2023-10-21,Clothing,Jeans,South,5.0,903.54,0,4517.68,2023-10,10,Saturday
+2023-09-27,Groceries,Flour,East,11.0,60.41,10,598.07,2023-09,9,Wednesday
+2023-10-28,Groceries,Sugar,West,3.0,46.81,5,133.42,2023-10,10,Saturday
+2023-10-18,Furniture,Table,East,11.0,5461.69,0,60078.61,2023-10,10,Wednesday
+2023-12-22,Electronics,Laptop,North,14.0,9725.41,0,136155.68,2023-12,12,Friday
+2023-10-01,Electronics,Oil,East,11.0,184.3,0,2027.26,2023-10,10,Sunday
+2023-08-24,Clothing,Shoes,East,7.0,1334.88,0,9344.14,2023-08,8,Thursday
+2023-09-23,Electronics,Headphones,East,8.0,1193.72,0,9549.77,2023-09,9,Saturday
+2023-10-01,Electronics,Headphones,East,5.0,1257.55,20,5030.19,2023-10,10,Sunday
+2023-10-30,Electronics,Laptop,North,12.0,9728.66,10,105069.56,2023-10,10,Monday
+2024-01-26,Electronics,Smartphone,North,14.0,7095.16,0,99332.17,2024-01,1,Friday
+2023-09-18,Sports,Cricket Bat,West,11.0,828.34,0,9111.72,2023-09,9,Monday
+2023-07-13,Electronics,Smartphone,North,10.0,7745.08,0,77450.78,2023-07,7,Thursday
+2023-08-03,Electronics,Headphones,North,7.0,1210.06,0,8470.42,2023-08,8,Thursday
+2023-07-12,Sports,Cricket Bat,West,1.0,777.75,0,777.75,2023-07,7,Wednesday
+2023-07-12,Groceries,Oil,East,5.0,188.4,10,847.81,2023-07,7,Wednesday
+2023-08-04,Clothing,Jacket,North,1.0,1399.54,0,1399.54,2023-08,8,Friday
+2023-09-24,Groceries,Flour,East,11.0,60.3,0,663.32,2023-09,9,Sunday
+2023-10-01,Sports,Yoga Mat,North,14.0,493.29,0,6906.03,2023-10,10,Sunday
+2023-09-24,Sports,Football,West,2.0,359.52,0,719.05,2023-09,9,Sunday
+2023-08-23,Clothing,T-Shirt,South,5.0,485.02,0,2425.1,2023-08,8,Wednesday
+2023-12-27,Groceries,Flour,East,7.0,65.06,20,364.32,2023-12,12,Wednesday
+2023-12-11,Clothing,Jeans,West,1.0,1098.12,0,1098.12,2023-12,12,Monday
+2023-08-26,Electronics,Tablet,East,8.0,5292.48,0,42339.83,2023-08,8,Saturday
+2023-12-23,Groceries,Oil,West,12.0,173.52,0,2082.19,2023-12,12,Saturday
+2023-08-17,Furniture,Shelf,North,9.0,2077.37,0,18696.36,2023-08,8,Thursday
+2024-01-18,Groceries,Flour,North,13.0,60.25,5,744.06,2024-01,1,Thursday
+2023-07-17,Groceries,Sugar,East,9.0,51.09,0,459.79,2023-07,7,Monday
+2023-07-19,Electronics,Headphones,West,7.0,1379.63,5,9174.56,2023-07,7,Wednesday
+2023-08-11,Sports,Dumbbells,North,13.0,1294.33,0,16826.26,2023-08,8,Friday
+2023-09-30,Furniture,Table,West,8.0,4688.42,5,35632.01,2023-09,9,Saturday
+2023-11-02,Furniture,Table,East,8.0,5197.23,0,41577.86,2023-11,11,Thursday
+2023-11-14,Sports,Yoga Mat,South,14.0,519.83,0,7277.56,2023-11,11,Tuesday
+2023-11-27,Furniture,Chair,West,6.0,3294.79,5,18780.32,2023-11,11,Monday
+2023-12-17,Groceries,Flour,East,11.0,57.25,0,629.73,2023-12,12,Sunday
+2023-09-25,Clothing,Jacket,South,3.0,1609.01,5,4585.68,2023-09,9,Monday
+2023-08-21,Furniture,Sofa,East,7.0,14053.02,0,98371.12,2023-08,8,Monday
+2023-10-02,Electronics,Smartphone,North,5.0,7986.9,0,39934.49,2023-10,10,Monday
+2023-08-09,Furniture,Chair,West,7.0,2765.67,0,19359.72,2023-08,8,Wednesday
+2023-10-17,Sports,Football,North,10.0,421.81,0,4218.08,2023-10,10,Tuesday
+2023-09-23,Groceries,Rice,South,9.0,121.82,0,1096.37,2023-09,9,Saturday
+2023-10-25,Sports,Yoga Mat,West,1.0,524.25,10,471.82,2023-10,10,Wednesday
+2023-12-09,Furniture,Shelf,East,12.0,1973.53,20,18945.92,2023-12,12,Saturday
+2023-09-19,Furniture,Chair,South,12.0,3198.96,0,38387.52,2023-09,9,Tuesday
+2024-01-14,Electronics,Laptop,North,11.0,9316.14,10,92229.79,2024-01,1,Sunday
+2023-09-18,Electronics,Tablet,West,6.0,5125.15,5,29213.35,2023-09,9,Monday
+2023-09-30,Furniture,Table,North,1.0,5117.32,0,5117.32,2023-09,9,Saturday
+2023-07-30,Electronics,Laptop,West,9.0,10486.04,0,94374.36,2023-07,7,Sunday
+2023-07-27,Clothing,Jeans,East,8.0,1014.09,0,8112.68,2023-07,7,Thursday
+2023-10-23,Clothing,T-Shirt,North,7.0,534.18,0,3739.28,2023-10,10,Monday
+2023-09-30,Furniture,Table,West,13.0,5094.03,0,66222.36,2023-09,9,Saturday
+2023-07-19,Sports,Football,West,3.0,416.21,5,1186.2,2023-07,7,Wednesday
+2023-12-17,Sports,Cricket Bat,South,7.0,812.32,0,5686.22,2023-12,12,Sunday
+2023-11-12,Sports,Dumbbells,South,5.0,1137.01,0,5685.07,2023-11,11,Sunday
+2023-08-13,Groceries,Rice,West,3.0,118.85,0,356.56,2023-08,8,Sunday
+2023-07-08,Furniture,Sofa,West,11.0,15781.06,0,173591.69,2023-07,7,Saturday
+2023-10-04,Sports,Dumbbells,South,10.0,1081.86,0,10818.64,2023-10,10,Wednesday
+2023-10-31,Furniture,Shelf,East,5.0,1799.73,10,8098.79,2023-10,10,Tuesday
+2023-07-11,Sports,Yoga Mat,South,5.0,455.49,10,2049.71,2023-07,7,Tuesday
+2023-11-08,Furniture,Table,North,4.0,4521.23,0,18084.92,2023-11,11,Wednesday
+2023-08-24,Electronics,Headphones,East,13.0,1414.61,0,18389.89,2023-08,8,Thursday
+2023-09-26,Electronics,Smartphone,East,1.0,7054.72,5,6701.99,2023-09,9,Tuesday
+2023-12-29,Sports,Yoga Mat,West,7.0,512.84,20,2871.93,2023-12,12,Friday
+2023-12-02,Sports,Yoga Mat,East,3.0,450.62,0,1351.87,2023-12,12,Saturday
+2023-11-25,Clothing,Shoes,West,13.0,1404.95,5,17351.14,2023-11,11,Saturday
+2023-08-16,Clothing,Jeans,North,13.0,899.7,0,11696.15,2023-08,8,Wednesday
+2023-12-11,Electronics,Tablet,East,13.0,4534.68,0,58950.78,2023-12,12,Monday
+2023-10-30,Sports,Cricket Bat,South,12.0,732.91,5,8355.18,2023-10,10,Monday
+2023-11-03,Electronics,Tablet,North,11.0,4786.59,0,52652.52,2023-11,11,Friday
+2024-01-09,Sports,Cricket Bat,East,9.0,857.99,0,7721.87,2024-01,1,Tuesday
+2023-10-31,Clothing,Jeans,North,11.0,1056.34,0,11619.7,2023-10,10,Tuesday
+2023-11-02,Furniture,Table,West,1.0,4684.59,0,4684.59,2023-11,11,Thursday
+2023-08-17,Clothing,Jacket,North,13.0,1635.68,15,18074.31,2023-08,8,Thursday
+2024-01-21,Furniture,Sofa,North,3.0,14966.4,5,42654.25,2024-01,1,Sunday
+2023-07-26,Sports,Football,East,10.0,360.9,0,3608.96,2023-07,7,Wednesday
+2023-11-26,Furniture,Chair,East,8.0,3280.09,0,26240.72,2023-11,11,Sunday
+2023-12-16,Groceries,Rice,East,5.0,120.99,0,604.96,2023-12,12,Saturday
+2023-08-22,Sports,Football,West,4.0,417.68,0,1670.73,2023-08,8,Tuesday
+2023-07-30,Furniture,Chair,South,8.0,3094.46,0,24755.69,2023-07,7,Sunday
+2023-11-28,Furniture,Sofa,South,12.0,13845.63,20,132918.05,2023-11,11,Tuesday
+2023-11-03,Sports,Cricket Bat,East,1.0,785.13,0,785.13,2023-11,11,Friday
+2023-09-01,Furniture,Shelf,East,4.0,2107.76,10,7587.93,2023-09,9,Friday
+2024-01-17,Sports,Dumbbells,East,5.0,1243.09,5,5904.66,2024-01,1,Wednesday
+2023-12-17,Groceries,Flour,North,4.0,64.8,0,259.2,2023-12,12,Sunday
+2023-08-10,Electronics,Tablet,West,6.0,4673.77,0,28042.64,2023-08,8,Thursday
+2024-01-14,Groceries,Oil,North,11.0,173.84,0,1912.21,2024-01,1,Sunday
+2023-07-26,Electronics,Tablet,West,2.0,5267.37,10,9481.26,2023-07,7,Wednesday
+2023-08-24,Electronics,Laptop,East,7.0,10550.9,5,70163.48,2023-08,8,Thursday
+2023-07-03,Groceries,Flour,West,6.0,58.83,15,300.06,2023-07,7,Monday
+2023-09-13,Groceries,Rice,East,5.0,109.59,0,547.95,2023-09,9,Wednesday
+2023-07-26,Electronics,Headphones,East,5.0,1354.64,10,6095.87,2023-07,7,Wednesday
+2023-09-02,Clothing,Shoes,West,6.0,1347.7,0,8086.22,2023-09,9,Saturday
+2023-10-13,Electronics,Smartphone,West,7.0,8115.44,20,45446.47,2023-10,10,Friday
+2024-01-22,Clothing,Jacket,South,8.0,1643.24,5,12488.65,2024-01,1,Monday
+2023-11-06,Sports,Yoga Mat,South,12.0,467.06,0,5604.77,2023-11,11,Monday
+2023-08-29,Groceries,Oil,West,2.0,190.79,0,381.58,2023-08,8,Tuesday
+2023-07-19,Clothing,Jacket,West,6.0,1551.23,0,9307.39,2023-07,7,Wednesday
+2023-08-04,Electronics,Smartphone,West,11.0,7582.55,15,70896.81,2023-08,8,Friday
+2023-10-19,Groceries,Flour,East,10.0,63.93,0,639.26,2023-10,10,Thursday
+2024-01-17,Electronics,Dumbbells,North,9.0,1198.14,0,10783.23,2024-01,1,Wednesday
+2023-11-17,Electronics,Tablet,South,5.0,4696.01,0,23480.07,2023-11,11,Friday
+2023-12-09,Furniture,Shelf,South,9.0,1978.57,0,17807.17,2023-12,12,Saturday
+2023-10-17,Clothing,Shoes,South,2.0,1281.78,0,2563.56,2023-10,10,Tuesday
+2023-07-08,Groceries,Rice,West,14.0,121.41,5,1614.78,2023-07,7,Saturday
+2023-07-28,Clothing,Jeans,East,10.0,926.26,0,9262.59,2023-07,7,Friday
+2023-08-24,Clothing,Jacket,East,10.0,1527.16,0,15271.63,2023-08,8,Thursday
+2023-07-20,Groceries,Rice,East,13.0,127.4,0,1656.14,2023-07,7,Thursday
+2023-07-28,Electronics,Smartphone,South,3.0,7222.52,0,21667.55,2023-07,7,Friday
+2023-10-05,Sports,Yoga Mat,South,12.0,451.54,5,5147.59,2023-10,10,Thursday
+2023-09-12,Clothing,Jacket,West,6.0,1530.71,20,7347.39,2023-09,9,Tuesday
+2023-09-14,Furniture,Shelf,West,3.0,1982.81,0,5948.42,2023-09,9,Thursday
+2023-10-16,Electronics,Laptop,South,5.0,10810.87,10,48648.9,2023-10,10,Monday
+2023-10-16,Groceries,Sugar,North,12.0,52.17,10,563.46,2023-10,10,Monday
+2024-01-16,Groceries,Oil,East,7.0,180.92,0,1266.41,2024-01,1,Tuesday
+2023-08-05,Sports,Dumbbells,North,1.0,1242.82,5,1180.68,2023-08,8,Saturday
+2024-01-20,Furniture,Chair,South,12.0,3133.61,0,37603.3,2024-01,1,Saturday
+2024-01-04,Furniture,Shelf,West,11.0,1869.5,5,19536.28,2024-01,1,Thursday
+2023-09-09,Furniture,Shelf,North,14.0,1955.46,0,27376.42,2023-09,9,Saturday
+2023-08-04,Sports,Cricket Bat,East,7.0,764.19,0,5349.32,2023-08,8,Friday
+2023-09-02,Sports,Yoga Mat,West,9.0,464.03,0,4176.23,2023-09,9,Saturday
+2023-09-21,Groceries,Rice,East,2.0,125.95,0,251.9,2023-09,9,Thursday
+2023-08-23,Electronics,Smartphone,West,10.0,7069.1,0,70691.02,2023-08,8,Wednesday
+2023-12-14,Electronics,Smartphone,West,14.0,7756.02,0,108584.25,2023-12,12,Thursday
+2023-11-27,Electronics,Tablet,South,5.0,5290.9,0,26454.51,2023-11,11,Monday
+2024-01-29,Electronics,Laptop,East,7.0,9979.89,0,69859.26,2024-01,1,Monday
+2023-07-05,Sports,Dumbbells,South,9.0,1145.9,5,9797.45,2023-07,7,Wednesday
+2023-10-24,Clothing,Jeans,West,10.0,931.78,0,9317.78,2023-10,10,Tuesday
+2023-08-22,Sports,Football,East,3.0,412.42,10,1113.54,2023-08,8,Tuesday
+2023-12-27,Electronics,Tablet,South,4.0,4902.57,0,19610.27,2023-12,12,Wednesday
+2023-10-01,Clothing,T-Shirt,South,13.0,525.31,0,6829.01,2023-10,10,Sunday
+2023-10-26,Furniture,Sofa,South,14.0,15757.4,0,220603.61,2023-10,10,Thursday
+2023-08-03,Sports,Cricket Bat,West,12.0,825.62,0,9907.5,2023-08,8,Thursday
+2023-12-19,Groceries,Oil,South,1.0,172.59,0,172.59,2023-12,12,Tuesday
+2024-01-11,Furniture,Sofa,West,7.0,13750.7,20,77003.94,2024-01,1,Thursday
+2023-08-01,Clothing,Shoes,East,13.0,1307.9,10,15302.4,2023-08,8,Tuesday
+2023-09-14,Sports,Dumbbells,East,8.0,1251.86,0,10014.85,2023-09,9,Thursday
+2023-09-15,Sports,Yoga Mat,West,5.0,528.77,5,2511.65,2023-09,9,Friday
+2023-07-19,Furniture,Table,North,10.0,5156.17,0,51561.66,2023-07,7,Wednesday
+2023-12-24,Sports,Football,North,6.0,398.73,0,2392.39,2023-12,12,Sunday
+2023-11-13,Furniture,Table,South,7.0,4919.09,0,34433.62,2023-11,11,Monday
+2023-07-26,Electronics,Smartphone,East,8.0,7924.82,10,57058.72,2023-07,7,Wednesday
+2023-09-01,Groceries,Oil,North,8.0,182.36,0,1458.88,2023-09,9,Friday
+2023-09-15,Clothing,Jacket,East,12.0,1550.42,0,18605.03,2023-09,9,Friday
+2024-01-19,Groceries,Oil,East,11.0,190.56,15,1781.77,2024-01,1,Friday
+2023-10-17,Sports,Football,North,10.0,433.98,15,3688.84,2023-10,10,Tuesday
+2023-11-11,Furniture,Table,West,12.0,4927.85,0,59134.24,2023-11,11,Saturday
+2023-10-03,Furniture,Table,South,8.0,4992.85,0,39942.79,2023-10,10,Tuesday
+2024-01-16,Electronics,Headphones,North,14.0,1413.89,0,19794.49,2024-01,1,Tuesday
+2023-11-18,Furniture,Chair,South,14.0,3167.26,5,42124.52,2023-11,11,Saturday
+2023-09-16,Groceries,Sugar,East,14.0,51.87,0,726.23,2023-09,9,Saturday
+2023-08-24,Clothing,Jeans,South,8.0,904.66,10,6513.58,2023-08,8,Thursday
+2023-07-12,Electronics,Laptop,North,1.0,10468.92,0,10468.92,2023-07,7,Wednesday
+2023-08-06,Electronics,Headphones,East,9.0,1384.23,0,12458.03,2023-08,8,Sunday
+2023-11-19,Electronics,Smartphone,East,6.0,8020.04,0,48120.24,2023-11,11,Sunday
+2023-10-08,Groceries,Sugar,North,7.0,46.71,0,326.99,2023-10,10,Sunday
+2023-08-09,Clothing,Jeans,West,8.0,1077.63,0,8621.03,2023-08,8,Wednesday
+2024-01-04,Clothing,Shoes,East,9.0,1393.46,15,10659.95,2024-01,1,Thursday
+2023-09-24,Sports,Yoga Mat,East,5.0,541.99,0,2709.97,2023-09,9,Sunday
+2023-08-31,Furniture,Chair,West,13.0,2801.14,5,34594.13,2023-08,8,Thursday
+2023-12-17,Sports,Cricket Bat,West,6.0,855.17,0,5131.0,2023-12,12,Sunday
+2023-10-31,Furniture,Sofa,East,9.0,15462.67,20,111331.21,2023-10,10,Tuesday
+2024-01-29,Electronics,Laptop,North,9.0,10471.51,0,94243.61,2024-01,1,Monday
+2023-09-06,Groceries,Flour,North,13.0,61.29,0,796.8,2023-09,9,Wednesday
+2023-10-08,Sports,Dumbbells,North,12.0,1251.86,0,15022.32,2023-10,10,Sunday
+2024-01-17,Furniture,Chair,East,9.0,3163.13,0,28468.2,2024-01,1,Wednesday
+2023-09-16,Furniture,Shelf,East,3.0,2175.96,10,5875.08,2023-09,9,Saturday
+2023-12-04,Electronics,Headphones,North,3.0,1345.71,0,4037.14,2023-12,12,Monday
+2023-09-14,Furniture,Shelf,East,5.0,1865.22,20,7460.86,2023-09,9,Thursday
+2023-12-12,Sports,Dumbbells,South,2.0,1205.08,5,2289.65,2023-12,12,Tuesday
+2023-09-08,Electronics,Headphones,South,1.0,1307.35,0,1307.35,2023-09,9,Friday
+2024-01-31,Electronics,Headphones,North,1.0,1243.57,0,1243.57,2024-01,1,Wednesday
+2023-11-06,Electronics,Headphones,North,13.0,1192.51,5,14727.52,2023-11,11,Monday
+2023-11-28,Electronics,Smartphone,South,10.0,7157.88,10,64420.94,2023-11,11,Tuesday
+2023-08-11,Furniture,Shelf,East,11.0,1951.81,0,21469.87,2023-08,8,Friday
+2023-12-27,Sports,Yoga Mat,South,10.0,473.47,0,4734.75,2023-12,12,Wednesday
+2023-08-19,Sports,Dumbbells,South,6.0,1282.0,5,7307.4,2023-08,8,Saturday
+2023-12-05,Clothing,T-Shirt,West,8.0,491.99,0,3935.9,2023-12,12,Tuesday
+2023-08-23,Furniture,Chair,East,10.0,3009.46,0,30094.56,2023-08,8,Wednesday
+2023-11-15,Clothing,Jeans,West,7.0,921.4,10,5804.8,2023-11,11,Wednesday
+2023-10-04,Electronics,Laptop,South,6.0,10421.22,0,62527.3,2023-10,10,Wednesday
+2023-08-22,Groceries,Flour,East,8.0,63.3,0,506.39,2023-08,8,Tuesday
+2023-10-16,Clothing,Jeans,North,11.0,925.44,10,9161.81,2023-10,10,Monday
+2023-12-18,Groceries,Rice,North,6.0,123.84,10,668.75,2023-12,12,Monday
+2023-11-28,Clothing,Shoes,West,1.0,1222.23,0,1222.23,2023-11,11,Tuesday
+2024-01-09,Sports,Football,East,10.0,417.64,0,4176.43,2024-01,1,Tuesday
+2023-07-21,Sports,Dumbbells,West,8.0,1182.93,0,9463.42,2023-07,7,Friday
+2023-10-19,Clothing,Shoes,West,5.0,1395.67,0,6978.37,2023-10,10,Thursday
+2023-11-27,Groceries,Sugar,East,4.0,52.72,0,210.86,2023-11,11,Monday
+2023-11-28,Groceries,Flour,South,6.0,58.21,15,296.88,2023-11,11,Tuesday
+2023-09-07,Sports,Cricket Bat,South,9.0,833.74,15,6378.12,2023-09,9,Thursday
+2023-12-22,Sports,Dumbbells,East,3.0,1089.13,0,3267.39,2023-12,12,Friday
+2023-11-13,Furniture,Sofa,East,7.0,16085.39,10,101337.93,2023-11,11,Monday
+2023-12-07,Electronics,Headphones,North,1.0,1401.1,5,1331.05,2023-12,12,Thursday
+2023-08-24,Groceries,Oil,West,4.0,171.0,0,684.0,2023-08,8,Thursday
+2023-08-21,Furniture,Sofa,South,10.0,15828.77,0,158287.65,2023-08,8,Monday
+2023-08-17,Clothing,Jacket,South,13.0,1456.99,15,16099.77,2023-08,8,Thursday
+2023-09-07,Clothing,Jeans,South,10.0,1001.29,5,9512.27,2023-09,9,Thursday
+2024-01-06,Groceries,Sugar,East,9.0,45.63,10,369.6,2024-01,1,Saturday
+2023-12-09,Electronics,Smartphone,West,10.0,7976.41,0,79764.09,2023-12,12,Saturday
+2023-12-17,Furniture,Sofa,North,5.0,14453.8,0,72269.01,2023-12,12,Sunday
+2023-11-23,Clothing,T-Shirt,South,14.0,525.86,0,7362.08,2023-11,11,Thursday
+2023-08-11,Furniture,Sofa,North,1.0,15103.71,0,15103.71,2023-08,8,Friday
+2023-11-12,Sports,Cricket Bat,West,14.0,855.79,0,11981.12,2023-11,11,Sunday
+2023-07-20,Groceries,Rice,North,3.0,121.11,0,363.32,2023-07,7,Thursday
+2024-01-09,Sports,Dumbbells,East,9.0,1176.91,0,10592.2,2024-01,1,Tuesday
+2023-09-27,Electronics,Laptop,North,4.0,9030.38,15,30703.3,2023-09,9,Wednesday
+2023-11-11,Furniture,Chair,South,11.0,3196.0,0,35156.01,2023-11,11,Saturday
+2023-09-12,Groceries,Oil,North,7.0,166.54,10,1049.19,2023-09,9,Tuesday
+2023-10-18,Groceries,Rice,North,2.0,124.82,15,212.19,2023-10,10,Wednesday
+2023-09-07,Groceries,Sugar,South,10.0,54.42,0,544.2,2023-09,9,Thursday
+2024-01-19,Groceries,Flour,West,6.0,60.44,15,308.26,2024-01,1,Friday
+2023-10-07,Sports,Dumbbells,South,4.0,1206.7,0,4826.81,2023-10,10,Saturday
+2023-07-12,Groceries,Flour,East,11.0,64.68,0,711.52,2023-07,7,Wednesday
+2023-07-03,Electronics,Laptop,South,3.0,10513.87,0,31541.62,2023-07,7,Monday
+2023-10-15,Groceries,Oil,West,8.0,162.68,0,1301.44,2023-10,10,Sunday
+2023-10-22,Furniture,Sofa,North,13.0,16022.07,0,208286.87,2023-10,10,Sunday
+2023-11-23,Furniture,Chair,South,12.0,2812.38,0,33748.61,2023-11,11,Thursday
+2023-08-29,Electronics,Headphones,West,12.0,1355.37,10,14638.0,2023-08,8,Tuesday
+2023-10-23,Sports,Yoga Mat,South,10.0,473.27,0,4732.71,2023-10,10,Monday
+2023-10-24,Electronics,Tablet,South,7.0,5271.2,0,36898.43,2023-10,10,Tuesday
+2024-01-24,Clothing,Jacket,West,1.0,1362.52,0,1362.52,2024-01,1,Wednesday
+2023-07-14,Sports,Cricket Bat,West,2.0,768.6,0,1537.2,2023-07,7,Friday
+2023-11-09,Sports,Dumbbells,North,4.0,1233.69,0,4934.77,2023-11,11,Thursday
+2023-10-01,Furniture,Table,West,4.0,5441.82,5,20678.93,2023-10,10,Sunday
+2023-08-05,Electronics,Tablet,South,13.0,5109.92,10,59786.11,2023-08,8,Saturday
+2023-10-22,Clothing,Jacket,West,13.0,1639.62,0,21315.03,2023-10,10,Sunday
+2023-09-17,Electronics,Laptop,West,6.0,10803.41,10,58338.42,2023-09,9,Sunday
+2023-12-08,Groceries,Sugar,West,4.0,52.91,0,211.65,2023-12,12,Friday
+2023-07-07,Furniture,Table,North,11.0,4767.75,0,52445.22,2023-07,7,Friday
+2023-08-11,Groceries,Rice,North,4.0,122.45,0,489.81,2023-08,8,Friday
+2023-12-20,Electronics,Tablet,East,11.0,4748.93,0,52238.19,2023-12,12,Wednesday
+2023-11-08,Clothing,T-Shirt,South,11.0,456.52,20,4017.36,2023-11,11,Wednesday
+2023-11-19,Groceries,Flour,South,6.0,63.72,0,382.3,2023-11,11,Sunday
+2023-07-29,Electronics,Headphones,East,9.0,1264.98,5,10815.59,2023-07,7,Saturday
+2023-11-07,Furniture,Chair,South,6.0,2975.59,0,17853.54,2023-11,11,Tuesday
+2023-11-14,Sports,Yoga Mat,North,8.0,487.31,0,3898.51,2023-11,11,Tuesday
+2023-11-06,Groceries,Sugar,West,9.0,51.51,10,417.25,2023-11,11,Monday
+2023-11-04,Groceries,Oil,West,7.0,169.26,0,1184.82,2023-11,11,Saturday
+2024-01-03,Clothing,T-Shirt,West,12.0,467.02,5,5324.08,2024-01,1,Wednesday
+2024-01-27,Clothing,Jacket,East,9.0,1474.79,0,13273.12,2024-01,1,Saturday
+2023-12-25,Furniture,Shelf,East,2.0,2121.17,5,4030.23,2023-12,12,Monday
+2023-12-15,Furniture,Shelf,East,10.0,1819.12,10,16372.04,2023-12,12,Friday
+2023-12-26,Clothing,Shoes,East,14.0,1408.8,0,19723.16,2023-12,12,Tuesday
+2023-11-14,Electronics,Headphones,East,7.0,1354.88,0,9484.14,2023-11,11,Tuesday
+2023-09-18,Furniture,Sofa,West,3.0,15493.37,0,46480.1,2023-09,9,Monday
+2023-10-09,Sports,Cricket Bat,South,7.0,734.16,0,5139.12,2023-10,10,Monday
+2023-12-29,Electronics,Smartphone,East,1.0,6942.63,0,6942.63,2023-12,12,Friday
+2023-09-29,Groceries,Oil,East,3.0,182.16,0,546.47,2023-09,9,Friday
+2023-10-02,Clothing,T-Shirt,South,14.0,478.75,0,6702.5,2023-10,10,Monday
+2024-01-01,Furniture,Chair,South,4.0,3151.31,0,12605.25,2024-01,1,Monday
+2023-07-13,Sports,Dumbbells,North,3.0,1263.78,0,3791.33,2023-07,7,Thursday
+2023-08-25,Sports,Yoga Mat,North,7.0,510.59,0,3574.1,2023-08,8,Friday
+2024-01-29,Sports,Football,North,12.0,381.88,10,4124.25,2024-01,1,Monday
+2023-11-10,Clothing,Shoes,South,2.0,1409.33,0,2818.65,2023-11,11,Friday
+2024-01-25,Electronics,Headphones,South,13.0,1318.77,0,17143.96,2024-01,1,Thursday
+2023-08-17,Furniture,Table,South,14.0,4884.84,5,64968.31,2023-08,8,Thursday
+2023-08-13,Furniture,Chair,East,9.0,3036.57,0,27329.1,2023-08,8,Sunday
+2023-07-08,Furniture,Chair,West,8.0,2868.85,0,22950.83,2023-07,7,Saturday
+2023-07-10,Furniture,Chair,West,9.0,3194.05,0,28746.46,2023-07,7,Monday
+2023-11-26,Electronics,Headphones,South,4.0,1360.22,0,5440.88,2023-11,11,Sunday
+2023-07-30,Furniture,Chair,North,3.0,3131.9,0,9395.7,2023-07,7,Sunday
+2023-07-22,Sports,Yoga Mat,West,5.0,517.95,10,2330.78,2023-07,7,Saturday
+2024-01-24,Furniture,Table,East,5.0,5477.76,10,24649.92,2024-01,1,Wednesday
+2023-12-29,Sports,Dumbbells,East,7.0,1098.85,0,7691.93,2023-12,12,Friday
+2023-08-09,Furniture,Shelf,North,4.0,1999.54,0,7998.16,2023-08,8,Wednesday
+2024-01-13,Sports,Cricket Bat,South,1.0,798.25,0,798.25,2024-01,1,Saturday
+2023-09-20,Sports,Dumbbells,North,6.0,1212.63,15,6184.42,2023-09,9,Wednesday
+2023-11-20,Sports,Football,South,7.0,361.13,0,2527.9,2023-11,11,Monday
+2023-07-31,Groceries,Rice,West,11.0,120.78,0,1328.53,2023-07,7,Monday
+2024-01-19,Electronics,Laptop,North,4.0,9937.88,5,37763.93,2024-01,1,Friday
+2023-10-24,Electronics,Smartphone,South,10.0,7484.97,20,59879.78,2023-10,10,Tuesday
+2023-09-30,Groceries,Oil,North,13.0,194.07,0,2522.91,2023-09,9,Saturday
+2023-08-03,Sports,Cricket Bat,North,7.0,873.14,0,6111.97,2023-08,8,Thursday
+2023-12-23,Sports,Yoga Mat,East,1.0,493.1,0,493.1,2023-12,12,Saturday
+2023-09-05,Electronics,Headphones,West,13.0,1217.61,0,15828.97,2023-09,9,Tuesday
+2024-01-26,Furniture,Shelf,South,12.0,1842.02,0,22104.28,2024-01,1,Friday
+2023-08-09,Clothing,Jeans,West,3.0,922.21,15,2351.64,2023-08,8,Wednesday
+2023-11-03,Clothing,Jeans,South,2.0,948.74,0,1897.49,2023-11,11,Friday
+2023-11-26,Electronics,Headphones,West,14.0,1267.61,0,17746.48,2023-11,11,Sunday
+2023-10-08,Electronics,Smartphone,South,8.0,7483.38,0,59867.07,2023-10,10,Sunday
+2023-07-02,Electronics,Headphones,East,1.0,1182.44,0,1182.44,2023-07,7,Sunday
+2024-01-25,Clothing,Jeans,East,14.0,909.26,0,12729.65,2024-01,1,Thursday
+2023-09-05,Sports,Dumbbells,South,9.0,1082.51,0,9742.55,2023-09,9,Tuesday
+2023-09-26,Clothing,Jeans,West,11.0,980.33,0,10783.65,2023-09,9,Tuesday
+2023-12-15,Sports,Football,South,6.0,418.07,0,2508.43,2023-12,12,Friday
+2023-07-30,Sports,Yoga Mat,South,10.0,455.53,0,4555.28,2023-07,7,Sunday
+2023-07-09,Groceries,Rice,West,4.0,126.54,0,506.16,2023-07,7,Sunday
+2023-12-16,Clothing,Jacket,North,5.0,1597.28,0,7986.42,2023-12,12,Saturday
+2023-07-08,Furniture,Table,East,1.0,4966.55,0,4966.55,2023-07,7,Saturday
+2023-12-09,Groceries,Flour,North,1.0,62.48,0,62.48,2023-12,12,Saturday
+2023-08-08,Clothing,T-Shirt,West,12.0,493.23,0,5918.73,2023-08,8,Tuesday
+2023-11-08,Electronics,Laptop,North,3.0,10604.87,0,31814.62,2023-11,11,Wednesday
+2023-12-20,Electronics,Headphones,West,8.0,1210.21,0,9681.69,2023-12,12,Wednesday
+2023-09-25,Clothing,Jacket,North,10.0,1408.74,15,11974.25,2023-09,9,Monday
+2023-12-15,Sports,Football,East,2.0,422.28,0,844.55,2023-12,12,Friday
+2023-11-28,Clothing,Jeans,West,6.0,931.51,0,5589.09,2023-11,11,Tuesday
+2023-07-07,Groceries,Rice,North,13.0,112.81,0,1466.59,2023-07,7,Friday
+2023-07-10,Furniture,Table,West,5.0,5420.7,0,27103.52,2023-07,7,Monday
+2024-01-11,Sports,Dumbbells,East,2.0,1143.95,0,2287.91,2024-01,1,Thursday
+2024-01-30,Furniture,Sofa,East,1.0,15732.76,0,15732.76,2024-01,1,Tuesday
+2024-01-30,Groceries,Rice,West,13.0,121.87,0,1584.25,2024-01,1,Tuesday
+2023-07-26,Groceries,Rice,East,6.0,117.56,0,705.33,2023-07,7,Wednesday
+2023-09-09,Furniture,Table,East,4.0,4827.95,0,19311.82,2023-09,9,Saturday
+2023-11-19,Electronics,Tablet,North,4.0,4519.74,20,14463.17,2023-11,11,Sunday
+2024-01-22,Clothing,Jeans,West,3.0,901.11,0,2703.34,2024-01,1,Monday
+2023-11-18,Groceries,Oil,East,2.0,189.62,0,379.24,2023-11,11,Saturday
+2023-12-11,Groceries,Sugar,West,3.0,50.32,10,135.86,2023-12,12,Monday
+2023-10-24,Electronics,Headphones,North,4.0,1343.66,15,4568.44,2023-10,10,Tuesday
+2023-07-10,Furniture,Chair,South,8.0,3031.93,0,24255.48,2023-07,7,Monday
+2023-11-05,Electronics,Laptop,South,8.0,9292.67,0,74341.39,2023-11,11,Sunday
+2023-09-09,Sports,Yoga Mat,West,4.0,511.89,5,1945.17,2023-09,9,Saturday
+2023-08-19,Sports,Cricket Bat,South,5.0,760.75,0,3803.75,2023-08,8,Saturday
+2023-08-26,Furniture,Shelf,West,10.0,1873.53,0,18735.29,2023-08,8,Saturday
+2023-09-01,Furniture,Sofa,East,12.0,14439.76,10,155949.44,2023-09,9,Friday
+2024-01-31,Groceries,Oil,West,11.0,162.66,0,1789.27,2024-01,1,Wednesday
+2023-09-18,Furniture,Shelf,West,10.0,1938.69,0,19386.94,2023-09,9,Monday
+2023-09-14,Sports,Cricket Bat,East,5.0,822.56,0,4112.81,2023-09,9,Thursday
+2024-01-12,Clothing,Shoes,East,6.0,1239.11,0,7434.68,2024-01,1,Friday
+2023-07-09,Electronics,Laptop,West,9.0,10877.43,0,97896.89,2023-07,7,Sunday
+2023-08-10,Electronics,Tablet,East,2.0,4854.43,10,8737.98,2023-08,8,Thursday
+2023-10-07,Sports,Dumbbells,East,8.0,1262.79,0,10102.34,2023-10,10,Saturday
+2023-10-28,Electronics,Laptop,East,3.0,10065.78,0,30197.35,2023-10,10,Saturday
+2023-10-31,Furniture,Chair,West,4.0,2918.17,0,11672.69,2023-10,10,Tuesday
+2023-10-29,Clothing,Shoes,North,12.0,1193.92,0,14327.07,2023-10,10,Sunday
+2023-08-01,Sports,Yoga Mat,West,1.0,451.1,0,451.1,2023-08,8,Tuesday
+2023-08-01,Sports,Dumbbells,South,13.0,1196.15,5,14772.4,2023-08,8,Tuesday
+2023-07-05,Furniture,Chair,West,3.0,3257.12,5,9282.81,2023-07,7,Wednesday
+2023-08-12,Clothing,T-Shirt,West,9.0,460.39,10,3729.14,2023-08,8,Saturday
+2023-12-12,Groceries,Sugar,South,7.0,52.65,0,368.54,2023-12,12,Tuesday
+2023-09-17,Clothing,Shoes,South,13.0,1364.28,0,17735.65,2023-09,9,Sunday
+2023-12-26,Groceries,Rice,West,2.0,121.8,0,243.59,2023-12,12,Tuesday
+2023-08-25,Electronics,Tablet,South,7.0,5217.76,0,36524.35,2023-08,8,Friday
+2023-07-13,Sports,Dumbbells,South,1.0,1268.36,0,1268.36,2023-07,7,Thursday
+2023-12-21,Groceries,Flour,South,4.0,63.88,0,255.52,2023-12,12,Thursday
+2023-09-19,Furniture,Chair,North,9.0,2919.62,0,26276.59,2023-09,9,Tuesday
+2024-01-17,Clothing,Shoes,East,6.0,1306.16,5,7445.12,2024-01,1,Wednesday
+2024-01-16,Sports,Football,South,13.0,371.43,0,4828.57,2024-01,1,Tuesday
+2023-07-06,Electronics,Laptop,West,4.0,10955.56,5,41631.11,2023-07,7,Thursday
+2023-07-08,Sports,Football,North,7.0,431.78,0,3022.47,2023-07,7,Saturday
+2023-08-26,Furniture,Table,South,3.0,5078.76,0,15236.29,2023-08,8,Saturday
+2023-07-25,Furniture,Chair,East,12.0,2922.37,5,33315.05,2023-07,7,Tuesday
+2023-10-12,Clothing,Jeans,North,2.0,1011.52,20,1618.43,2023-10,10,Thursday
+2023-07-31,Groceries,Sugar,North,4.0,46.8,0,187.22,2023-07,7,Monday
+2023-12-31,Sports,Dumbbells,South,2.0,1271.36,5,2415.58,2023-12,12,Sunday
+2024-01-02,Furniture,Shelf,North,13.0,2070.89,10,24229.43,2024-01,1,Tuesday
+2023-07-09,Sports,Cricket Bat,West,14.0,742.88,0,10400.27,2023-07,7,Sunday
+2024-01-11,Electronics,Tablet,South,10.0,5409.19,0,54091.9,2024-01,1,Thursday
+2023-07-23,Furniture,Shelf,West,1.0,1850.12,5,1757.62,2023-07,7,Sunday
+2023-09-16,Electronics,Smartphone,South,6.0,8170.67,0,49023.99,2023-09,9,Saturday
+2024-01-21,Clothing,Shoes,West,5.0,1174.42,0,5872.1,2024-01,1,Sunday
+2023-07-16,Electronics,Smartphone,East,12.0,7719.72,0,92636.67,2023-07,7,Sunday
+2023-12-08,Furniture,Shelf,North,7.0,1890.03,0,13230.24,2023-12,12,Friday
+2023-08-14,Clothing,Jeans,North,7.0,1063.73,0,7446.12,2023-08,8,Monday
